@@ -6,7 +6,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ## Latest briefing
 
-- [Malicious GGUF models reach 2,400 victims on Hugging Face](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-11-29.md) — 2026-11-29 · 7 min
+- [Anthropic claims a cryptanalysis breakthrough](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-11-30.md) — 2026-11-30 · 9 min
 
 ## Special reports
 
@@ -48,6 +48,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ### November 2026
 
+- [Anthropic claims a cryptanalysis breakthrough](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-11-30.md) — 2026-11-30 · 9 min
 - [Malicious GGUF models reach 2,400 victims on Hugging Face](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-11-29.md) — 2026-11-29 · 7 min
 - [Google claims 3× transformer speedup from DeepCrossAttention](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-11-28.md) — 2026-11-28 · 8 min
 - [OpenAI in cost-control mode](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-11-27.md) — 2026-11-27 · 9 min

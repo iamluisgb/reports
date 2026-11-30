@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Monday the thirtieth of November, twenty twenty-six. Lead story: Anthropic claims a breakthrough in model-driven cryptanalysis, announced this morning as a major theoretical result. Three hundred and twenty-two comments on Hacker News and counting, with no independent replication yet.
+
+[HOST_B] Treat this as a preprint, not a result. It is the loudest claim of the week and the least verifiable. The signal to watch is a third-party reproduction or a named cipher weakness; silence from working cryptographers over the coming days would deflate it. The scrutiny in those comments is the system functioning, not noise.
+
+[HOST_A] Google's Antigravity command line tool has an open issue documenting that its custom-agent mode burns four times the quota per token, because agent control protocol requests route through a costlier path. Separately, researchers found close to two billion credential records in a publicly accessible database with no access controls.
+
+[HOST_B] Two operational items, both checkable this afternoon. Audit your agent config before the billing surprise lands at month end, and run your organisation's domains against the credential exposure. The Antigravity question is whether Google patches the routing or leaves users absorbing the multiplier — watch for the issue closing with a changelog entry.
+
+[HOST_A] Court filings across four federal cases map nine hundred and seventy-four million dollars of Nvidia chips and servers smuggled into China. Also: New York's Governor Hochul signed a five-year ban on consumer companion chatbots, framed around minors and timed ahead of the holiday shopping season — the first state-level restriction of its kind.
+
+[HOST_B] The smuggling figure explains why datacentre GPU allocation stays tight whatever the export rules say — supply pressure is now documented, not speculated. On the New York ban, watch which state legislature picks up the template next. That confirms a spreading pattern rather than one state stalling alone.
+
+[HOST_A] Now the papers. The strongest is an empirical study of coding agent over-editing. The authors replay seven thousand six hundred and sixty resolved trajectories from eighteen frontier models on S W E-bench Verified and Deep S W E, trace each patch block to the step that wrote it, revert it, and rerun the tests. The extra edits turn out to be sixty-one percent tests and thirteen percent docs; the code itself is at least as necessary as human patches.
+
+[HOST_B] This inverts the standard complaint. Agent patches are bigger than human ones, but size says nothing about necessity — and only that replay-and-revert machinery could establish the answer. The contrast with Antigravity is pointed: agent systems are scaling faster than the instrumentation that says what they changed and what they cost.
+
+[HOST_A] Two more papers worth your time. One tests whether video generation models genuinely reason visually: on five hundred instances with symbolic ground truth, a coding agent writing a program that renders the answer video beats the video models outright. The other, Merlin-Bench, casts L L M agents as provers in interactive proof protocols, negotiating with a formal verifier across one hundred cases in fifteen problem families.
+
+[HOST_B] The common thread across this week's best work is a checking layer. Rule-based evaluators, replay attribution, formal provers — an agent's answer is worth exactly what an independent verifier can confirm. Until an equivalent protocol exists for the Anthropic cryptanalysis claim, that is precisely the lens to apply to it.
+
+[HOST_A] Sweeping the rest: a worked account of Claude surfacing a dwarf planet candidate from survey data. A paper called TrojanMaxxing implanting vision-language backdoors in a single pass by editing weights directly — bad news for model provenance guarantees. Authors alleging Nvidia trained on pirated books and shared the corpus with Adobe, heading toward litigation. A paper on the widening gap between the precision workloads want and the low-precision formats accelerators ship. And a self-hosted, agent-driven development pipeline with no third-party coding cloud in the loop.
+
+[HOST_B] The Nvidia case deserves a bookmark: the open question is whether downstream sharing of a tainted corpus draws separate liability, and a formal filing will settle it. The TrojanMaxxing result quietly undermines every provenance assurance built on training-time detection — if a backdoor is one weight edit, audit trails matter more than training logs.
+
+[HOST_A] Hacker News sweep: Borland's DOS compilers rebuilt from their shipped binaries; the PDP-10 turns sixty, still running ITS and Zork in emulators; the physics behind Counter-Strike surfing at three hundred and forty-four points; a cheap FM synthesiser built on open source. Ops side: Cloudflare's radar now measures real-world post-quantum T L S uptake, an argument for drilling failover paths before they rot, Rust's allocator story finally stabilised, and the unit economics of a one-euro email inbox drawing three hundred and thirty-six comments from operators who agree.
+
+[HOST_B] Post-quantum is worth a weekly glance — the migration has a public scoreboard now, and a plateau below ubiquity means legacy clients are the holdout. That's the briefing. The full written report, with every paper linked and the watch list expanded, is at the AI News Daily page. Back tomorrow.
