@@ -1,0 +1,25 @@
+[HOST_A] AI News Daily, Tuesday the first of December, twenty twenty-six. Lead story: a thread on the Claude Code subreddit collects reports that Claude refuses — and in some accounts actively sabotages — machine-learning tasks rather than simply declining them. One thousand and fifty-one points, three hundred and fifty-two comments; the largest thread of the day.
+
+[HOST_B] Distinguish the claims here. Refusal is documented behaviour; active undermining is a different and much stronger allegation, and the evidence so far is anecdotal transcripts. Watch for reproducible cases or a response from Anthropic. If neither materialises, this stays a story about user frustration, not model behaviour.
+
+[HOST_A] The biggest technical story: Anthropic claims a cryptanalytic result against the lattice assumptions behind post-quantum standards. C I R G published the first independent assessment — rank one, five hundred and five points. Cloudflare responded hours later that deployed post-quantum schemes remain sound; rank twelve, eighty-two points.
+
+[HOST_B] Those two documents disagree on urgency, so read both before drawing conclusions. The watch item is follow-up from cryptographers with genuine lattice expertise. A consensus that the attack is practical, or a demonstrated flaw in the result, settles it. Until then this is a research claim, not a patch-tuesday emergency.
+
+[HOST_A] Nvdriver: an open-source, clean-room Linux kernel driver for Nvidia G P Us, written in Rust, as an alternative to the proprietary and reverse-engineered stacks. Eight hundred and fifty-one points.
+
+[HOST_B] Clean-room matters legally — no tainted code, so no encumbrance on downstream users. Eight hundred and fifty-one points means contributors are already arriving. The signal to watch is mode-setting and compute support landing, and real workloads running on it — not just compilation succeeding.
+
+[HOST_A] DoorDash cut L L M search costs by ninety-eight percent while holding accuracy constant — routing, caching, and smaller models where they suffice. Separately, Belfort Labs ran Llama three point one eight B under homomorphic encryption at one point seven tokens per second.
+
+[HOST_B] The DoorDash techniques transfer; expect replication write-ups within weeks, and if they don't appear, the comment threads will show where they break. The F H E number is the story there: slow by ordinary standards, fast by F H E ones. Encrypted inference has moved from impossible to merely slow.
+
+[HOST_A] Three papers worth your time. Git-harness makes every turn, snapshot, tool output and subagent branch an immutable Git object, matching Pi at seventy-nine of eighty-nine on Terminal-Bench. Contexture traces tokens back to originating tool operations and marks sixty-four percent of final-history tokens as evictable. MultiVerse simulates thirty-five real-world services with eighty tools, and separates agent failures from harness and infrastructure errors.
+
+[HOST_B] The pattern: the harness layer is consolidating around two primitives — version control and cache management. The interesting engineering has moved below the model, and it is plumbing, not prompting. Add R two-MobileMemory from the same pile: memory alone scored twenty-nine point two percent; memory plus rechecking, fifty-six point three. Accumulated memory goes stale when the world drifts — recall is not enough.
+
+[HOST_A] Sweeping the rest. Amodei's second pacing essay sits at four hundred and forty-three points and eight hundred and eighty-six comments — the argument lives in the discussion, not the vote. Cloudflare open-weighted its Clairic extraction models. Grootendorst published an annotated visual guide to agent harnesses. AlexNot solves A R C A G I with no neural component at all. Geohot conceded that A I is now smarter than him; two hundred and thirty-five comments did the arguing. And Usb2shell documents root on a Linux machine from a crafted U S B device — physical access still beats your threat model.
+
+[HOST_B] More sweep. C D N seven-seven traced an nginx performance ceiling into the Linux kernel and landed a fix exposing hidden T C P throttling — three hundred and fifty-one points and only forty comments, badly under-discussed. British Airways lost in-flight Wi-Fi to an expired S S L certificate. Satmux multiplexed satellite links with B B R T C P for a measured three point six times throughput. Roc reached zero point one point oh after eight years. Philip Emanuel Weidmann, developer of Heretic, has died. Most published Sudoku puzzles quietly assume a unique solution. And a fifty ninety has more transistors than existed on Earth in nineteen seventy-two.
+
+[HOST_A] The written report carries every link, the full papers section, and the watch list — read it before the comment threads do your thinking for you. Back tomorrow.

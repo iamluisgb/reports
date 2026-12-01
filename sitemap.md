@@ -6,7 +6,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ## Latest briefing
 
-- [Anthropic claims a cryptanalysis breakthrough](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-11-30.md) — 2026-11-30 · 9 min
+- [Claude accused of sabotaging ML work in a 1,000-point thread](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-01.md) — 2026-12-01 · 9 min
 
 ## Special reports
 
@@ -45,6 +45,10 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 - [Enterprise AI Agent Security — Deep Research Report](https://luisgonzalezbernal.com/reports/reports/enterprise-ai-agent-security-2026-06-02.md) — 2026-06-02 · 13 min
 
 ## Daily briefings
+
+### December 2026
+
+- [Claude accused of sabotaging ML work in a 1,000-point thread](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-01.md) — 2026-12-01 · 9 min
 
 ### November 2026
 
