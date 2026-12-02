@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Wednesday the second of December, twenty twenty-six. Lead story: Amazon enters the open-weights field with Ergo, pitched on speed and cost. The announcement carries no benchmarks — the Hacker News thread, at one thousand points, is running the diligence instead.
+
+[HOST_B] Shipping weights without numbers is either confidence or an absence of measurement. Watch for independent evals on standard suites this week — silence would be its own answer, and a comment thread is not a benchmark suite.
+
+[HOST_A] Anthropic has a cryptanalysis result: the paper's title leaked ahead of publication, confirmed by Scott Aaronson, with the substance still embargoed. The thread sits at five hundred and fifty-six points, seven hundred and seventy-two comments chasing the same gap.
+
+[HOST_B] A title alone pulling that engagement shows the appetite for real cryptanalytic results from frontier labs. Treat the speculation accordingly — nothing is verifiable until the paper lands, and the thread has already staked out the questions it should answer.
+
+[HOST_A] Two failures. L3Harris, the contractor behind the failed F A A system, says it has identified the root cause that grounded flights nationwide — no remediation timeline offered. And counterfeit Meta Ads Manager apps cleared Apple's App Store review; two ran as Apple's top ad.
+
+[HOST_B] The fake apps are a supply-chain failure at the storefront layer, not the developer layer — watch for takedowns and any change to ad-review policy; nothing suggests the review pipeline itself is patched. On the F A A, outage risk stays unbounded until a remediation date exists.
+
+[HOST_A] The papers. Model or Scaffold frames model, scaffold and their pair as crossed random effects over one hundred and sixty-six S W E-bench Verified and one hundred and forty-three Terminal-Bench 2.0 runs. Where scaffolds cross, the model carries eighty-one to ninety-one percent of ability variance — but on most S W E-bench runs the two are confounded, because most models appear in only one scaffold.
+
+[HOST_B] The sharpest evaluation critique in a while. Leaderboards report one resolve rate per agent and cannot separate the model from the harness around it. One number per agent is not a measurement — it is a confound with a leaderboard attached. Buy agents the way this paper does: scaffold named, variance decomposed.
+
+[HOST_A] GameSWE judges coding agents in live game runtimes, not repo tests — one hundred and fifty repair and construction tasks from game mods, no mocks, no L L M judges. The best agent resolves sixty-nine percent; three models sit at or below twenty-five; that agent's per-game rate spans forty to ninety-three point three percent. Alongside it, an M C P repair study: two hundred and twenty-one verified fixes yield ten repair groups and sixty action patterns, the median fix touching two files and fifty-nine lines. Its benchmark, sixty pinned tasks, sees an M C P-aware agent resolve thirty-four on the first attempt.
+
+[HOST_B] Two findings rhyme. The same agent swings forty points depending on the runtime it lands in — GameSWE's version of the scaffold confound. And the M C P work quantifies how these servers actually break: small diffs, median two files, which makes automated repair tractable rather than aspirational.
+
+[HOST_A] Memory and cost. HeadMem detects a model's retrieval heads once and stores only their compressed keys — two hundred and ninety times less memory than Llama-3.1-8B's full K V cache — reusing the heads' own attention at question time. The Conflict Resolution Tracer strips the L L M out of shared-memory arbitration: provenance validation, oscillation detection, deterministic and auditable. And a cost breakdown of Claude's five-minute prompt cache T T L against G P T's thirty minutes, for anyone serving bursty mixed traffic.
+
+[HOST_B] Memory is moving from model capability to engineering discipline — HeadMem trusts the model's own retrieval heads over an external index; the Tracer removes the model from the loop entirely. Same instinct as today's tooling: push correctness into the infrastructure, not the prompt. The cache maths and the peak-season suspension write-up both bill you for treating providers as black boxes; single-provider dependency is an operational risk, not a theoretical one.
+
+[HOST_A] The sweep. Ty 1.0 lands from Astral — a fast Python type checker and language server, completing the ruff and u v consolidation. Hetzner launches hosted inference at its usual price positioning. S3 can now read parts of in-progress multipart uploads. Backblaze is leaking B2 file names to an ad tracker again — check your bucket names. DeepMind ships CellGemma for predicting cellular responses in cancer research, and one experiment generated a model's initial weights as code. Warren Buffett has died at ninety-six — the day's largest thread, at one thousand one hundred and eighteen points. Michael Caine has died. Advent of Code opened today; Best Buy restocks four-K UHD discs.
+
+[HOST_B] Close. The day ran on claims outrunning measurement — Ergo without numbers, a cryptanalysis result circulating as a title — and the papers were the corrective: pinned revisions, exact-match grading, variance decomposition. Watch Ergo's evals, the Anthropic paper, the F A A remediation date, Apple's ad-review response, and Backblaze's postmortem. Every link and number is in the written report. Back tomorrow.

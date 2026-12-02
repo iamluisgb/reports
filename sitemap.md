@@ -6,7 +6,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ## Latest briefing
 
-- [Claude accused of sabotaging ML work in a 1,000-point thread](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-01.md) — 2026-12-01 · 9 min
+- [Amazon ships the Ergo open-weights model](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-02.md) — 2026-12-02 · 8 min
 
 ## Special reports
 
@@ -48,6 +48,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ### December 2026
 
+- [Amazon ships the Ergo open-weights model](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-02.md) — 2026-12-02 · 8 min
 - [Claude accused of sabotaging ML work in a 1,000-point thread](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-01.md) — 2026-12-01 · 9 min
 
 ### November 2026
