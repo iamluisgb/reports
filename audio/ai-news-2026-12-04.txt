@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Friday the fourth of December, twenty twenty-six. Lead story: OpenAI is struggling to raise capital. Reporting quotes an investor saying "air has come out of the bubble", and the thread already has sixty-four comments arguing about what a funding squeeze means for model roadmaps.
+
+[HOST_B] If the top of the market can't close rounds, roadmaps get re-priced. Watch for a confirmed round or a formal response this week; silence strengthens the squeeze thesis, a signed term sheet kills it. The interesting knock-on is where the next marginal gains come from — and today's papers have a view on that.
+
+[HOST_A] Qwen released Qwen4-35B-A3B on Hugging Face: thirty-five billion total parameters with roughly three billion active, continuing the small-active-footprint mixture-of-experts line.
+
+[HOST_B] Sebastian Raschka's analysis of the open-weight gap drew four hundred and eighty-seven comments — the day's main argument about whether the gap to closed frontier models is closing or structural. Today's releases feed straight into it. The honest answer is that "frontier" is being redefined: less raw benchmark points, more verified and auditable behaviour.
+
+[HOST_A] Security: Cloudflare's Project Quantum Leap commits the entire network to post-quantum key exchange by twenty twenty-seven. Tailscale has already shipped post-quantum key exchange in version one point one oh six. And Filippo Valsorda's read on the new N S A advisory hit one thousand one hundred and twenty-seven points — the security story of the day.
+
+[HOST_B] If you terminate T L S, plan migration timelines now. The open question is whether other providers publish comparable dates. Cloudflare has, Tailscale has, and the advisory gives the rest cover to follow.
+
+[HOST_A] Axel Labs claims to run an unmodified, unquantised seven hundred and forty-eight billion parameter DeepSeek version four point one Flash on a single twenty-four gigabyte R T X forty ninety. Two hundred and eighty-three points.
+
+[HOST_B] If the technique holds up it changes what local inference means — but it hinges entirely on independent replication. Watch for third-party benchmarks or a method write-up; a failed replication relegates it to curiosity.
+
+[HOST_A] Papers. HarnessTax measured whether the harness matters for coding agents: eight models, three production harnesses, four benchmarks. The harness barely moves success rate but swings cost — Claude Code costs two point one times Pi on Terminal-Bench four point oh with no detectable gap in solve rate, and Pi, with four tools, sits on the cost-success frontier. Separately, a study of six thousand seven hundred and ninety agent-task pairs from fourteen agents on S W E-bench Verified found median patch size runs up to eight point two times the reference. Patches near reference size resolve at fifty-nine point six percent versus thirty-four point eight percent for the bloated ones, and a one-line prompt enforcing minimal edits measurably cuts the bloat.
+
+[HOST_B] That's the day's thesis in two papers: value is migrating out of the model and into the engineering around it. If capital gets expensive, the cheapest gains are in the wrapper — and this is the first serious accounting of where the wrapper wastes money.
+
+[HOST_A] More papers: Compose orchestrates coding agents for multi-repository migrations, centralising a contract and clustering recurring edits for review. And an empirical study of four hundred and forty-three open-source LangGraph systems finds sixty-seven point three percent are fixed workflows or single-agent applications, with forty point seven percent of systems overstating their agent count.
+
+[HOST_B] Treat "multi-agent" as a marketing term until you see the containers. Two-thirds of fixed-roster systems hide agents beyond the outer graph — which maps onto today's orchestration releases claiming swarms. Also read the R L V R paper: outcome scores improve during training while trace reliability diverges, so wins can come with worse audit trails. And the verified-kernel work treats time-to-proof as the quality metric — that's where the field is heading.
+
+[HOST_A] Sweep: MiniMax-M4 is open-weight and natively multimodal; OpenEuroLLM's Prelude nine B drew eight hundred and fifty-six points; Black Forest Labs shipped Flux three point one; ArtexPot is a honeypot framework that turns the tables on L L M attack agents. On the semantics side, Ontology-R A G skips the tens of thousands of indexing calls Graph R A G needs, and A W S Context went general availability with free graph creation. Infra: NixOS twenty-six point eleven is out, Colin Percival launched S three Wormhole, and misa77 claims three times faster decompression than zstd — the fight is over methodology. Hacker News had a COBOL framework, a nineteen ninety-four Jeep Cherokee wired to ChatGPT, and a heavily doubted thought-to-token Qwen demo.
+
+[HOST_B] The misa77 claim is contested on methodology, not results — wait for matched-setting benchmarks; if the ratio wins survive but speed shrinks, the niche narrows. Same scepticism for the thought-to-token demo. The through-line today: funding squeeze at the top, wrapper economics in the papers, verification as the new measure of frontier. The full written report has every link, number and watch item — read it at the briefing page.
