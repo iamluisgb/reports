@@ -6,7 +6,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ## Latest briefing
 
-- [OpenAI's capital raise stalls](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-04.md) — 2026-12-04 · 9 min
+- [AI may have rediscovered an NSA-era ECC attack](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-05.md) — 2026-12-05 · 9 min
 
 ## Special reports
 
@@ -48,6 +48,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ### December 2026
 
+- [AI may have rediscovered an NSA-era ECC attack](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-05.md) — 2026-12-05 · 9 min
 - [OpenAI's capital raise stalls](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-04.md) — 2026-12-04 · 9 min
 - [NSA orders immediate post-quantum migration](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-03.md) — 2026-12-03 · 10 min
 - [Amazon ships the Ergo open-weights model](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-02.md) — 2026-12-02 · 8 min
