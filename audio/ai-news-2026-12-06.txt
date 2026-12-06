@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Sunday the sixth of December, twenty twenty-six. Lead story: Anthropic and OpenAI have issued a joint statement confirming recent advances against classical public-key cryptography — an unusually coordinated announcement from two competing labs. The Hacker News thread sits at one thousand and forty-one points with seven hundred and eleven comments, and it's doing the technical analysis the statement itself doesn't.
+
+[HOST_B] The coordination is the signal. Two labs that agree on little else agreeing on this means the people maintaining the internet's trust layer have concluded the classical-curve rumours are credible enough to act on before any attack is public. This is a migration story, not a breach story — nothing has been demonstrated yet.
+
+[HOST_A] The rumours are hardening. A write-up titled "Yes, P two fifty-six is probably cooked" walks through the discrete-log attack chatter now circling the NIST curves, and John Cook's summary notes the speculation has acquired named parameters — one hundred and sixty-six points, working cryptographers arguing in public.
+
+[HOST_B] What settles it: a published attack with reproducible parameters, or a NIST statement on the classical curves. Until then, treat the post-mortems as the least urgent part of the week — the operational responses are already shipping, as you're about to hear.
+
+[HOST_A] Two OpenSSH moves in one weekend. First, a fresh commit adds composite M L D S A eighty-seven with E C D S A P three eighty-four hybrid keys to portable OpenSSH — hours old, rank two on the front page. Second, ssh-keygen has flipped its default generated key type to E C D S A NIST P three eighty-four — five hundred and ninety-seven points.
+
+[HOST_B] The default change is live now. If you provision host keys or pin key types in C I, check your scripts, your images and your old clients before they meet a new host key. Watch whether distros ship the hybrid types by default — hybrid keys in stable releases confirms; the discrete-log rumours fading is the walk-back.
+
+[HOST_A] A deadline story: the E F F warns that a provision in next week's defence bill would create new legal exposure for end-to-end encrypted messaging. The vote is next week, so the language either survives into law or gets stripped in conference.
+
+[HOST_B] Watch the final bill text — the provision's presence or absence is the whole story. If it survives, expect the fight over encrypted messaging to move to the courts; if it's stripped, that tells you where the votes actually were.
+
+[HOST_A] On the agent beat: Mistral has launched Vibe, a coding agent targeting large, messy repositories — navigation and edits across "chonky" codebases rather than single-file tasks, three hundred and seventy-one points. And the day's most-discussed piece, "Your attention costs one hundred thousand dollars" — one thousand one hundred and twenty-seven points, four hundred and sixty-six comments.
+
+[HOST_B] Those two are the same argument: the bottleneck has moved from generating code to deciding what deserves a senior engineer's eyes. Adjacent to that, a piece arguing agent memory should follow the bitter lesson — learned, general mechanisms over hand-crafted structure — two hundred and thirty-three points, seventy-six comments, and the debate stays unresolved.
+
+[HOST_A] Papers. GAPMem separates explicit preferences mined from dialogue from implicit ones consolidated across memories, binds each to source evidence and typed graph relations — applicability, exclusions, conflicts — and filters before ranking, not after. On three CUPID cases, scenario-aware preference retrieval hit F one zero point eight two three five against full-history baselines. Also Plato's Key from Stanford's Hazy Research on one L L M reusing another's representations — forty-eight points — and GLANCE, decoding heard speech from intracranial recordings without word-onset labels.
+
+[HOST_B] Note the tension: GAPMem bets on hand-crafted typed structure, which the bitter-lesson thread argues against. Watch which one ships numbers at scale first. And the deeper pattern — both papers are retrieval-under-alignment problems, matching representations across different spaces, the same shape as PharmkGPT's knowledge-graph R A G for biomedical questions and G L I, a learned index for dynamic graph search. The field is spending effort on filtering and matching, not bigger generators.
+
+[HOST_A] Sweep: Google Play Integrity is locking custom Android builds out of an expanding set of apps — eight hundred and twenty-four points, four hundred and thirty-seven comments, effectively a kill switch for non-Google operating systems. OpenEMR instances are under active attack — patch and get them off the open internet. An official discussion on rewriting ESLint in Rust has opened, two hundred and fifty-two points. ESA's Gaia catalogue maps two billion stars. Linux seven point three boots on a stock four-megabyte Macintosh Plus. A retrospective marks twenty years of the Debian OpenSSL weak-R N G bug and DKIM's unlucky timing. And R S S still works — three hundred points.
+
+[HOST_B] For the Rust rewrite, watch for a formal R F C with benchmarks — that confirms; closure without one kills it. For Play Integrity, watch whether the documented app list keeps growing without comment. That's the briefing — the full written report, with every link and paper, is at the index. Read it there.

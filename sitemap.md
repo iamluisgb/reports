@@ -6,7 +6,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ## Latest briefing
 
-- [AI may have rediscovered an NSA-era ECC attack](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-05.md) — 2026-12-05 · 9 min
+- [Anthropic and OpenAI issue joint statement on cryptography](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-06.md) — 2026-12-06 · 8 min
 
 ## Special reports
 
@@ -48,6 +48,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ### December 2026
 
+- [Anthropic and OpenAI issue joint statement on cryptography](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-06.md) — 2026-12-06 · 8 min
 - [AI may have rediscovered an NSA-era ECC attack](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-05.md) — 2026-12-05 · 9 min
 - [OpenAI's capital raise stalls](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-04.md) — 2026-12-04 · 9 min
 - [NSA orders immediate post-quantum migration](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-03.md) — 2026-12-03 · 10 min
