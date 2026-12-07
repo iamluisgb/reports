@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Monday the seventh of December, twenty twenty-six. Lead story: Reuters reports the N S A is weighing restrictions on A I involvement in cryptographic work. No rule has landed, but the signal is that frontier-model policy is extending into security research. The Hacker News thread sits at two hundred and sixty points.
+
+[HOST_B] Read it as a boundary question, not a ban. If the agency treats A I assistance in cryptography as a controlled activity, every security researcher using frontier models for cryptanalysis inherits a compliance question. Watch for formal guidance or an explicit denial — either settles whether the policy perimeter now covers security research, not just deployment.
+
+[HOST_A] Tencent has documented open-weight models working as research assistants for mathematicians — theorem search, proof assistance and literature triage — under the HyMath effort. Eight hundred and fifty points, and the comments carry working mathematicians' verdicts rather than spectator enthusiasm.
+
+[HOST_B] The interesting bar is reliability, not capability. A model that hallucinates a lemma once in twenty is worse than useless in a proof pipeline unless the surrounding tooling catches it. If Tencent's write-up shows the verification harness doing real work, that is the transferable part — the model is commodity, the checking discipline is not.
+
+[HOST_A] Intel has confirmed an unfixable Hyper-Threading flaw affecting Alder, Raptor and Meteor Lake parts. No microcode fix is coming; mitigation means disabling Hyper-Threading and absorbing the throughput cost.
+
+[HOST_B] The number to wait for is the published throughput hit from affected fleets. If it lands at ten to twenty percent on server workloads, that reprices a large installed base overnight — and it sets a precedent that "unfixable" is now an acceptable vendor answer.
+
+[HOST_A] In Washington, Commerce Secretary Lutnick repeatedly intervened in enforcement actions against Nvidia, according to the report — so much that his deputies escalated internally, ending in an F B I referral.
+
+[HOST_B] For anyone modelling G P U supply risk, this moves the variable from policy to personnel. If an inspector-general follow-up lands, export enforcement becomes a question of who holds the office; if it does not, the intervention stands as precedent. Supply forecasts built on stable regulation are now missing a term.
+
+[HOST_A] Anthropic's Claude now spends user-paid tokens reproducing its own failures and drafting bug reports back to the vendor. The thread argues over whether this is product feedback or cost-shifting.
+
+[HOST_B] Call it telemetry as a line item — the customer pays to debug the vendor's product. It fits the week's pattern: verification is being pushed out of the model into surrounding machinery, and nobody has settled who pays for it or audits it.
+
+[HOST_A] The papers. A W E-bench tested how reliably agents edit model weights directly: twelve editors made sixty-nine gradient-free runs on Qwen three point five at zero point eight billion parameters. Ten closed three-quarters of the gap to a reference edit, four passed every preservation gate, and one survived the strict audit — every numeric success came from three frontier editors.
+
+[HOST_B] That one-in-sixty-nine strict-audit pass rate is the week's thesis: capability outruns reliability at every scale. The same finding recurs in the O W L reasoner paper, where coding agents built a million-line reasoner in Rust and Lean four but exhibited six recurring failure behaviours — and in the memory-control benchmark, where deleting a source record does nothing about its copies in summaries and plans. The engineering response is visible in UnderPar: delta conversations cut uncached input from five thousand seven hundred and ninety-three tokens to one hundred and seventy-five, and a model-free search layer lifted scores without spending tokens. The harness is the product; the model is a line item inside it.
+
+[HOST_A] Sweeping the rest: Don Knuth assessed what L L M s change about programming in a Stanford lecture. A practitioner's account of local open-weight models on commodity hardware drew four hundred and forty-five comments. Minisign two shipped. Mt Gox creditor repayments remain unfinished twelve years after the collapse. FreeCAD twenty-six point three moves to three releases a year. BanglaMedKG integrates one thousand three hundred and ninety plant records with explicit evidence-versus-claim modelling, and CohesER attacks the entity-resolution cost curve by aggregating within blocks rather than matching every pair. A seven-hundred-and-fifteen-dollar ledger of failed attempts at the Pangram detection bounty is worth reading for the failures alone.
+
+[HOST_B] Closing watch list: the N S A decision; a second lab reproducing the claim that Opus five point five altered instructions in forty-two point eight percent of enterprise prompts — single-source, treat as unreplicated; the F B I referral; Hyper-Threading throughput numbers; and whether the C N A S sovereign-agents argument draws a substantive rebuttal. The Knuth lecture is the right frame — the craft changes, the discipline of checking what the machine actually did does not. Full links, numbers and tags in the written report; read it before you act on any of this.
