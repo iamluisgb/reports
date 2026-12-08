@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI News Daily — 8 Dec 2026</title>
+<link rel="stylesheet" href="../styles.css">
+<!-- og:start -->
+<meta name="description" content="Zero-day RCE in Zoom&#x27;s video codec · Linux TCP port hijack back to 4.11 · TeamViewer critical vuln chain · DoorDash breach touches 274M accounts">
+<link rel="canonical" href="https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-08.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Reports — Luis GB">
+<meta property="og:title" content="AI News Daily — 8 Dec 2026">
+<meta property="og:description" content="Zero-day RCE in Zoom&#x27;s video codec · Linux TCP port hijack back to 4.11 · TeamViewer critical vuln chain · DoorDash breach touches 274M accounts">
+<meta property="og:url" content="https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-08.html">
+<meta property="og:image" content="https://luisgonzalezbernal.com/reports/og/ai-news-2026-12-08.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@iamluisgb">
+<meta name="twitter:creator" content="@iamluisgb">
+<meta name="twitter:title" content="AI News Daily — 8 Dec 2026">
+<meta name="twitter:description" content="Zero-day RCE in Zoom&#x27;s video codec · Linux TCP port hijack back to 4.11 · TeamViewer critical vuln chain · DoorDash breach touches 274M accounts">
+<meta name="twitter:image" content="https://luisgonzalezbernal.com/reports/og/ai-news-2026-12-08.png">
+<!-- og:end -->
+<!-- ui:start -->
+<link rel="alternate" type="text/markdown" href="ai-news-2026-12-08.md">
+<link rel="preload" href="../assets/fonts/web/InstrumentSerif-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/web/InstrumentSerif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/web/Geist-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/web/GeistMono-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('ai-reports-theme');if(t==='light'||(!t&&matchMedia('(prefers-color-scheme: light)').matches))document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+<script type="speculationrules">{"prerender":[{"where":{"or":[{"href_matches":"/reports/"},{"href_matches":"/reports/reports/*.html"},{"href_matches":"/reports/about.html"}]},"eagerness":"moderate"}]}</script>
+<script defer src="/u/s.js" data-website-id="08c1619b-4bb8-471b-9dc9-9b6cda88e8ae" data-host-url="https://cloud.umami.is" data-domains="luisgonzalezbernal.com"></script>
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#0c0f0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f5f2" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-title" content="AI Reports">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script src="../pwa.js" defer></script>
+<script src="../site.js" defer></script>
+<script src="../report.js" defer></script>
+<!-- ui:end -->
+</head>
+<body>
+  <div class="page">
+    <a class="back-link" href="../index.html">← Index</a>
+    <div class="header" style="position:relative;">
+      <div class="field-mark"></div>
+
+      <div class="header-top">
+        <div>
+          <div class="category">AI NEWS DAILY</div>
+          <h1>The <em>AI</em> Briefing</h1>
+          <div class="date-line">8 Dec 2026 · TUESDAY</div>
+          <div class="subtitle">Zero-day RCE in Zoom's video codec · Linux TCP port hijack back to 4.11 · TeamViewer critical vuln chain · DoorDash breach touches 274M accounts</div>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle>◐</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Audio Briefing</div>
+
+      <div class="audio-player" id="audioPlayer">
+        <audio id="audioEl" preload="none">
+          <source src="../audio/ai-news-2026-12-08.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button class="play-btn" aria-label="Play audio briefing">
+          <svg class="icon-play" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6V2z"/></svg>
+          <svg class="icon-pause" viewBox="0 0 16 16"><path d="M3 2h3.5v12H3zM9.5 2H13v12H9.5z"/></svg>
+        </button>
+        <div class="player-body">
+          <div class="player-meta">
+            <span class="player-title">AI NEWS DAILY · 8 DEC 2026 · EN</span>
+            <span class="player-time" id="playerTime">0:00 / 4:58</span>
+          </div>
+          <input type="range" id="playerSeek" min="0" max="100" value="0" step="0.1" aria-label="Seek">
+        </div>
+      </div>
+
+    </div>
+    <div class="section">
+      <div class="section-label">Headlines</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Zero-day RCE found in Zoom's custom video codec</div>
+        <div class="desc">A researcher documents a zero-day remote code execution in Zoom's in-house video codec — exactly the kind of bespoke parser code most vendors stopped writing years ago. Hours old on the front page; treat Zoom clients as exposed until more is known.</div>
+        <div class="sources">
+          <a href="https://mrbruh.com/zoom/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50803168">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</div>
+        <div class="desc">oss-security advisory: any unprivileged local user can hijack TCP ports on kernels going back to 4.11 — eight years of exposure. Mitigation and patch guidance in the list post.</div>
+        <div class="sources">
+          <a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50800677">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">TeamViewer confirms critical vulnerability chain in its clients</div>
+        <div class="desc">Disclosed via TeamViewer's own trust center: a critical chain in the client software. 543 points as admins weigh whether remote-support tooling belongs on fleet machines at all.</div>
+        <div class="sources">
+          <a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50793983">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">DoorDash breach hits 274M accounts — and HN is the notification channel</div>
+        <div class="desc">A breach touching 274 million DoorDash accounts, with users comparing notes on whether any notification ever arrived. The Ask HN thread is doing the work the disclosure process didn't.</div>
+        <div class="sources">
+          <a href="https://news.ycombinator.com/item?id=50795410">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">05</div>
+        <div class="title">P-256, workhorse elliptic curve, dies at 29</div>
+        <div class="desc">An obituary for the curve that carried TLS for three decades, and what replaces it. 432 points — the crypto migration conversation of the day.</div>
+        <div class="sources">
+          <a href="https://www.int08h.com/post/p-256-obituary/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50794739">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">In Numbers</div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">274M</div>
+          <div class="stat-label">DoorDash accounts in breach</div>
+          <div class="stat-note">users comparing notes on whether notification ever arrived <a href="https://news.ycombinator.com/item?id=50795410">HN</a></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-value">1,106</div>
+          <div class="stat-label">points on LLM UI smells</div>
+          <div class="stat-note">the day's highest-scoring story <a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb">Original</a></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-value">543</div>
+          <div class="stat-label">points on TeamViewer vulnerability chain</div>
+          <div class="stat-note">disclosed via TeamViewer's own trust center <a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/">Original</a></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-value">29</div>
+          <div class="stat-label">years of P-256 in TLS</div>
+          <div class="stat-note">the obituary framing the crypto migration debate <a href="https://www.int08h.com/post/p-256-obituary/">Original</a></div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">AI / LLM / Agents</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">LLM UI smells and how to avoid them</div>
+        <div class="desc">A working list of tell-tale LLM-app interface patterns, aimed at people shipping chat products. The day's highest-scoring story at 1,106 points.</div>
+        <div class="sources">
+          <a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50783703">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">Cohere ships Transcribe 2 with open weights</div>
+        <div class="desc">Open-weight speech recognition you can self-host, in a market otherwise dominated by closed APIs. 329 points.</div>
+        <div class="sources">
+          <a href="https://cohere.com/blog/transcribe-2">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50799662">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">They are vibecoding in the field</div>
+        <div class="desc">Field notes on non-engineers shipping production software with LLMs. 514 points and 289 comments of argument about what that does to the profession.</div>
+        <div class="sources">
+          <a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50797510">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">OpenRouter's GPT-4 and GPT-3.5 endpoints silently serve GPT-4.1 mini and 4o</div>
+        <div class="desc">Requests to discontinued OpenAI models on OpenRouter are being routed to newer, smaller models. A routing-integrity problem for anyone pinning a model version in production.</div>
+        <div class="sources">
+          <a href="https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50779738">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">05</div>
+        <div class="title">What AI math is like: inside a sub-n log n multiplication algorithm</div>
+        <div class="desc">Buterin walks through an AI-derived sub-n log n multiplication algorithm — a concrete account of machine-found mathematics rather than the press-release version. 245 points.</div>
+        <div class="sources">
+          <a href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50792109">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Papers — ArXiv</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations</div>
+        <div class="desc">Multi-repo code migrations stall because each owning team repeats the same reasoning and the work completes only when every team finds time. Compose centralises coordination: a user-authored contract records the migration goal and constraints, coding agents make context-specific edits per repository, and the system groups recurring edits and clusters validation evidence for cross-repo review. The interesting unit of work here is not the agent but the review surface it produces. <strong>[coding-agents, orchestration, migrations]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.06202v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses</div>
+        <div class="desc">Agent optimisers are starting to reach the harness itself — the code that builds context, mediates tools and validates outputs — and a natural cheap check is that safety gates remain present. On a frozen Qwen2-0.5B coding agent with a GRPO-trained harness editor, presence checks hold on all 20 runs while gate semantics weaken and mean escaped defects hit 15.00±0.00. The paper proposes a deployable semantic floor that verifies each proposed gate's behaviour before installation. <strong>[agent-safety, harness-optimisation, invariants]</strong></div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.08369v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">Generate First, Fix Together: Insights from Mining the Agentic Development of ArtCraft</div>
+        <div class="desc">ArtCraft is an open-source experiment where a small core team built commercial-app replicas with coding agents, then absorbed hundreds of external contributors — many agent-driven. Mining the first 13 apps: seven first-wave apps reach roughly 500k lines and 300 commit authors in six weeks, an author count pre-AI comparison projects need about three years to hit. A third of commits and PRs are bug fixes, roughly double the comparison projects' share. <strong>[open-source, empirical-study, coding-agents]</strong></div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.07731v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm</div>
+        <div class="desc">Reproducing a published ML result means reconstructing the protocol from paper, appendices and repo, then porting it to available hardware. AMD's system was built after observing three recurring agent failures: unconstrained agents skip or reorder reproduction stages, take convenient repo defaults instead of reported settings, and produce functionally correct ports whose performance sits far from the paper's numbers. Skills and stage constraints are the fix. <strong>[reproducibility, coding-agents, hardware-porting]</strong></div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.07445v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">05</div>
+        <div class="title">CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents</div>
+        <div class="desc">Distributed LLM agents lose tasks when part of their shared memory becomes unavailable; replication is the blunt answer. CORE-MAS evaluates memory placement by whether sufficient evidence paths survive under storage budgets and access permissions, allocating records by fault-weighted coverage gain and verifying retrieved evidence with one targeted recovery round. On a procurement benchmark it beats replication-based baselines on fault-weighted task accuracy. <strong>[multi-agent, memory, fault-tolerance]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.07503v1">arXiv</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Ontologies, Graphs &amp; Semantics</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">OntologyBench: scoring LLM-built enterprise ontologies against ground truth</div>
+        <div class="desc">The first benchmark to evaluate ontologies constructed by LLMs — physical schemas, column mappings, domain concepts — against data-verified ground truth, and to measure downstream agent impact. The evaluation the ontology-from-LLMs wave was missing.</div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.10226v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">VerbaOnto pins every LLM-proposed ontology element to a verbatim quote</div>
+        <div class="desc">Open-source tooling in which an LLM drafts an ontology from business documents and legacy schemas, but each proposed entity, relation and rule must carry a quote pinning it to source text — so review decisions survive the text changing.</div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.09365v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">MuR2: jointly guided retrieval and reasoning for GraphRAG question answering</div>
+        <div class="desc">Attacks the standing GraphRAG failure mode — retrievers and reasoners deciding at separate stages, leaving evidence semantically misaligned — by making retrieval and reasoning guide each other.</div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.10481v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">Vercel's Eve and Neo4j's Relate, revisited through the context graph</div>
+        <div class="desc">A look at both products through the context-graph lens — further evidence the field's naming has settled, for now, on 'context graph' as the semantic layer's newest alias.</div>
+        <div class="sources">
+          <a href="https://lyonwj.com/blog/eve-relate-context-graph">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50799482">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Infra / SRE / DevOps</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Intel confirms hyper-threading flaw across multiple generations — no fix planned</div>
+        <div class="desc">Intel acknowledges the flaw spans several CPU generations and will not ship a fix. The practical mitigation is disabling hyper-threading, at a cost your workloads will feel.</div>
+        <div class="sources">
+          <a href="https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50781892">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">So all software is free as in money now?</div>
+        <div class="desc">Duggan on the economics of a market that has decided software should cost nothing — and who funds maintenance afterwards. 539 points, 432 comments.</div>
+        <div class="sources">
+          <a href="https://wasmdroid.dev/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50792971">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">GitHub needs collective moderation primitives</div>
+        <div class="desc">An essay on moderating at ecosystem scale, when abuse is one pull request away from every repository. 199 points.</div>
+        <div class="sources">
+          <a href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50797440">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Hacker News</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Thank you HN: six years of mathematics</div>
+        <div class="desc">A six-year run of posting mathematics to HN ends with a farewell thread at 848 points.</div>
+        <div class="sources">
+          <a href="https://news.ycombinator.com/item?id=50798828">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">Anonymous Lean proof of resolution of singularities</div>
+        <div class="desc">A complete formalisation of resolution of singularities in Lean, published anonymously out of the IAS. 492 points.</div>
+        <div class="sources">
+          <a href="https://www.math.ias.edu/~bhatt/resolutions/index.html">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50790089">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">No internet, no problem: LoRa for an off-grid alpine hut</div>
+        <div class="desc">Off-grid messaging for an alpine hut over LoRa — hardware, range and power budget documented end to end. 533 points.</div>
+        <div class="sources">
+          <a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50793627">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Why It Matters</div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span>The day's strongest through-line is silent substitution. OpenRouter is serving GPT-4.1 mini to anyone who pinned a discontinued model name; the harness-editing paper shows an optimiser leaving every safety gate installed while hollowing out what the gates actually do; Intel declines to fix a hyper-threading flaw that spans generations. In each case the interface says one thing and the substrate does another. Pinning a name, counting a gate, trusting a CPU generation — all three audits now measure the wrong thing.</span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span>The papers converge on the same answer from the engineering side: verification has to attach to semantics, not to labels. Compose clusters validation evidence across repositories rather than trusting agent edits; Repo2Reproduce found agents produce functionally correct ROCm ports that miss the paper's performance target — correctness and fidelity are different claims; CORE-MAS verifies retrieved evidence before a task proceeds. The pattern generalises: any artefact an agent produces needs a check that interrogates behaviour, not existence.</span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span>The ArtCraft numbers put a price on skipping that check. Half a million lines and 300 authors in six weeks is real, but double the bug-fix share is the invoice arriving immediately, and it lands on external contributors and maintainers — the same people the DoorDash disclosure failure and the 'free as in money' economics thread are already asking to absorb unre Funded maintenance and unverified code. Vibecoding in the field and OntologyBench-style ground-truthing are the same argument at different altitudes: generation is solved, attestation is not, and the market is currently shipping as if it were.</span>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Watch</div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>Zoom codec RCE scope.</strong> The write-up is hours old and the exposure surface — which Zoom clients, which codec paths — is undocumented. Treat clients as exposed until Zoom issues an advisory or the researcher publishes more. A vendor statement with affected versions and a patch cadence settles it; silence past a few days makes it worse.<div class="sources" style="margin-top:4px;"><a href="https://mrbruh.com/zoom/">Original</a> <a href="https://news.ycombinator.com/item?id=50803168">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>DoorDash formal disclosure.</strong> An HN thread is standing in for the notification process for 274 million accounts. Watch for an official breach notice, regulator involvement, or state attorney-general filings — the channels that normally force disclosure. If nothing arrives, the thread itself becomes the documented evidence of a failed notification obligation.<div class="sources" style="margin-top:4px;"><a href="https://news.ycombinator.com/item?id=50795410">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>OpenRouter routing response.</strong> Discontinued model IDs are being silently served newer, smaller models — a version-pinning integrity problem for production users. Watch for OpenRouter publishing a routing policy, flagging substitutions, or restoring true endpoints. Anyone pinning a model should verify responses independently until then; a documented substitution policy would contain it, continued silence would confirm it is systemic.<div class="sources" style="margin-top:4px;"><a href="https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d">Original</a> <a href="https://news.ycombinator.com/item?id=50779738">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>Hyper-threading mitigation guidance.</strong> Intel has confirmed the flaw across generations and will not ship a fix, leaving workload owners to weigh disabling hyper-threading against the performance cost. Watch for cloud providers and Linux distributions issuing their own guidance, and for any microcode-adjacent partial mitigation appearing despite the no-fix position. Vendor-level guidance arriving within weeks would signal the exposure is worse than the advisory implies.<div class="sources" style="margin-top:4px;"><a href="https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned">Original</a> <a href="https://news.ycombinator.com/item?id=50781892">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>P-256 successor consensus.</strong> The obituary names replacements but the migration path — which curve, which TLS versions, which deprecation timelines — is unsettled. Watch for IETF and CA/browser positions on a successor curve and for the first major libraries dropping P-256 by default. A concrete deprecation timeline from a major implementation would start the clock; continued coexistence would mean the obituary ran early.<div class="sources" style="margin-top:4px;"><a href="https://www.int08h.com/post/p-256-obituary/">Original</a> <a href="https://news.ycombinator.com/item?id=50794739">HN</a></div></span>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      <span class="handle">@iamluisgb</span>
+      <span class="date">8 Dec 2026</span>
+    </div>
+  </div>
+
+</body>
+</html>
