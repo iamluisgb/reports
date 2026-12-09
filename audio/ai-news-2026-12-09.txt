@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Wednesday the ninth of December, twenty twenty-six. Lead story: Google ships Nano Banana three, its third-generation image model, under the Gemini banner. The announcement cleared one thousand points on Hacker News within a day.
+
+[HOST_B] A thousand points in a day means the community treated it as news, not marketing. If you run generation or editing in a pipeline, benchmark it against whatever you use now — the interesting question is whether it shifts the default, not whether it demos well.
+
+[HOST_A] HashiCorp has disclosed a compromise of its continuous-integration infrastructure, tracked as H C S E C twenty twenty-six dash sixty-four. If you consume Terraform, Vault or Consul artifacts, re-verify checksums and provenance today.
+
+[HOST_B] This is a supply-chain event, not a product bug. Watch the scope: which builds, which time window, whether any signed artifacts are affected. A published indicator list settles it; silence past the usual disclosure cycle is itself a signal.
+
+[HOST_A] The EU's Chat Control mass-scanning proposal is back in legislative form despite earlier rejection. Eight hundred and twenty-two points on the thread — client-side scanning is the sticking point for anyone shipping end-to-end encryption in Europe.
+
+[HOST_B] Watch which committee picks it up and whether client-side scanning survives amendment. Any carve-out for end-to-end encryption kills the worst case; the earlier rejection proves the votes exist to extract one.
+
+[HOST_A] OpenRouter published its State of AI report for twenty twenty-six — token spend and model usage across its routing layer, the closest thing to a census of production workloads. Alongside it, GitHub positions Copilot Fusion one as a coding agent at one-third the cost of frontier alternatives.
+
+[HOST_B] Cost-per-task is becoming the buying criterion, and a new arXiv paper explains why that axis is real. Measuring five hundred and four sessions in the puq agent, it finds the harness — not the model — commits most of the tokens: tool output re-bills context at nought point three nine to nought point four nine tokens per character, and four defect classes silently re-pay for context already cached. Harness savings compound across every call; model savings do not.
+
+[HOST_A] Two more papers. SpecBench gives coding agents one hundred and fifty tasks in five languages from a behavioural spec and an empty workspace, verified by sixteen thousand five hundred and ninety-seven unit tests through the public interface alone — no design decisions leaked into the prompt. EconSecBench runs forty-eight business scenarios across ten models, two thousand eight hundred and eighty episodes, and finds every model loses money under adversarial pressure, with loss rates from five point six to seventy-four point three percent. Nine of ten lose money even in benign settings.
+
+[HOST_B] That second result sits awkwardly next to the week's push to put agents in front of contracts and payments. Until compressed, lossy context carries guarantees, the defensible deployment is agent-proposes, human-disposes for anything with a price attached. Meanwhile verification is becoming the delivery contract: SpecBench grades only through the interface, Google's Anneal discharges Rust proof obligations in Lean four. Expect gates to move into the agent loop, where a failure triggers repair rather than a ticket.
+
+[HOST_A] Quick hits. Donald Knuth lectured on Claude; the write-up drew eight hundred and forty-one points and five hundred and sixty comments. A Michigan researcher argues LLM usage restrictions choke cryptanalysis — three hundred and twenty-nine points. Local LLM development pulled three hundred and twenty-four comments of sceptics versus converts. The Noesis benchmark puts enterprise RAG confabulation above ten percent across four query regimes. And a frozen vision-language model generating a five hundred and twelve pixel image in a single decision keeps the autoregressive-versus-diffusion argument alive.
+
+[HOST_B] Three papers this week share a theme — agents managing their own context and cost. Agentic-Grep keeps grep as the retrieval primitive and adds feedback-trained reranking, killing per-repository index maintenance. Context Bookmarking compresses long-horizon context but leaves a deterministic pointer per removed observation, so one load call recovers it exactly. And QScientist searches quantization schemes co-designed with G P U kernels, beating the Pareto frontier of existing methods in a four-hour run.
+
+[HOST_A] The rest in one pass: Cloudflare's unified command-line tool reached one point oh; R2 pricing changes land in twenty twenty-seven, so model the delta before locking multi-year commitments. Chrome moved config signing to a hybrid M L D S A plus P two fifty-six scheme — post-quantum signatures beyond T L S. An Allstate chief executive called a deliberate outage necessary; read it as an S R E case study in change management. Lawmakers are probing the identity-verification firms holding your documents. Alexander Alpöge claims proofs of A B C, Vojta and other major conjectures — seven hundred and seventeen comments, verification will take months. And Derek Lowe on the Iowa lead detonation, plus the economics that emptied the antibiotic pipeline.
+
+[HOST_B] That's the briefing. The full written report — every paper, thread and watch item — is at the link in the show notes.
