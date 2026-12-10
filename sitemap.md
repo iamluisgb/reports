@@ -6,7 +6,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ## Latest briefing
 
-- [Google ships Nano Banana 3](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-09.md) — 2026-12-09 · 9 min
+- [US draft bill targets publication of open-weights models](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-10.md) — 2026-12-10 · 9 min
 
 ## Special reports
 
@@ -48,6 +48,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ### December 2026
 
+- [US draft bill targets publication of open-weights models](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-10.md) — 2026-12-10 · 9 min
 - [Google ships Nano Banana 3](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-09.md) — 2026-12-09 · 9 min
 - [Zero-day RCE in Zoom's video codec](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-08.md) — 2026-12-08 · 9 min
 - [NSA weighs curbs on AI-assisted cryptography](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-07.md) — 2026-12-07 · 9 min

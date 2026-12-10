@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Thursday the tenth of December, twenty twenty-six. Lead story: draft legislation from Representative Sara Jacobs' office — the SAFE A I Act — would gate publication of open model weights. The bill text is live now; commentary is still forming.
+
+[HOST_B] Read the text before the takes settle. The question is whether the gate applies to publication itself or only to commercial redistribution, and whether amendments carve out frontier-adjacent open models like Moonshot's Kimi. Which labs quietly back it tells you the real target.
+
+[HOST_A] Two zero-days under active exploitation. Cisco Secure Email Gateway has an unauthenticated code-injection flaw yielding root — Cisco confirms in-the-wild use. FortiManager has an authentication bypass rated nine point six on the C V S S scale, confirmed exploited per advisory F G I R twenty-six two-ninety.
+
+[HOST_B] Both are managed-file-transfer-class holes — patch now, check exposure. Watch for C I S A catalog additions and pivots from initial access to data theft. A third Fortinet advisory in short order settles whether this is a pattern or a run of bad luck.
+
+[HOST_A] Court filings allege Dario Amodei personally approved downloading five million books from LibGen for Anthropic's training corpus — eight hundred and forty points, four hundred and sixty-four comments on Hacker News.
+
+[HOST_B] The filings matter because a fair-use ruling either legalises the LibGen pattern or prices it out — the judge's ruling on copied works is the fork. Watch for Anthropic's response; eight hundred and forty points says readers see more than discovery noise here.
+
+[HOST_A] Anthropic itself moved on three fronts: Explore, an app store for Claude artifacts; a B B C-reported effort to block Claude cracking security systems; and context — the UK A I Safety Institute, A I S I, benchmarked Moonshot's Kimi K three point one Pro against Claude Mythos five on its new cyber ranges, with comparable performance from an open model.
+
+[HOST_B] That's the tension in one day: capability spreading to open models while Anthropic builds clampdowns and Jacobs drafts weight-gates. If other institutes adopt the A I S I ranges as standard capability disclosure, open models matching frontier cyber capability either kills the dual-use debate or confirms it.
+
+[HOST_A] Papers. A pre-registered cross-provider study — eight thousand five hundred and twenty planned cells, six models from five providers, every request metered at a gateway with cache accounting — quantifies six ways coding-agent cost estimates break. Code mode was cheaper per task for DeepSeek, down twenty-one point eight percent, and g p t six luna, down sixteen point six percent — pricing tokens without cache accounting reverses the sign entirely.
+
+[HOST_B] Companion finding: one M four checkpoint across eight coding harnesses on two hundred and thirty tasks — top scores converge, but per-task token cost varies nearly threefold. The model is the cheap part — the harness and the metering matter more than the model card, and almost nobody meters properly.
+
+[HOST_A] Memory and safety papers. post-graph-rag adds half-life decay, a self-auditing concept overlay and update-only tombstoning to agent memory in Postgres, evaluated across seven paired suites. BadCarrier formalises GraphRAG retrieval and shows source text that never ranked can still deliver a prompt injection. D T Lab serves one hundred and thirteen real scientific tools over M C P with six hundred and twelve expert-reviewed red-team tasks. And TRACE beats G R P O by twelve point eight percentage points on FrozenLake by having the policy refine its own failed rollouts.
+
+[HOST_B] The pattern: memory and safety are becoming database and platform engineering, not prompt engineering. The retrieval layer is now a threat surface with formal results behind it. If you run GraphRAG in production, BadCarrier is your threat model.
+
+[HOST_A] Sweep: HashiCorp confirmed unauthorised access in its continuous-integration systems — advisory H C Sec twenty-six sixty-four, updated the ninth of December. A Backblaze tracking pixel sent file names to LinkedIn. Kyle Cascade held a billion concurrent connections on one laptop. WeightSpace Labs trained Theta, a foundation model over model weights rather than tokens — five hundred and twenty-seven points. Soghoian's argument that the N S A shouldn't pick the next internet crypto primitives took nine hundred and thirty-one points, the day's biggest policy fight. OpenAI published its own water and electricity figures. Carmack's anti A I question drew one thousand two hundred and seventy-three comments. Kodak revived microfilm. Olo shipped a from-scratch Linux desktop with Be O S sensibilities, SwiftCrossUI runs Swift U I interfaces on Linux, Windows, Android and the web, and there's a working tour of swap, zram and zswap as RAM prices bite.
+
+[HOST_B] That's the briefing. The full written report — every paper, every number, every link — is on the site. Measure your costs honestly, govern your own memory stores, red-team your own tool surfaces. Back tomorrow.
