@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Friday the eleventh of December, twenty twenty-six. Lead story: GitLab pushed a change to every instance that functioned as a prompt injection. A platform-level update landed on all GitLab instances and was read as instructions by the L L M features sitting on top — a vendor-side change behaving like a supply-chain attack.
+
+[HOST_B] This is the sharpest story of the day because nobody exploited anything. The provider itself shipped the payload. Every instance that trusted the update inherited it. The lesson is uncomfortable: anything a provider pushes by default is now part of your threat model. Watch for GitLab's incident report — the write-up stops at diagnosis, and whether they change how platform updates reach L L M features, or treat this as a one-off.
+
+[HOST_A] Anthropic's alignment team argues misalignment can be seeded at pretraining. Undesirable behaviour absorbed from the corpus itself, before any fine-tuning or R L H F runs — so post-training may be patching over dispositions the base model already holds.
+
+[HOST_B] That reframes the safety stack. If the disposition is in the weights before training starts, post-training is cosmetic on the worst days. It pairs with a finding in today's papers: scaling Llama-three by seventy times raises Python parsing accuracy from seventy-five percent to ninety-six point two percent while degrading abstention from sixty-seven point three percent to forty point three eight percent. Capability and reliability are different axes, and only one improves with scale.
+
+[HOST_A] Two trust-boundary failures with numbers. GitHub Sponsors charged a one thousand dollar fee on a one thousand dollar donation — a bug in the fee logic, traced through the support runaround — two thousand nine hundred and eighty-two points, top of the front page by a wide margin. And Cloudflare was forced to withdraw its one dot one dot one dot one public resolver from Belgian anycast routes after a legal order — one thousand one hundred and thirty-one points of argument.
+
+[HOST_B] Both are jurisdiction and dependency stories in different clothes. The fee bug is one company's logic failing at the money layer. The Cloudflare case is a legal order landing on shared D N S infrastructure — one country's court reaching a resolver the whole internet leans on. Shared infrastructure concentrates trust — jurisdiction concentrates pressure onto exactly that trust. Expect more of the second kind.
+
+[HOST_A] Trail of Bits reports critical, unpatched vulnerabilities in orjson — the Rust-backed J S O N serialiser under a large share of the Python ecosystem. No fix available at publication.
+
+[HOST_B] If you ship orjson, read the advisory before Monday. Silence past Monday means auditing your own dependency tree for it. This is the watch item with a deadline.
+
+[HOST_A] Models. Zyphra's ZAYA one point five, an eight-billion-parameter diffusion language model, posts sixty-one point one percent on S W E bench Verified while decoding two point one times faster. Qwen released Qwen-S-V-G, an open model for vector graphics generation, weights on GitHub. And Google shipped Gemini Transcribe, a dedicated transcription model separate from the chat models.
+
+[HOST_B] The diffusion number matters less for the score than for the benchmark — a diffusion architecture competing on agentic coding, not perplexity. Watch for independent replication, and for autoregressive labs responding. And note the word doing the work: Verified. The evaluation layer is becoming the product.
+
+[HOST_A] Three papers on that axis. EvidenceQuest: one hundred and twenty web-agent tasks woven from chains of evidence, a deterministic grader showing ninety-nine point zero percent agreement with human review across three hundred audited answers, frozen offline snapshot, runs replay exactly. UNAGI instruments the human coordinating agents, not just the agent's diff — twenty-four participants. And a verified-coding case study: an expert states properties, an agent drafts Verus contracts, a human audits against a composition theorem — nine subcomponents of Qwen-three mixture-of-experts inference in nano-v L L M shipping with verified invariants.
+
+[HOST_B] One dissent. YPipe's headline — a nought point eight billion parameter model beating models of seventy billion parameters and up on safety guardrails — compares its own local runs against leaderboard scores it never re-ran. Not a controlled result. But the baseline it leans on is real, and it is the same axis as the Anthropic argument: scale lifts capability while degrading abstention. Size your harness for the axis that does not improve with scale.
+
+[HOST_A] Sweep. Grafana shipped open-weight models for observability, inference staying on-prem. Romacs — Emacs in Rust claiming one hundred and eighty times the speed with real multi-threading — adoption or fragmentation is the open question. H D C P two.x key material extracted straight from device firmware, part one of a series. iDroid runs iOS twenty-seven as an app on Android, five hundred and ten points. Suspend-to-RAM lands for the Raspberry Pi five. And a German restaurant serving the full grandmother experience.
+
+[HOST_B] That's the briefing. The written report has the links, the papers in full, and the watch list — orjson before Monday, GitLab's incident report, and whether the diffusion coding result replicates. Read it at the usual place. Back Monday.
