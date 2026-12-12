@@ -6,7 +6,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ## Latest briefing
 
-- [GitLab ships a prompt injection to every instance](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-11.md) — 2026-12-11 · 10 min
+- [OpenAI ships GPT-6.3 Astra](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-12.md) — 2026-12-12 · 9 min
 
 ## Special reports
 
@@ -48,6 +48,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ### December 2026
 
+- [OpenAI ships GPT-6.3 Astra](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-12.md) — 2026-12-12 · 9 min
 - [GitLab ships a prompt injection to every instance](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-11.md) — 2026-12-11 · 10 min
 - [US draft bill targets publication of open-weights models](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-10.md) — 2026-12-10 · 9 min
 - [Google ships Nano Banana 3](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-09.md) — 2026-12-09 · 9 min
