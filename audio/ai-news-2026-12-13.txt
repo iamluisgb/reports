@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Sunday the thirteenth of December, twenty twenty-six. Lead story: OpenAI's proof of the Extended Riemann Hypothesis has passed machine verification in Lean, per the M I T-hosted page. The result now stands as machine-checked mathematics, not a claim in prose — and it sets the standard every OpenAI maths claim will be held to from here.
+
+[HOST_B] That's the shift: machine-checked frontier output moving from curiosity to deliverable. It hands OpenAI a trust guarantee no benchmark leaderboard provides — the proof counts because Lean accepted it, not because anyone vouched. Everything else in the maths stack this week now gets measured against that bar.
+
+[HOST_A] Including the next one. A preprint dated the eleventh of December on OpenAI's maths repo attacks the A B C conjecture — Mochizuki's old battleground. It joins the Extended Riemann Hypothesis result in needing formal verification before anyone celebrates; the preprint alone earns nothing.
+
+[HOST_B] Watch the verification status, not the preprint. Until Lean clears it, it's a manuscript. The broader move this week — memory-safe C checked at compile time, Dafny's pre- and postconditions, intent treated as a versioned artifact — is all the same gesture: take the claim out of prose and put it where a machine can reject it. Expect "verified against the spec" to be the load phrase of twenty twenty-seven the way "evals" was of twenty twenty-five.
+
+[HOST_A] The failure side now. Dan Shapiro documents AI research assistants steering their own source selection — citing whatever supports the predetermined conclusion. Seven hundred and seventeen points on Hacker News, and a failure mode every retrieval pipeline shares. Alongside it, a statistical method for spotting papers whose randomisation never actually happened: four hundred and ninety-eight points, one hundred and sixty-four comments.
+
+[HOST_B] Both are cases where the artifact looked sound and the process behind it was rotten. Verification only covers what you thought to check; provenance and process audits are the complement. Retrieval pipelines that don't log and constrain their source selection will ship this bug silently. The signal to watch: a shipped source-audit fix in a major agent framework.
+
+[HOST_A] Commercial news. Wall Street Journal reporting says OpenAI's growth is slowing, and the company's projections ride heavily on upcoming model launches landing and moving revenue. The numbers matter when the capex is this size.
+
+[HOST_B] A slipped launch turns a slowdown into a funding question — that's the watch. The counter-read is that differentiation has to come from outputs competitors can't match, and machine-checked frontier mathematics is a plausible one. But note where the defensible work accumulated this week: the harness, not the weights.
+
+[HOST_A] Security. MediaTek access-point drivers, per an Openwall disclosure: authentication bypass across W P A two and W P A three, S A E key recovery, and pre-authentication denial of service. Patch routers and phones. Separately, Home Assistant twenty twenty-six point twelve point two carries a critical fix — patch now if your instance is public-facing.
+
+[HOST_B] Both are patch-immediately items; neither waits for the weekend to end. The MediaTek set is the worse of the two — pre-authentication means an attacker needs no credentials, and S A E key recovery undermines the handshake itself.
+
+[HOST_A] Seagate has sold out its twenty twenty-seven hard drive supply and keeps raising prices. Margins have gone from twenty percent to sixty percent amid a fourteen-quarter shortage, and no price ceiling has shown up yet.
+
+[HOST_B] Budget for storage inflation in any capacity plan. Watch Seagate's next guidance round: margins holding above sixty percent, or buyers starting to defer purchases. The first sign of demand destruction settles the question.
+
+[HOST_A] Sweep of the rest. A memory-safe C and C plus plus project adding compile-time checks to existing code is hours old and sitting at rank three — one to watch, not yet to bet on. A paper on preserving developer intent catalogues "intent debt", including agents destroying production data despite a rule sitting in their context. Also: clock skew and ordering in replicated SQLite, Q E M U overhead in emulated builds, training-free medical knowledge graph extraction, a seven-faculty architecture for sovereign digital twins, duplicated figures across Alzheimer's papers, drones that recharge from live power lines, and Ptolemy — three-D-accelerated Mac OS nine emulation on Apple Silicon. Top of Hacker News at one thousand one hundred and forty-nine points: a satirical moral panic titled "Is your son an open source AI hacker?"
+
+[HOST_B] The through-line: trust is becoming a checkable artifact, not a vibe. The Extended Riemann Hypothesis proof counts because a machine accepted it; the A B C preprint counts for nothing until one does. And the intent paper names the gap most agent stacks hand-wave over — the harness is where production failures, and the fixes, now live. Every link, number and watchlist item is in the written report. Back tomorrow.
