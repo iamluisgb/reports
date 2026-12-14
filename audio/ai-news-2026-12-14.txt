@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Monday the fourteenth of December, twenty twenty-six. Lead story: an AI agent has cracked H D C P two x, the encryption on H D M I content, by compiling private keys leaked across three hundred and three monitor models. Five hundred and twenty-nine points on Hacker News.
+
+[HOST_B] The interesting part is not the crack itself — it is that key rotation across a fragmented hardware ecosystem is demonstrably not holding. Watch whether the licensing body or monitor vendors commit to a revocation mechanism. Silence would confirm rotation is dead in practice, and that has implications well past monitors.
+
+[HOST_A] Security: C V E twenty twenty-six dash one four six four three one — a timing side channel in Dropbear S S H that lets an attacker extract E C D S A private keys. If you run Dropbear anywhere, patch today.
+
+[HOST_B] The exposure window matters most for embedded and appliance deployments that rarely patch — routers, small servers, the things nobody touches. Watch distro advisories and whether a fixed release lands quickly. Timing channels are also hard to fully close, so read the advisory rather than the headline.
+
+[HOST_A] Two outages running at once. Meta is down for thousands of users in the US — Instagram, WhatsApp, and the WhatsApp Business A P I status page showing high disruption. Separately, Microsoft's Azure status page reports a global outage, two hundred and thirty-three points and climbing. Apple's password reset page also returned five-oh-three at one point.
+
+[HOST_B] Two simultaneous global outages is a bad day to blame your own deploy. Watch the status pages for restoration, then the post-mortems. The failure mode determines whether multi-region setups actually bought anyone protection — if this is another B G P-style single point of failure, the answer is no.
+
+[HOST_A] Research comparing L L M output volume against human-published text: machine-generated content now matches the size of the entire public internet roughly every fifteen days. Three hundred and ninety-eight points, and the corpus-pollution implications are the discussion. Also: documented failures of Claude Opus and Sonnet to honour constraints written into skill definitions — the author's fix was disabling rule-heavy skills altogether.
+
+[HOST_B] The skills story is the harness lesson from the failure side. Constraints written into skill definitions are harness, and the models ignore them — which is why the working fix was disabling the skills rather than rewording them. An ecosystem where agents cannot honour a written rule is not one that can safely rewrite its own serving stack.
+
+[HOST_A] Papers. CyberPlayground: one hundred and seventy-eight audit tasks and five hundred and one synthesised vulnerabilities across ninety real open-source projects, built specifically to dodge pre-training contamination. Beyond Recall: a multimodal agent-memory benchmark with one thousand eight hundred and sixty-five images, eighty-five PDFs and three hundred and fourteen videos spread across sessions, so text-only shortcuts die. And RedRSI-RL, which reports thirty-four to eighty-six percent of trial time wasted on cold restarts from static launch bindings.
+
+[HOST_B] Be sceptical of the recursive self-improvement framing even as you take the engineering. What RedRSI actually reports is disciplined orchestration — memory-backed workflows, sandboxed edits, empirical gating. That is closer to what the governance paper argues for: explicit contracts that bound what agents can do, rather than hoping alignment shapes what they tend to do. The value is the measured waste, not the recursion.
+
+[HOST_A] More papers. HarnessKG evolves a knowledge-hypergraph memory, keeping candidate edits only with empirical evidence they help. GenByCode runs one thousand tasks comparing coding agents against image generation models on open-ended synthesis. A study of eleven thousand three hundred and forty-five refactoring pull requests from humans and five agents — Codex, Devin, Copilot, Cursor, Claude Code. And an ontology-driven governance paper proposing contracts enforced hierarchically by an authority the agent cannot override.
+
+[HOST_B] The harness is the product now — HarnessKG, RedRSI and Beyond Recall all treat memory, workflows and retrieval as the optimisation target rather than the weights. One counterpoint worth benchmarking: a fresh argument for chunk-and-cluster embedding retrieval over Graph RAG — a cheaper baseline before paying the graph-building tax.
+
+[HOST_A] Sweep of the rest. Deterministic BitTorrent infohashes so identical open-weight releases are verifiable — two hundred and eighty-three points. An L L M build that talked a first-generation Echo Dot into a one hundred and forty-four square kilometre open world. An Android app called Sophia fingerprinting unmarked police cars over WiFi and Bluetooth. A piece on Rust concentrating too much authority in too few hands. A fresh-server hardening checklist at four hundred and seventy-three points. Stale S P F records after a host migration. And Asterisk Magazine on how diplomats see the world — nine hundred and ten points, the highest-scoring story of the day.
+
+[HOST_B] That is the briefing. The full written report has the links, the paper abstracts and the watch list — Meta and Azure post-mortems, the H D C P revocation question, and whether skill-rule enforcement gets an upstream fix. Read it at the site. Back tomorrow.

@@ -6,7 +6,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ## Latest briefing
 
-- [OpenAI's Extended Riemann Hypothesis proof passes Lean checks](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-13.md) — 2026-12-13 · 7 min
+- [AI agent cracks HDCP 2.x with keys from 303 monitors](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-14.md) — 2026-12-14 · 9 min
 
 ## Special reports
 
@@ -48,6 +48,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ### December 2026
 
+- [AI agent cracks HDCP 2.x with keys from 303 monitors](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-14.md) — 2026-12-14 · 9 min
 - [OpenAI's Extended Riemann Hypothesis proof passes Lean checks](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-13.md) — 2026-12-13 · 7 min
 - [OpenAI ships GPT-6.3 Astra](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-12.md) — 2026-12-12 · 9 min
 - [GitLab ships a prompt injection to every instance](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-11.md) — 2026-12-11 · 10 min
