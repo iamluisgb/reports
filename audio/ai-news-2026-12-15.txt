@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Tuesday the fifteenth of December, twenty twenty-six. Lead story: OpenAI launches Skydive. The announcement sits at rank one on Hacker News with one thousand and thirty-four points and nine hundred and sixty-seven comments — the thread is currently the best source of substance on what it actually does.
+
+[HOST_B] The comment count is the story. When a launch pulls near a thousand comments inside a day, the marketing copy has left questions open. Read the thread, not the press release, and watch for engineers reporting what broke in their first hour with it.
+
+[HOST_A] DeepSeek ships v4.1-Flash-1214 — the day's biggest thread at one thousand eight hundred and seventy-five points. OpenRouter already serves the checkpoint under the same name, so you can test it hands-on now.
+
+[HOST_B] Same-day availability means the evaluation window is hours, not weeks. If you run Flash in production, benchmark this checkpoint against your own evals today — DeepSeek's point releases have historically moved more than the version number suggests.
+
+[HOST_A] Simon Willison has a hands-on with GPT-6.3 Astra: strong video generation and 3D modelling. The post is hours old at thirty-eight points.
+
+[HOST_B] Thirty-eight points means nobody has stress-tested it yet. The video and 3D claims rest on one reviewer's prompts. Wait for independent reproductions before pricing the model — results that hold outside a single reviewer are the signal.
+
+[HOST_A] Google's Gemini Agent goes public as a product. Four hundred and seven points, two hundred and eight comments arguing over what it can actually do end to end.
+
+[HOST_B] The timing matters. The A-tau-A benchmark paper lands the same week — it scores agents when both sides of a transaction are autonomous, in symmetric and asymmetric market settings. Task-completion scores say nothing about an agent negotiating against another agent with opposed incentives. Gemini Agent is competent in isolation; markets are the new test.
+
+[HOST_A] Two infra stories. Google's Antigravity CLI wrote two hundred and eighty-seven gigabytes for a twenty-five megabyte background log — roughly three and a half hours of writes, four orders of magnitude of amplification. Four hundred and ninety points. And HCP Terraform has been degraded through the entire weekend, with plan and apply runs failing.
+
+[HOST_B] Antigravity is an unconstrained agent loop with no write budget — and RedRSI-Serve, out today, is the direct counterpoint: bounded edits, hot-swap restarts, accumulated state. The same autonomy with the guardrails the bug report lacked. On Terraform: assume plan and apply fail, keep a fallback ready, and note that an outage this length feeds the case for self-hosted backends.
+
+[HOST_A] The papers. A nano-vLLM verification paper: a human architect states properties, an agent drafts Verus contracts, a human audits the composition — nine verified subcomponents covering attention, parallelism and a fused mixture-of-experts Triton kernel for Qwen3-30B. Separately, MIT is auditing the Lean formalisations credited to Alpöge, an anonymous contributor and Claude. And a scaling study across three thousand eight hundred and twenty-nine test cases: scaling Llama-3 seventy-fold lifted code accuracy from seventy-five percent to ninety-six point two, while abstention degraded from sixty-seven point three percent to forty point three eight. A nought point eight billion parameter model beat frontier-scale models on the guardrail suites.
+
+[HOST_B] That is the through-line: verification is becoming a division of labour, not a tool. Human states the properties, agent drafts, human audits — the same shape in code and in mathematics. Expect the audit step, not the drafting step, to attract hiring and tooling spend next. And the scaling result kills a comfortable assumption: seventy times more parameters made safety worse, not better. No frontier checkpoint shipping this week fixes guardrails by being bigger.
+
+[HOST_A] Sweep of the rest. The TRACE Act fight reaches Congress — a campaign against ID checks for open-weight models, four hundred and thirty-three points. Keytremor reads keystrokes off MacBook accelerometers — a physical-layer side channel, proof of concept on GitHub. GitHub Sponsors still owes maintainers thousands of dollars, at one thousand six hundred and sixty-two points. The GTA Online loading fix — seventy percent from one hashed-string bottleneck — resurfaces. End-to-end checksums are now table stakes on every major filesystem. France's finance ministry confirms an intrusion; investigation under way. Grad ships as an open-source post-training stack, and Raschka publishes an LLM memory calculator worth checking before you size the GPU box.
+
+[HOST_B] Watch three things. The MIT Lean verdict — a clean pass makes the workflow citable, a single failed proof reframes the whole claim. Committee movement on the TRACE Act — any carve-out for open weights settles the direction of travel. And the Trésor intrusion's follow-up — a named actor or confirmed exfiltration changes the severity class entirely. Full detail, links and the papers are in the written report — read that next.
