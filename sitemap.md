@@ -6,7 +6,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ## Latest briefing
 
-- [iOS zero-day published after Apple silence](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-16.md) — 2026-12-16 · 9 min
+- [Linux privilege escalation hits every kernel since 4.20](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-17.md) — 2026-12-17 · 10 min
 
 ## Special reports
 
@@ -48,6 +48,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ### December 2026
 
+- [Linux privilege escalation hits every kernel since 4.20](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-17.md) — 2026-12-17 · 10 min
 - [iOS zero-day published after Apple silence](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-16.md) — 2026-12-16 · 9 min
 - [OpenAI launches Skydive](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-15.md) — 2026-12-15 · 9 min
 - [AI agent cracks HDCP 2.x with keys from 303 monitors](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-14.md) — 2026-12-14 · 9 min

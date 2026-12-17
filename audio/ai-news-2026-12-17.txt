@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Thursday the seventeenth of December, twenty twenty-six. Lead story: a local privilege escalation in the Linux kernel, disclosed on oss-security, affecting every kernel from version four point two zero onward — six years of releases. Three hundred and fourteen points and climbing.
+
+[HOST_B] Six years of releases means this is not a regression but a long-lived design flaw. Local-only, but local escalation is the final step of most intrusions. Watch for the upstream fix, a C V E assignment, and proof-of-concept code — distro silence would leave the write-up as your only guidance.
+
+[HOST_A] Redis published its incident report: attackers pulled eight point four megabytes of backups covering twenty-six customer databases from development systems.
+
+[HOST_B] The volume is trivial — the admission is not. Customer data left through a dev environment, which means the dev-prod boundary was assumed rather than enforced. Expect questions about what those backups held and how long access lasted.
+
+[HOST_A] Three headlines. An iOS camera-permission bypass, now tracked as a C V E, let an app record video after the user tapped Don't Allow. Anna's Archive, the shadow-library aggregator, has announced its end — the day's largest thread at two thousand eight hundred and seventy-five points. Canada passed Bill C-22, called privacy-destroying in a one-thousand-one-hundred-and-eighty-six-point thread — V P N provider Windscribe announced its departure the same day. And eighty-three percent of this year's crypto theft is attributed to North Korea, Binance among the targets.
+
+[HOST_B] The iOS bug is the general lesson: a permission prompt is a user interface, not a security boundary. On C-22, watch for a second privacy firm leaving within weeks — one exit is a stance, two is a burden. And the North Korea figure is state-scale offensive operations, not opportunists.
+
+[HOST_A] Google shipped Gemini Titanium, positioned as a frontier cyber-defence model — six hundred and eighty-four points, its three hundred and thirteen comments arguing over the label. It also shipped Gemini Live one and Gemini Live Duplex one, reviving the Duplex name. Under an F T C settlement, Google pays one billion dollars and must let schools opt out of A I mode.
+
+[HOST_B] Titanium's positioning is untested by third parties — absent independent red-team results and published criteria, treat frontier cyber defence as marketing. The settlement matters more: a precedent for how A I features deploy in education, and other jurisdictions will copy the opt-out.
+
+[HOST_A] Two papers. Frames: across two hundred and six thousand, seven hundred and fifty-three production calls, eighty-nine point nine percent of prompt tokens were cache hits, yet cache writes — nine point three percent of tokens — consumed fifty-four to sixty-eight percent of input spend. It proposes named, versioned, byte-stable prompt prefixes. Second, Harness Matters: across forty-seven fault-injection cases, harness choice shifted outcomes as much as model choice.
+
+[HOST_B] Frames is the cost paper of the week: a healthy hit-rate dashboard hides the bill, because writes are where the money goes. Harness Matters kills the pick-a-better-model reflex — the division of analytical labour is a first-order decision. Choosing models this week means optimising the smaller term.
+
+[HOST_A] Two more. SpaghettiCodeBench has ten builder models build repositories, then measures independent maintainers on future tasks: Future Pass at twenty runs fifty point three to seventy-four point seven percent against a ninety-three-plus reference — agents pass their own tests and hand over tangled code. And a review of one hundred and fifty safety benchmarks finds essentially no agreement — Kendall's W of zero point one zero — because agentic security is long-horizon and the benchmarks are not.
+
+[HOST_B] Read the evaluation critique before the product announcements: one hundred and fifty benchmarks that agree on nothing measure no stable property, and an isolated tool call cannot certify an agent. SpaghettiCodeBench prices the alternative — every future session pays for code that passed today's tests.
+
+[HOST_A] Remaining papers: an agentic red-teaming framework for fraud defence — attacker adaptation raised theft rates nineteen point six percentage points, defender adaptation cut them seventeen point two. BlinkAgent cuts on-device mobile G U I agent latency — twenty-six to ninety-five seconds on a flagship N P U — by grouping visual tokens through the accessibility tree. Plus a bilingual dengue knowledge graph and a résumé build in Prolog, Rust and a knowledge graph.
+
+[HOST_B] Krebs on Security ties the day together: offensive A I tooling makes margin calls on technical debt, and adaptation, not model quality, decides outcomes. A live thread accuses Alpöge and Anthropic of anti-scientific behaviour — the day's second-biggest thread, one thousand four hundred and thirty-one points, refuses unsolicited Claude output. Infra: PgBouncer one twenty-six point two patches ten C V Es, including login with password M D five — upgrade now. PHP pre-announced a critical release, FreeBSD fifteen point two is out, and Ubiquiti shipped UniFi Remote and a hardware K V M. On Hacker News: Own Your Phone at one thousand and fourteen points — a preprint claiming elliptic-curve discrete logarithms in subexponential time, so if E C C is broken, number theorists will decide — a teacher's phone policy, and a new xkcd. Full links in the written report — that's AI News Daily.
