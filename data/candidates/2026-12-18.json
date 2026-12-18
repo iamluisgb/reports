@@ -1,0 +1,989 @@
+{
+  "day": "2026-12-18",
+  "weekday": "Friday",
+  "collected_at": "2026-12-18T06:32:34+00:00",
+  "stories": [
+    {
+      "id": "hn-50947153",
+      "story_id": "50947153",
+      "rank": 1,
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "points": 103,
+      "comments": 27,
+      "hn_url": "https://news.ycombinator.com/item?id=50947153"
+    },
+    {
+      "id": "hn-50940325",
+      "story_id": "50940325",
+      "rank": 2,
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "points": 1191,
+      "comments": 318,
+      "hn_url": "https://news.ycombinator.com/item?id=50940325"
+    },
+    {
+      "id": "hn-50947359",
+      "story_id": "50947359",
+      "rank": 3,
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "points": 24,
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=50947359"
+    },
+    {
+      "id": "hn-50936183",
+      "story_id": "50936183",
+      "rank": 4,
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "points": 1416,
+      "comments": 393,
+      "hn_url": "https://news.ycombinator.com/item?id=50936183"
+    },
+    {
+      "id": "hn-50931799",
+      "story_id": "50931799",
+      "rank": 5,
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "points": 206,
+      "comments": 93,
+      "hn_url": "https://news.ycombinator.com/item?id=50931799"
+    },
+    {
+      "id": "hn-50936753",
+      "story_id": "50936753",
+      "rank": 6,
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "points": 889,
+      "comments": 517,
+      "hn_url": "https://news.ycombinator.com/item?id=50936753"
+    },
+    {
+      "id": "hn-50942394",
+      "story_id": "50942394",
+      "rank": 7,
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "points": 333,
+      "comments": 100,
+      "hn_url": "https://news.ycombinator.com/item?id=50942394"
+    },
+    {
+      "id": "hn-50945279",
+      "story_id": "50945279",
+      "rank": 9,
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "points": 120,
+      "comments": 87,
+      "hn_url": "https://news.ycombinator.com/item?id=50945279"
+    },
+    {
+      "id": "hn-50946331",
+      "story_id": "50946331",
+      "rank": 10,
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "points": 46,
+      "comments": 13,
+      "hn_url": "https://news.ycombinator.com/item?id=50946331"
+    },
+    {
+      "id": "hn-50939439",
+      "story_id": "50939439",
+      "rank": 11,
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "points": 415,
+      "comments": 205,
+      "hn_url": "https://news.ycombinator.com/item?id=50939439"
+    },
+    {
+      "id": "hn-50942178",
+      "story_id": "50942178",
+      "rank": 12,
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "points": 243,
+      "comments": 35,
+      "hn_url": "https://news.ycombinator.com/item?id=50942178"
+    },
+    {
+      "id": "hn-50930817",
+      "story_id": "50930817",
+      "rank": 13,
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "points": 566,
+      "comments": 220,
+      "hn_url": "https://news.ycombinator.com/item?id=50930817"
+    },
+    {
+      "id": "hn-50938868",
+      "story_id": "50938868",
+      "rank": 14,
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "points": 556,
+      "comments": 326,
+      "hn_url": "https://news.ycombinator.com/item?id=50938868"
+    },
+    {
+      "id": "hn-50945268",
+      "story_id": "50945268",
+      "rank": 15,
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
+      "points": 87,
+      "comments": 24,
+      "hn_url": "https://news.ycombinator.com/item?id=50945268"
+    },
+    {
+      "id": "hn-50946046",
+      "story_id": "50946046",
+      "rank": 16,
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "url": "https://github.com/tczajka/slow-sort",
+      "points": 30,
+      "comments": 9,
+      "hn_url": "https://news.ycombinator.com/item?id=50946046"
+    },
+    {
+      "id": "hn-50946994",
+      "story_id": "50946994",
+      "rank": 17,
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "points": 15,
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=50946994"
+    },
+    {
+      "id": "hn-50934614",
+      "story_id": "50934614",
+      "rank": 18,
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "points": 327,
+      "comments": 348,
+      "hn_url": "https://news.ycombinator.com/item?id=50934614"
+    },
+    {
+      "id": "hn-50935913",
+      "story_id": "50935913",
+      "rank": 19,
+      "title": "BX3D Engine for NES",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "points": 163,
+      "comments": 24,
+      "hn_url": "https://news.ycombinator.com/item?id=50935913"
+    },
+    {
+      "id": "hn-50928360",
+      "story_id": "50928360",
+      "rank": 20,
+      "title": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "points": 446,
+      "comments": 244,
+      "hn_url": "https://news.ycombinator.com/item?id=50928360"
+    },
+    {
+      "id": "hn-50936177",
+      "story_id": "50936177",
+      "rank": 22,
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "points": 680,
+      "comments": 267,
+      "hn_url": "https://news.ycombinator.com/item?id=50936177"
+    },
+    {
+      "id": "hn-50931374",
+      "story_id": "50931374",
+      "rank": 23,
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "points": 506,
+      "comments": 347,
+      "hn_url": "https://news.ycombinator.com/item?id=50931374"
+    },
+    {
+      "id": "hn-50926093",
+      "story_id": "50926093",
+      "rank": 24,
+      "title": "Evolving a Coding Font for Astigmatism",
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "points": 214,
+      "comments": 57,
+      "hn_url": "https://news.ycombinator.com/item?id=50926093"
+    },
+    {
+      "id": "hn-50944081",
+      "story_id": "50944081",
+      "rank": 26,
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "points": 66,
+      "comments": 17,
+      "hn_url": "https://news.ycombinator.com/item?id=50944081"
+    },
+    {
+      "id": "hn-50940786",
+      "story_id": "50940786",
+      "rank": 27,
+      "title": "Mojo v1.3.0",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "points": 128,
+      "comments": 44,
+      "hn_url": "https://news.ycombinator.com/item?id=50940786"
+    },
+    {
+      "id": "hn-50927911",
+      "story_id": "50927911",
+      "rank": 28,
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "points": 124,
+      "comments": 96,
+      "hn_url": "https://news.ycombinator.com/item?id=50927911"
+    },
+    {
+      "id": "hn-50938897",
+      "story_id": "50938897",
+      "rank": 29,
+      "title": "Go 1.28 Release Candidate is released",
+      "url": "https://go.dev/doc/go1.28",
+      "points": 193,
+      "comments": 76,
+      "hn_url": "https://news.ycombinator.com/item?id=50938897"
+    },
+    {
+      "id": "hn-50936130",
+      "story_id": "50936130",
+      "rank": 30,
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "points": 235,
+      "comments": 100,
+      "hn_url": "https://news.ycombinator.com/item?id=50936130"
+    },
+    {
+      "id": "hn-50941287",
+      "story_id": "50941287",
+      "rank": 31,
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "points": 47,
+      "comments": 19,
+      "hn_url": "https://news.ycombinator.com/item?id=50941287"
+    },
+    {
+      "id": "hn-50937027",
+      "story_id": "50937027",
+      "rank": 32,
+      "title": "USB Lidar",
+      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "points": 213,
+      "comments": 51,
+      "hn_url": "https://news.ycombinator.com/item?id=50937027"
+    },
+    {
+      "id": "hn-50926759",
+      "story_id": "50926759",
+      "rank": 33,
+      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+      "url": "https://hexagonmath.org/2612.03048v1",
+      "points": 119,
+      "comments": 35,
+      "hn_url": "https://news.ycombinator.com/item?id=50926759"
+    },
+    {
+      "id": "hn-50943225",
+      "story_id": "50943225",
+      "rank": 34,
+      "title": "macOS securityd hands the System keychain master key to any process",
+      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "points": 49,
+      "comments": 8,
+      "hn_url": "https://news.ycombinator.com/item?id=50943225"
+    },
+    {
+      "id": "hn-50943885",
+      "story_id": "50943885",
+      "rank": 36,
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "points": 57,
+      "comments": 7,
+      "hn_url": "https://news.ycombinator.com/item?id=50943885"
+    },
+    {
+      "id": "hn-50932152",
+      "story_id": "50932152",
+      "rank": 37,
+      "title": "Bumbition – An alternative route to success in life",
+      "url": "https://www.noahpinion.blog/p/bumbition",
+      "points": 132,
+      "comments": 77,
+      "hn_url": "https://news.ycombinator.com/item?id=50932152"
+    },
+    {
+      "id": "hn-50946561",
+      "story_id": "50946561",
+      "rank": 38,
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "points": 5,
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50946561"
+    },
+    {
+      "id": "hn-50942882",
+      "story_id": "50942882",
+      "rank": 39,
+      "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
+      "points": 52,
+      "comments": 44,
+      "hn_url": "https://news.ycombinator.com/item?id=50942882"
+    },
+    {
+      "id": "hn-50938459",
+      "story_id": "50938459",
+      "rank": 40,
+      "title": "WebKit Features for Safari 27.3",
+      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "points": 91,
+      "comments": 63,
+      "hn_url": "https://news.ycombinator.com/item?id=50938459"
+    },
+    {
+      "id": "hn-50946743",
+      "story_id": "50946743",
+      "rank": 41,
+      "title": "Show HN: FusionAuth Experimental Agent Sandbox",
+      "url": "https://free-tier-control-plane-production.up.railway.app/",
+      "points": 4,
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50946743"
+    },
+    {
+      "id": "hn-50935626",
+      "story_id": "50935626",
+      "rank": 42,
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "points": 126,
+      "comments": 338,
+      "hn_url": "https://news.ycombinator.com/item?id=50935626"
+    },
+    {
+      "id": "hn-50946711",
+      "story_id": "50946711",
+      "rank": 43,
+      "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+      "url": "https://arxiv.org/abs/2611.29513",
+      "points": 4,
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50946711"
+    },
+    {
+      "id": "hn-50936289",
+      "story_id": "50936289",
+      "rank": 44,
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "url": "https://openii.gs/",
+      "points": 54,
+      "comments": 16,
+      "hn_url": "https://news.ycombinator.com/item?id=50936289"
+    },
+    {
+      "id": "hn-50944080",
+      "story_id": "50944080",
+      "rank": 45,
+      "title": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "points": 187,
+      "comments": 141,
+      "hn_url": "https://news.ycombinator.com/item?id=50944080"
+    },
+    {
+      "id": "hn-50939678",
+      "story_id": "50939678",
+      "rank": 46,
+      "title": "Ask HN: How should I securely shred documents now?",
+      "url": "https://news.ycombinator.com/item?id=50939678",
+      "points": 38,
+      "comments": 109,
+      "hn_url": "https://news.ycombinator.com/item?id=50939678"
+    },
+    {
+      "id": "hn-50925327",
+      "story_id": "50925327",
+      "rank": 47,
+      "title": "Why is YouTube buffering on my 2 Gbps fiber?",
+      "url": "https://cabrinha.engineering/writing/why-is-youtube-buffering/",
+      "points": 101,
+      "comments": 34,
+      "hn_url": "https://news.ycombinator.com/item?id=50925327"
+    },
+    {
+      "id": "hn-50947345",
+      "story_id": "50947345",
+      "rank": 48,
+      "title": "Ask HN: What diagrams are good for TUI?",
+      "url": "https://news.ycombinator.com/item?id=50947345",
+      "points": 3,
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50947345"
+    },
+    {
+      "id": "hn-50890124",
+      "story_id": "50890124",
+      "rank": 49,
+      "title": "Pixel art for an incompetent artist",
+      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "points": 247,
+      "comments": 127,
+      "hn_url": "https://news.ycombinator.com/item?id=50890124"
+    },
+    {
+      "id": "hn-50938821",
+      "story_id": "50938821",
+      "rank": 50,
+      "title": "The Shrinking Half-Life of an Inference Advantage",
+      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+      "points": 55,
+      "comments": 6,
+      "hn_url": "https://news.ycombinator.com/item?id=50938821"
+    },
+    {
+      "id": "hn-50935726",
+      "story_id": "50935726",
+      "rank": 51,
+      "title": "Christianity as an alignment technology",
+      "url": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
+      "points": 119,
+      "comments": 222,
+      "hn_url": "https://news.ycombinator.com/item?id=50935726"
+    },
+    {
+      "id": "hn-50933107",
+      "story_id": "50933107",
+      "rank": 53,
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "points": 729,
+      "comments": 335,
+      "hn_url": "https://news.ycombinator.com/item?id=50933107"
+    },
+    {
+      "id": "hn-50935374",
+      "story_id": "50935374",
+      "rank": 54,
+      "title": "Former VirtualBox developers looking at creating a fork so it won't \"perish\"",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "points": 63,
+      "comments": 9,
+      "hn_url": "https://news.ycombinator.com/item?id=50935374"
+    },
+    {
+      "id": "hn-50938539",
+      "story_id": "50938539",
+      "rank": 55,
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "points": 425,
+      "comments": 188,
+      "hn_url": "https://news.ycombinator.com/item?id=50938539"
+    },
+    {
+      "id": "hn-50926931",
+      "story_id": "50926931",
+      "rank": 56,
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "points": 867,
+      "comments": 185,
+      "hn_url": "https://news.ycombinator.com/item?id=50926931"
+    },
+    {
+      "id": "hn-50945047",
+      "story_id": "50945047",
+      "rank": 57,
+      "title": "MLIR Visualization Tool",
+      "url": "https://github.com/sriramster/MLIRViz",
+      "points": 8,
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=50945047"
+    },
+    {
+      "id": "hn-50944071",
+      "story_id": "50944071",
+      "rank": 58,
+      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+      "url": "https://dotplane.ai/app",
+      "points": 10,
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=50944071"
+    },
+    {
+      "id": "hn-50944031",
+      "story_id": "50944031",
+      "rank": 59,
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "points": 12,
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=50944031"
+    },
+    {
+      "id": "hn-50944911",
+      "story_id": "50944911",
+      "rank": 60,
+      "title": "A native API for Linux configuration: varlink and systemd",
+      "url": "https://lwn.net/Articles/1107815/",
+      "points": 9,
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50944911"
+    },
+    {
+      "id": "hn-50932572",
+      "story_id": "50932572",
+      "rank": 61,
+      "title": "Our buildings have grown uglier",
+      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+      "points": 124,
+      "comments": 143,
+      "hn_url": "https://news.ycombinator.com/item?id=50932572"
+    },
+    {
+      "id": "hn-50947294",
+      "story_id": "50947294",
+      "rank": 62,
+      "title": "Eric Raymond on Using AI in Open Source Projects",
+      "url": "https://twitter.com/esrtweet/status/2133715280073244967",
+      "points": 5,
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=50947294"
+    },
+    {
+      "id": "hn-50936869",
+      "story_id": "50936869",
+      "rank": 63,
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "url": "https://www.impulselabs.ai/",
+      "points": 29,
+      "comments": 3,
+      "hn_url": "https://news.ycombinator.com/item?id=50936869"
+    },
+    {
+      "id": "hn-50945211",
+      "story_id": "50945211",
+      "rank": 66,
+      "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+      "url": "https://github.com/12123124/0prompt",
+      "points": 7,
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=50945211"
+    },
+    {
+      "id": "hn-50945080",
+      "story_id": "50945080",
+      "rank": 67,
+      "title": "Astra 6.3 became a quindecillionaire on Vending-Bench 2",
+      "url": "https://andonlabs.com/blog/astra-breaks-vending-bench-2",
+      "points": 34,
+      "comments": 8,
+      "hn_url": "https://news.ycombinator.com/item?id=50945080"
+    },
+    {
+      "id": "hn-50934336",
+      "story_id": "50934336",
+      "rank": 68,
+      "title": "Ask HN: Do you notice any change in the quality of software around you?",
+      "url": "https://news.ycombinator.com/item?id=50934336",
+      "points": 53,
+      "comments": 96,
+      "hn_url": "https://news.ycombinator.com/item?id=50934336"
+    },
+    {
+      "id": "hn-50932698",
+      "story_id": "50932698",
+      "rank": 69,
+      "title": "The case of the bug that caused network cards to catch fire",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "points": 101,
+      "comments": 61,
+      "hn_url": "https://news.ycombinator.com/item?id=50932698"
+    },
+    {
+      "id": "hn-50938087",
+      "story_id": "50938087",
+      "rank": 70,
+      "title": "Is it time to build a new Vulkan runtime?",
+      "url": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/",
+      "points": 39,
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=50938087"
+    },
+    {
+      "id": "hn-50945539",
+      "story_id": "50945539",
+      "rank": 71,
+      "title": "Long Live Lean and Assembly!",
+      "url": "https://kim-em.github.io/blog/2026-12-15-programming-languages-are-dead-long-live-lean--assembly/",
+      "points": 8,
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=50945539"
+    },
+    {
+      "id": "hn-50939388",
+      "story_id": "50939388",
+      "rank": 72,
+      "title": "Technical analysis of the November 2026 security incident",
+      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "points": 169,
+      "comments": 145,
+      "hn_url": "https://news.ycombinator.com/item?id=50939388"
+    },
+    {
+      "id": "hn-50940265",
+      "story_id": "50940265",
+      "rank": 73,
+      "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+      "points": 137,
+      "comments": 27,
+      "hn_url": "https://news.ycombinator.com/item?id=50940265"
+    },
+    {
+      "id": "hn-50921498",
+      "story_id": "50921498",
+      "rank": 74,
+      "title": "What's using all my System Data on iOS?",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "points": 303,
+      "comments": 92,
+      "hn_url": "https://news.ycombinator.com/item?id=50921498"
+    },
+    {
+      "id": "hn-50917360",
+      "story_id": "50917360",
+      "rank": 75,
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "points": 486,
+      "comments": 95,
+      "hn_url": "https://news.ycombinator.com/item?id=50917360"
+    },
+    {
+      "id": "hn-50929378",
+      "story_id": "50929378",
+      "rank": 77,
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "points": 137,
+      "comments": 48,
+      "hn_url": "https://news.ycombinator.com/item?id=50929378"
+    },
+    {
+      "id": "hn-50947328",
+      "story_id": "50947328",
+      "rank": 78,
+      "title": "Bryan Cantrill: Execution in the Kingdom of Agents [video]",
+      "url": "https://www.youtube.com/watch?v=rsmju4w0nPw",
+      "points": 3,
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50947328"
+    },
+    {
+      "id": "hn-50925648",
+      "story_id": "50925648",
+      "rank": 79,
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "points": 226,
+      "comments": 91,
+      "hn_url": "https://news.ycombinator.com/item?id=50925648"
+    },
+    {
+      "id": "hn-50936068",
+      "story_id": "50936068",
+      "rank": 80,
+      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "url": "https://news.ycombinator.com/item?id=50936068",
+      "points": 124,
+      "comments": 38,
+      "hn_url": "https://news.ycombinator.com/item?id=50936068"
+    },
+    {
+      "id": "hn-50935927",
+      "story_id": "50935927",
+      "rank": 81,
+      "title": "The campaign to push Northstar web browser into Linux distributions",
+      "url": "https://lwn.net/Articles/1102738/",
+      "points": 77,
+      "comments": 69,
+      "hn_url": "https://news.ycombinator.com/item?id=50935927"
+    },
+    {
+      "id": "hn-50901811",
+      "story_id": "50901811",
+      "rank": 82,
+      "title": "Bach and the Musical Möbius Strip",
+      "url": "https://plus.maths.org/topology-music-m-bius-strip",
+      "points": 77,
+      "comments": 22,
+      "hn_url": "https://news.ycombinator.com/item?id=50901811"
+    },
+    {
+      "id": "hn-50947071",
+      "story_id": "50947071",
+      "rank": 83,
+      "title": "Crows hold grudges against individual humans for up to 17 years (2024)",
+      "url": "https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years/",
+      "points": 7,
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50947071"
+    },
+    {
+      "id": "hn-50931295",
+      "story_id": "50931295",
+      "rank": 84,
+      "title": "Crickets: Messages over Sound",
+      "url": "https://crickets.256.fi/",
+      "points": 27,
+      "comments": 2,
+      "hn_url": "https://news.ycombinator.com/item?id=50931295"
+    },
+    {
+      "id": "hn-50924956",
+      "story_id": "50924956",
+      "rank": 87,
+      "title": "Real-time dreamy cloudscapes with volumetric raymarching (2023)",
+      "url": "https://blog.maximeheckel.com/posts/real-time-cloudscapes-with-volumetric-raymarching/",
+      "points": 22,
+      "comments": 2,
+      "hn_url": "https://news.ycombinator.com/item?id=50924956"
+    },
+    {
+      "id": "hn-50941186",
+      "story_id": "50941186",
+      "rank": 88,
+      "title": "\"Thirty Days, Not Years\": Shortening Workforce Training Pipelines",
+      "url": "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines/",
+      "points": 13,
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50941186"
+    },
+    {
+      "id": "hn-50933214",
+      "story_id": "50933214",
+      "rank": 90,
+      "title": "Sergey Brin's remaking of Google",
+      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+      "points": 140,
+      "comments": 95,
+      "hn_url": "https://news.ycombinator.com/item?id=50933214"
+    }
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612.29140",
+      "cat": "cs.AI",
+      "title": "Verifiable Literature Surveys with an Agent Skill: Evaluation on Three Benchmarks and Refinement from Its Own Traces",
+      "abstract": "We present ACADEMIC-LITERATURE, an agent skill with which a coding agent writes literature surveys whose references come from search records, not the model: results enter an append-only ledger, the model cites opaque keys, a script renders the reference list and refuses missing keys, and reader sub-agents record each paper's figures in evidence files against which survey numbers are checked. We evaluate the first version on DAS-Bench, SurveyLens and SurveyBench (150 topics) against retrieval-augmented baselines sharing its search service, generator and judges, and on DAS-Bench against the same agent without the skill; the main analyses after the first comparison were preregistered. It leads single-call baselines on DAS-Bench totals, but a baseline told to write as much closes 60-71% of its lead over one given the same papers, and a template study table most of the rest; against the same agent without it its lead is +0.01 (95% CI) under the main judge and +0.07 under the cross judge. Its outlines are flat, and content leadership depends on the judge. What the skill measurably adds is references: defective less often than model-written ones (8.0% vs 14.3%; 1.4% vs 7.8% after audit) and than the agent without the skill (1.4% vs 5.4%); none was invented. In 12% of sampled numeric sentences a cited figure has the wrong meaning, undetectable by number checks. SkillRefiner diagnoses 192 traces; edited by hand, held-out SurveyLens outline scores gain +0.80 to +1.62 points and stop trailing the baselines, while mechanically added headings earn a quarter of that or less. Judges reward length, saturate on content and read a missing venue as poor formatting.",
+      "url": "http://arxiv.org/abs/2612.29140v1"
+    },
+    {
+      "id": "arxiv-2612.29081",
+      "cat": "cs.AI",
+      "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+      "abstract": "Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing methods often approximate memory value through relevance or novelty, while generative selectors and learned memory policies can require additional training and interaction. A practical observation is that many real-world agents operate repeatedly within bounded workflow domains, naturally accumulating execution histories over time. Motivated by this setting, we take a decision-centric view and define memory value by its query-conditioned contribution to downstream task utility. Based on this definition, we propose a practical trajectory-grounded Value-aware Memory (VAM) estimator, which directly induces a low-overhead Top-K memory selection method without additional learned selectors and rollouts. First, when does the estimated value meaningfully reflect downstream memory contribution? Second, how much trajectory evidence is enough to make the valuation reliable? We answer the first through an average marginal-contribution interpretation, and the second by deriving a Valuation Reliability Assessment (VRA) method to quantify how strongly the available trajectory evidence supports the reliability of the resulting valuation. Experiments on HotpotQA, ALFWorld, and ToolBench demonstrate a favorable performance-cost trade-off across tool use, multi-hop question answering, and interactive decision making. Cross-task evaluation on ALFWorld further shows that values estimated solely from training-task trajectories support effective memory selection for structurally matched, unseen test tasks, without using test-task trajectories for valuation. Additional analyses show that VRA characterizes trajectory-evidence sufficiency for reliable valuation and that VAM progressively improves downstream utility as execution history accumulates.",
+      "url": "http://arxiv.org/abs/2612.29081v1"
+    },
+    {
+      "id": "arxiv-2612.28863",
+      "cat": "cs.AI",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "abstract": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.",
+      "url": "http://arxiv.org/abs/2612.28863v1"
+    },
+    {
+      "id": "arxiv-2612.28786",
+      "cat": "cs.AI",
+      "title": "KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay",
+      "abstract": "Multi-bit LLM watermarking and linguistic steganography rely on sampler hooks that vanish when open-weight checkpoints ship as plain parameters. Prior weight-internalized methods embed zero-bit fingerprints or per-token vocabulary buckets that fail blind gating, hurt reasoning, break under edits, and trigger neural classifiers. We present KeySpec, a dual-key covert channel compiled into plain FP16/BF16 weights with zero hooks. KeySpec separates sender authorization ($\\kappa_{\\mathrm{tx}}$) from blind spectral decoding ($\\kappa_{\\mathrm{rx}}$), freezes middle-layer MLPs as a parameter-parsimonious partition, and trains rank-8 middle attention to relay Reed-Solomon-coded Hadamard symbols across 636 tokens under smooth entropy gating. With one frozen [BOS] proxy and no prompt access, KeySpec on Qwen2.5-7B reaches 87.3% gated 20-bit recovery (97.1% ZH, 65.2% EN; macro 81.2%; 0/250 FPR), matches short-answer base accuracy with a minor long-cover fluency drop ($\\Delta_{\\mathrm{fl}} = -0.150$), keeps black-box wardens near chance (0.52-0.53 AUC), and retains 85.0% in 4-bit NF4. Trading 636-token spreading against 20-60-token prefix coding sustains 60.0%-76.7% paraphrased and prefix-cropped recovery where converged bucket baselines fail gating and GSM8K; cross-family (Llama-3.1-8B, Gemma-2-9B) and 3B-14B audits reach 0.575 Tier-3 AUC (30.7% blind / 41.3% oracle) while documenting weight-diff, white-box, and SFT limits.",
+      "url": "http://arxiv.org/abs/2612.28786v1"
+    },
+    {
+      "id": "arxiv-2612.28517",
+      "cat": "cs.AI",
+      "title": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+      "abstract": "Current large language model agents can perform local LaTeX edits, but they struggle to maintain consistency across paper repositories. Open-loop editing also lacks mechanisms for continuous verification and correction. We define reliable scientific writing as preserving valid content while achieving Run Closure, Synchronization Closure, and Delivery Closure. Within this framework, we introduce TexAgent-Skills, which provides detailed LaTeX domain knowledge, establishes a closed-loop verification workflow, and evolves through failure feedback. To evaluate agents' closed-loop authoring capabilities, we construct TexAgentBench with 750 repository-level cases across six task families and 21 subtypes. Across three agent--model configurations, TexAgent-Skills improves average Completion on TexAgentBench from 0.614 under the No skill condition to 0.856. These results show that closed-loop verification helps improve the reliability of LaTeX authoring.",
+      "url": "http://arxiv.org/abs/2612.28517v1"
+    },
+    {
+      "id": "arxiv-2612.28470",
+      "cat": "cs.AI",
+      "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+      "abstract": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise-science reasoning (Track 1) and clinical exercise prescription (Track 2). Track 1 derives 1,111 shortcut-free variants from 953 expert-curated multiple-choice questions on identical concepts, testing open terminology recall, dose calculation, close-option discrimination, missing-premise detection, and multi-step reasoning. Track 2 covers 100 consultations across four clinical risk tiers, from routine and adapted plans to medical-clearance deferral and immediate refusal. A binary safety and compliance gate zeros responses with hard safety breaches or missing required single-turn actions. A validated cross-family panel of three models applies a 100-point, five-module rubric. Across six models from three families and two generations (Gemini-4-Carbon, GPT-6.2-sol, DeepSeek-V4.1-Flash, Gemini-3.7-Flash, GPT-5.5, and DeepSeek-V4-Pro), stripping answer choices reduces matched-concept accuracy by up to 30.1 percentage points. Gemini-4-Carbon leads GPT-6.2-sol by 11.24 percentage points on Track 1 and trails by 4.03 points on Track 2. DeepSeek-V4.1-Flash (89.22) and GPT-5.5 (88.56) earn the highest raw prescription scores and attach unauthorized exercise plans in high-risk scenarios. After gating, GPT-6.2-sol ranks first at 87.85. Executable dosing and follow-up monitoring remain bottlenecks for all six models. Requiring verbatim quotes reduces false blocking to 0.0% on 100 compliant controls. Blinded specialist validation yields 98.0% agreement within $\\pm 1$ point (49/50, mean absolute error 0.270), 79.2% overall safety agreement (19/24), and 0/15 severe misses.",
+      "url": "http://arxiv.org/abs/2612.28470v1"
+    },
+    {
+      "id": "arxiv-2612.28456",
+      "cat": "cs.AI",
+      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+      "abstract": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors: loss normalization across asymmetric token lengths and target alignment with executed actions. First, sequence-level token pooling weights observations over actions by their length ratio. When action cross-entropy stays unsaturated, inflated near-orthogonal observation gradients can crowd out action updates through AdamW's shared second moments. Second, independently of scalar weights, misaligned or high-surprisal observation targets degrade execution or action legality even after action fitting saturates. In development experiments across ScienceWorld, ALFWorld, and InterCode-SQL, we find that decoupling action and observation averages restores long-observation control and avoids severe reinforcement-learning drift and malformed syntax. Across 1,509 pre-registered sealed tasks, we confirm two key empirical predictions. Pooled loss lowers three-seed ScienceWorld success by 14.05 percentage points, while aligned targets beat same-database mismatches on unseen SQL databases by 4.48 percentage points; three remaining contrasts are non-significant. Our findings suggest that effective joint supervision should pair decoupled token averages with causally aligned observation targets.",
+      "url": "http://arxiv.org/abs/2612.28456v1"
+    },
+    {
+      "id": "arxiv-2612.28507",
+      "cat": "cs.SE",
+      "title": "One Intent, Many Machines: Context-Grounded, Closed-Loop LLM Orchestration of Heterogeneous Endpoint Fleets Through AI-Free Agents",
+      "abstract": "Operators of real fleets think in intents, such as \"which machines cannot take the monitoring-agent update, and fix the ones that can.\" Their tools think in scripts written for one operating system, one shell and one assumed state. Large language models (LLMs) can bridge this gap. But a model that writes one command for many machines fails on the machines that differ, and a model that is not told how a machine differs invents commands, flags and packages that do not exist there. We present Switchboard, a design for conversational, model-agnostic orchestration of heterogeneous endpoint fleets. A strong central LLM runs inside a tool-using harness and turns each request into a plan, a success predicate and one closed loop per endpoint. The endpoints run small agents that contain no AI: they execute shell commands and return structured results. Every dispatch carries a request identifier, and a correlation table routes each response back to the record of the endpoint that produced it, while the agent executes each command at most once. Workers never share a context; cross-endpoint questions are answered by a planner that reasons over structured, schema-checked records in bounded re-plan rounds. Each loop is grounded in a three-layer context of its endpoint: a static profile, live state refreshed before the task, and the history of that endpoint's own commands and outcomes. The loop probes before it acts, verifies outcomes independently of exit codes, corrects itself from errors, and stops on explicit predicates and bounded budgets. Commands that verifiably worked become recipes, keyed by operating system, version and shell, and are reused. A synthesis step then answers the operator in the form the question asked for. We give the protocol, algorithms, routing and termination properties, a worked example and an evaluation plan. This is a design paper; it reports no empirical results.",
+      "url": "http://arxiv.org/abs/2612.28507v1"
+    },
+    {
+      "id": "arxiv-2612.29384",
+      "cat": "cs.SE",
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "abstract": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another compaction that discards a different file. We replaced the model with a script that reads missing files and acts as soon as they are present. We call a cycle that traps even this script a self-induced livelock. Our analysis shows when a summary's list of completed steps leaves too little space for the next step. From harness code and request sizes measured in a calibration run, we predicted which settings would let the script finish. Predictions registered before testing new file counts or sizes matched 60 of 62 outcomes. We reproduced loops in six released harnesses at selected settings. Four kept looping until our timers expired (180 seconds in the pi harness). The other two hit limits on agent steps or retries after oversized requests. In one run the Hermes harness sent 132 million input tokens (word fragments) without a result. Our monitor looks for new text from unseen tool calls or writes with a new combination of tool and arguments. On held-out settings it stopped all 48 scripted loops. It let all 48 control runs finish. It forwarded 86.8% to 99.8% fewer tokens on loops than unguarded runs. Separately, we varied the size at which pi compacts. The reference was pi's size estimate after the script's last read. GPT-5-mini looped until stopped in 11 of 40 runs below that reference and none of 40 above it. Across 20 harnesses, a language model classified 2,452 of 6,011 issue reports as loop-related. Their share of all issues more than doubled from 2025Q1 to 2026Q3. After each of 46 changes to loop limits with at least three weeks of follow-up, users reported the targeted loop type.",
+      "url": "http://arxiv.org/abs/2612.29384v1"
+    },
+    {
+      "id": "arxiv-2612.29338",
+      "cat": "cs.SE",
+      "title": "The BESSER method: a Low-Code Workflow for Reliable Agentic Development",
+      "abstract": "Low-code platforms generate reliable code from models, but their modeling languages cannot express every requirement and require some technical expertise, whereas LLM-based coding agents can implement any requirement from natural language inputs at the cost of predictability and tokens. We present a workflow for hybrid agentic low-code development that generates deterministically everything the application models can express, and delegates only the remainder to a coding agent. An agent turns the user's requirements in natural language into reviewable models and a generation request, gap analysis matches this request against the capabilities of a library of generators, deterministic generation produces the baseline of the application, and the agent complements it with the functionality that the generators do not cover. To support gap analysis, we define a metamodel for generation requests that describes the requested components, capabilities and technology constraints in the same terms as the capabilities of the generators. We explore workflow extensions to accommodate change requests, with an incremental regeneration that preserves the code written by the agent, and with a loop that turns recurring agentic solutions into new generators. We implement the workflow in the open-source BESSER low-code platform, with traceability from the requirements to the code. In ten applications built with it, 68% of the application code was produced by deterministic generation, and up to 94% when the screens were also modeled.",
+      "url": "http://arxiv.org/abs/2612.29338v1"
+    },
+    {
+      "id": "arxiv-2612.29267",
+      "cat": "cs.MA",
+      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+      "abstract": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team's policies by backpropagation through time (BPTT) through the model's autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates' exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.",
+      "url": "http://arxiv.org/abs/2612.29267v1"
+    },
+    {
+      "id": "arxiv-2612.25996",
+      "cat": "cs.SE/cs.MA",
+      "title": "Software Engineering 3.0: A Specification-Driven Agentic Engineering Paradigm",
+      "abstract": "Large language models (LLMs) and tool-using agents are changing software development from human-directed code production toward delegated, multi-step engineering execution. Yet repository-level task success does not by itself establish that an agent has understood the intended system, respected engineering constraints, produced maintainable artifacts, or generated trustworthy evidence. This paper proposes Software Engineering 3.0 (SE 3.0), a specification-driven agentic engineering paradigm that integrates the quality of engineering inputs, the control of agent execution, and the assurance of engineering outputs. Its central principle is: specifications provide the engineering basis; agents perform delegated execution; humans retain decision authority and accountability; and verifiable evidence supports quality decisions. We introduce three complementary engineering disciplines: Spec Engineering, Harness Engineering, and Quality Engineering, supported by a shared Engineering Cognition System (ECS). We define a minimal engineering meta-model that connects intent, specifications, constraints, tasks, agents, execution episodes, artifacts, verification obligations, evidence, risks, and decisions. We distinguish this architecture from prior work on repository-level agents, multi-agent software development, specification-driven development, agent harnesses, software supply-chain provenance, and AI risk governance. We further specify an end-to-end lifecycle, quality-gate semantics, human-led organizational arrangements, and testable research propositions. Finally, we present a pre-registerable empirical research protocol using embedded-software repositories, with controlled comparisons, factorial ablations, fault injection, and artifact-level evaluation. SE 3.0 is proposed as an integrative conceptual framework; its effectiveness remains an empirical question rather than an established result.",
+      "url": "https://arxiv.org/abs/2612.25996v1",
+      "published": "2026-12-16"
+    }
+  ],
+  "topic": [
+    {
+      "id": "kg-arxiv-2612.26294v1",
+      "title": "An Ontology-Guided Policy Compiler for Verifiable Agentic Security Operations",
+      "abstract": "A security agent can update an asset register correctly and still miss a duty to reassess the asset. How can a reviewer find where the duty was lost? We present a policy compiler that links source clauses and organizational decisions to conditional tasks, Skill versions, execution capabilities, and evidence of effects. We study five asset controls at one organization. In an open planning experiment, all six plans derived from the source included reassessment. All six based on the stored procedure inherited its omission. In a controlled experiment with supplied tasks, agreement with local decisions rose from 30 of 42 repeated task rows to 42 when planners received both class attributes and execution settings. Prose carrying the same decisions also yielded 42. Withholding the operation map alone led planners to assign tools to five of six rows with no stored binding. In a simulated inventory, agents using either source-derived graphs or a configured procedure registered the same test asset when instructed and proposed no writes during review. In AZOWL, we call a registered execution target a Runner. A separate engineering check identified eligible Runners for 12 of 14 task definitions. The compiler generated review drafts for the two unbound disposal steps without assigning a Runner. The case shows why policy coverage, task assignment, and evidence of an effect need separate checks. It establishes no execution advantage for the ontology on the registration tested.",
+      "url": "https://arxiv.org/abs/2612.26294v1",
+      "published": "2026-12-16",
+      "kind": "paper"
+    },
+    {
+      "id": "kg-arxiv-2612.26276v2",
+      "title": "Automated derivation of FAIR cyber risk scenarios through ontology mapping",
+      "abstract": "We describe AZOWL, a cyber risk analysis platform that uses a three-layer ontology to derive scenarios under the Factor Analysis of Information Risk (FAIR) taxonomy. We trace omissions from organizational findings through public incident retrieval and final effect selection. In a retrospective replay of 26 incidents, the original screen retained 25 of 37 recorded effect occurrences. All 12 proprietary losses were excluded before classification. Requiring earlier incident years for both comparison records and input reconstruction left 11 cases without a donor. The other 15 cases retained all 15 of their recorded occurrences. The resulting overall coverage of 15/37 reflects the availability of prior evidence. In a separate temporal sample of 131 incidents, detailed assets changed the mean five-label Brier score by -0.00140 relative to action alone (95% cluster bootstrap interval -0.00522 to +0.00243). In an exploratory ten-profile pilot, effect repeat agreement was 6/10 with direct choice and 10/10 with screening. Full-tuple agreement was 6/10 and 9/10. Model reviews of asset specificity varied with the run and voting rule. The evidence supports tracing exclusions to particular decisions. General predictive and financial benefits remain unestablished.",
+      "url": "https://arxiv.org/abs/2612.26276v2",
+      "published": "2026-12-16",
+      "kind": "paper"
+    },
+    {
+      "id": "kg-arxiv-2612.26198v1",
+      "title": "Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More",
+      "abstract": "RDF Knowledge Graphs get more and more important, but querying them with SPARQL can get quite difficult. Thus the second Text2Sparql challenge evaluates systems to translate natural language questions into valid SPARQL queries for a given RDF Knowledge Graph. We submitted and discuss here two LLM agents with some tools for this challenge: an updated ARUQULA and a clean rewrite based on LangGraph and tool calls. The goal of this paper is not to provide a deep architectural analysis, but an honest engineering post-mortem.",
+      "url": "https://arxiv.org/abs/2612.26198v1",
+      "published": "2026-12-16",
+      "kind": "paper"
+    },
+    {
+      "id": "kg-arxiv-2612.25869v1",
+      "title": "FinDO: A Point-in-Time Financial Decision Ontology for Quantitative Research Agents",
+      "abstract": "Quantitative research agents can automate factor generation and backtesting, yet market data, hypotheses, failed experiments, and decisions are spread across different tools. This fragmentation makes quantitative research difficult to accumulate and evaluate consistently. We introduce FinDO, a point-in-time financial decision ontology that unifies market, research, decision, and action objects in a shared financial world model. FinDO treats hypotheses, experiments, and prior knowledge as first-class objects and places financial decisions within explicit information and action boundaries. This gives research agents a common basis for testing economic ideas, comparing strategies, and making decisions. We evaluate its practical effectiveness under standardized execution rules. Experiments in factor generation and stock selection show that FinDO-guided search discovers simpler formulas with stronger performance and that FinDO can improve portfolio returns after trading costs. These results demonstrate how a structured financial world model can turn historical research evidence into better decisions across the quantitative research workflow.",
+      "url": "https://arxiv.org/abs/2612.25869v1",
+      "published": "2026-12-16",
+      "kind": "paper"
+    },
+    {
+      "id": "kg-arxiv-2612.24304v1",
+      "title": "On the Min-Entropy Asymptotics of Binary Context Graphs",
+      "abstract": "A binary source chooses at each step between a fair coin and a set of parity rules. Its min-entropy rate attains the noise floor exactly when some sequence satisfies every rule at every step. We test compatibility using the greatest common divisor of the rule polynomials over the binary field. For incompatible rules, polynomial identities bound the frequency of violations. This gives finite-block min-entropy bounds and the exact rate for generalized binary autoregressive (gbAR) sources with two active lags. For equal negative coefficients, we determine the rate through order five and conjecture that a periodic word with two equal runs is optimal at every order. Within this family, the optimal ratio of run length to memory converges to a unique limit.",
+      "url": "https://arxiv.org/abs/2612.24304v1",
+      "published": "2026-12-15",
+      "kind": "paper"
+    },
+    {
+      "id": "kg-arxiv-2612.24231v1",
+      "title": "AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation",
+      "abstract": "During aircraft turnaround, airport partners need to know which operations can proceed, which resources they require, and what evidence confirms that their prerequisites have been met. We present the Airport Information Semantic Scheme (AISS), an OWL ontology that represents ground operations, their dependencies and resource requirements, and the sources that report events. Five competency queries returned the expected answers for a synthetic turnaround scenario. A separate comparison across ten synthetic cases showed how source qualification and sensor independence affected readiness decisions. Accepting a report from a qualified operator or corroboration from two independent sensors yielded one false readiness decision, compared with five when any positive report was accepted. A resource allocation simulation illustrates how two planners can use the same event and resource descriptions. The evaluation establishes these capabilities for the modelled scenarios. Future work will investigate whether AISS can improve information retrieval and support access control in a shared airport information system.",
+      "url": "https://arxiv.org/abs/2612.24231v1",
+      "published": "2026-12-15",
+      "kind": "paper"
+    },
+    {
+      "id": "kg-hn-50904208",
+      "story_id": "50904208",
+      "title": "Ontology Is the New Moat",
+      "url": "https://luckyjajj.com/writing/ontology-is-the-new-moat/",
+      "hn_url": "https://news.ycombinator.com/item?id=50904208",
+      "points": 4,
+      "comments": 2,
+      "created": "2026-12-15",
+      "kind": "story"
+    },
+    {
+      "id": "kg-hn-50902610",
+      "story_id": "50902610",
+      "title": "LearnLance – Personal knowledge graph to reduce vibecoding technical debt",
+      "url": "https://pypi.org/project/learnlance/",
+      "hn_url": "https://news.ycombinator.com/item?id=50902610",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-12-15",
+      "kind": "story"
+    },
+    {
+      "id": "kg-hn-50945334",
+      "story_id": "50945334",
+      "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+      "url": "https://self-context.github.io/",
+      "hn_url": "https://news.ycombinator.com/item?id=50945334",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-12-18",
+      "kind": "story"
+    },
+    {
+      "id": "kg-hn-50915128",
+      "story_id": "50915128",
+      "title": "0x026 – Semantic Layers",
+      "url": "https://unzip.dev/0x026-semantic-layers/",
+      "hn_url": "https://news.ycombinator.com/item?id=50915128",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-12-16",
+      "kind": "story"
+    },
+    {
+      "id": "kg-hn-50933723",
+      "story_id": "50933723",
+      "title": "Show HN: Lamarck – An open-source digital twin of your life",
+      "url": "https://github.com/adiabatichq/lamarck",
+      "hn_url": "https://news.ycombinator.com/item?id=50933723",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-12-17",
+      "kind": "story"
+    }
+  ]
+}

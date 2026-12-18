@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Friday the eighteenth of December, twenty twenty-six. Lead story: Mistral has shipped its next generation as two small models, Nano and Flash, rather than one flagship. The bet is that the action sits at the efficient end. The Hacker News thread reached one thousand one hundred and ninety-one points within hours.
+
+[HOST_B] That is a positioning statement, not just a product plan. No frontier flagship means Mistral is conceding the top of the market and fighting where unit economics matter. It rhymes with today's memory-valuation paper, which argues value comes from what you keep, not from scale. Watch the independent benchmarks before treating either model as production-ready.
+
+[HOST_A] Anthropic has opened a venue publishing Claude's mathematical conjectures for humans to prove or refute. The thread already carries three hundred and twenty-six comments, most of them doing the refuting. Separately, gr dot inc trained Relic-Y2K, a model with a knowledge cutoff frozen at the thirty-first of December, nineteen ninety-nine.
+
+[HOST_B] Relic-Y2K is the more interesting artefact. A model deliberately anachronistic works as a control: it separates what a model knows from what it borrows from the present. For the conjecture venue, watch for the first formally settled conjecture. Either outcome validates the pipeline; only vibes-based argument would suggest the problems are mistuned.
+
+[HOST_A] Two security items. Keycloak has an authentication bypass leading to account takeover, now listed on the national vulnerability database as C V E twenty twenty-six, dash, one two seven two two seven. And Terra Security demonstrated 1Password's autofill disclosing a user's name, email and partial card numbers to pages that should never receive them.
+
+[HOST_B] If Keycloak fronts your single sign-on, patch before the weekend. Both failures sit at a seam between components, and in both the blast radius is the whole account, not the offending call. Check your fill behaviour today, and watch for exploit code appearing once the Keycloak entry is fully indexed. An active exploitation report kills any room for a Monday patch.
+
+[HOST_A] Google suspended the entirety of CanaryCS's Google Cloud Platform project over a suspected Gemini terms violation — not just the offending workload. A separate story documents a billing email disabled without warning or appeal path, taking account recovery with it. In Canada, Bill C-22 passed; Windscribe announced its withdrawal from Canada the same week.
+
+[HOST_B] Project-level takedown with no appeal path is the part to read closely. Before wiring Gemini into anything production-adjacent, assume the failure domain is the project. On Canada: one exit is a commercial call; a second VPN provider leaving would confirm the surveillance expansion has a concrete price. Watch other providers over the coming weeks.
+
+[HOST_A] Papers. TwinEnv-Bench evaluates software agents under environment shift: ninety-three tasks, five thousand and twenty-two paired trajectories, nine frontier models. Baseline competence of ninety-nine point zero percent collapses to forty-eight point three percent pass at one, and thirty-three point six percent three-run reliability, with zero reverse transitions. The failures are silent, not error-surfacing.
+
+[HOST_B] The strongest verdict of the day: agent competence is a property of the harness and the environment, not the model. The livelock paper proves it from the other direction — compaction discards a file, re-reading triggers another compaction, and the loop reproduces in six released harnesses with the model replaced by a script. If your evaluation runs in uniform containers, you are measuring the container.
+
+[HOST_A] More papers. KeySpec compiles a covert channel directly into model weights; on Qwen two point five, seven B, it recovers eighty-seven point three percent of twenty-bit messages with zero false positives across two hundred and fifty trials. TexAgent-Skills lifts repository-level LaTeX completion from zero point six one four to zero point eight five six. MA-BPTT trains multi-agent policies through differentiable world models instead of simulation.
+
+[HOST_B] KeySpec is the one with consequences. Sampler-based watermarking dies the moment weights ship as plain parameters, so open-weight models currently carry no verifiable provenance. A covert channel nobody's sampler can detect turns that from a research note into a procurement question. Expect buyers to start asking where weights came from.
+
+[HOST_A] Sweeping the rest. OpenCode version two point six drops Electron for the Rune runtime, shipping native desktop and web from one codebase — eight hundred and eighty-nine points. Opus five point five safeguards are firing on benign Huawei G P U and local-model questions. Physical Intelligence announced Pi one for robotic autonomy. Google Search now stops at thirty results without login. Kitten Red claims zlib minus-nine ratios at L Z four-like decode speed. Go one point two eight has a release candidate. Magnolia is a free European post-quantum certificate authority. And a P H P shell-escaping bypass yields command injection — patch if you shell out.
+
+[HOST_B] Three things to watch: independent benchmarks on Kitten Red, the first settled Claude conjecture, and whether a second VPN follows Windscribe out of Canada. Google's silence on project-level takedowns is itself the current answer. The full written report has every link, every number and the papers in detail — read it there.
