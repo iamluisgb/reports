@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Saturday the nineteenth of December, twenty twenty-six. Lead story: Anthropic has broadened the safeguards governing how its models are used for research, tightening the policy layer between its models and the research run on them. The announcement drew three hundred and eighteen comments on Hacker News.
+
+[HOST_B] The question is enforcement. Safeguards bind only if they are checkable at the A P I and the harness, not stated in a post. Watch whether this ships as an enforced gate. And note the week's own counterpoint: Anthropic's Rattle parser, presented as verified, had three bugs found in it within days.
+
+[HOST_A] Redis confirmed a breach of its GitHub organisation that reached its package-signing key. Hijacked accounts obtained access to the key that signs released packages. If you pull Redis packages, treat signature checks against the old key as void until a new key and a rotation advisory are published.
+
+[HOST_B] This is the supply-chain failure mode, not an application breach. A signature is only as trustworthy as the custody of the key behind it. The open question is how the accounts were hijacked — stolen tokens, weak two-factor, or worse. Until the advisory lands, verify out-of-band and pin what you can.
+
+[HOST_A] The U K tax agency was hacked, and eight point five million people whose data was stolen have never been told. There was no notification from the agency; the story surfaced through reporting, not disclosure. Four hundred and thirty points on Hacker News.
+
+[HOST_B] That is a disclosure failure stacked on a security failure. Eight and a half million people learned about their own breach from journalists. Watch for regulator involvement, and for whether any notification eventually arrives with a delay long enough to be its own story.
+
+[HOST_A] Cockroach Labs says new versions of CockroachDB will be closed source, moving future releases behind source-available terms and ending fully open releases. Three hundred and two points, one hundred and ninety-two comments.
+
+[HOST_B] This is licence-change territory with a familiar shape — Redis and Elastic both walked this road. Watch two outcomes: a credible fork forming around the last open release, or an explicit commercial rationale from Cockroach Labs. The comment thread is already running deep enough to host either.
+
+[HOST_A] Google shipped Gemini Helium, the next release in the Gemini line; the launch thread drew five hundred and forty-four comments. OpenAI's GPT-Live one point two now takes full-duplex video — bidirectional video sessions, not just audio. Meta shipped Muse Glimmer one point five.
+
+[HOST_B] The efficiency datapoint sits alongside them: Mistral five Nano, a ninety-five billion parameter model, pushed past one hundred tokens per second — one hundred and seven point nine — on a single consumer R T X thirty-ninety card. Google also shipped new Lite R T accelerators for Gemma four on desktop. Capability and consumer inference both moved this week.
+
+[HOST_A] Three papers worth your time. Verifiable Literature Surveys forces citations through an append-only ledger of search records and renders references from opaque keys; it leads on DAS-Bench, but a baseline told to write as much closes sixty to seventy-one percent of the lead. PACE-Bench derives one thousand one hundred and eleven shortcut-free questions from nine hundred and fifty-three expert items and scores one hundred clinical consultations with a binary safety gate — mostly right is still wrong. And a training paper shows predicting environment observations alongside actions can degrade closed-loop control; observation targets swamp action gradients through Adam W's shared second moments, and decoupling the losses fixes it across three agent benchmarks.
+
+[HOST_B] The through-line is trust migrating from the model to the artefact — and the artefacts failing audits too. Redis's key, three bugs in a verified parser, and Hamel Husain's teardown of benchmark methodology at five hundred and fifteen points all say the same thing: a verification claim without adversarial follow-up is marketing. The papers converge on the fix — shrink the model's degrees of freedom until trust is cheap. The L L M plans; the deterministic layer disposes.
+
+[HOST_A] In the sweep: Anna's Archive's torrent-swarm triage tool topped the day at one thousand and twenty points. A writeup probes the Contabo breach while the company is still working out how bad it is. NoModem runs software-defined L T E on a five dollar E S P thirty-two S three board — no modem chip, no SIM. Immich hit version four. A project is unshredding the Epstein files at nine hundred and twenty-nine points. G T A six now runs at thirty frames per second on Linux. meet dot H N maps Hacker News users by city and has pushed the question of an official meet page into an Ask H N thread. And Luigi Mangione was sentenced to thirty-five years.
+
+[HOST_B] That's the briefing. The written report has every link, the full paper notes and the watch list — Redis's key rotation, the CockroachDB fork question, Contabo's blast radius, and whether Rattle's verified claim holds. Read it before Monday decides any of them for you. Back tomorrow.
