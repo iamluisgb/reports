@@ -231,6 +231,30 @@ def inject_ui(path: Path) -> bool:
     return False
 
 
+FOOTER_RE = re.compile(r'(<div class="footer">|<footer class="footer">)(.*?)(</div>|</footer>)', re.S)
+TWIN_LINK_RE = re.compile(r'\n\s*<a class="twin"[^>]*>[^<]*</a>')
+
+
+def inject_twin(path: Path) -> bool:
+    """Put a real <a> to the markdown twin in the report's footer.
+
+    The <link rel="alternate" type="text/markdown"> in the <head> is announced to
+    feed readers, but an extractor that follows hrefs never sees it: the footer
+    is where the index already links its own Markdown. Idempotent.
+    """
+    text = path.read_text(encoding="utf-8", errors="replace")
+    m = FOOTER_RE.search(text)
+    if not m:
+        return False
+    body = TWIN_LINK_RE.sub("", m.group(2)).rstrip()
+    anchor = f'\n      <a class="twin" data-twin href="{path.stem}.md">Markdown</a>'
+    new = text[:m.start()] + m.group(1) + body + anchor + "\n    " + m.group(3) + text[m.end():]
+    if new == text:
+        return False
+    path.write_text(new, encoding="utf-8")
+    return True
+
+
 # ----- OG image ------------------------------------------------------------
 
 def _load_fonts():
@@ -403,11 +427,12 @@ def main() -> None:
             changed += 1
 
     ui = sum(inject_ui(REPORTS_DIR / entry["file"]) for entry in entries)
+    twins = sum(inject_twin(REPORTS_DIR / entry["file"]) for entry in entries)
 
     pwa = sum(inject_pwa(ROOT / name, "/reports/") for name in ROOT_PAGES)
 
     print(f"OG images generated: {images} (+ default) | reports meta updated: {changed}/{len(entries)}"
-          f" | ui updated: {ui} | pwa head updated: {pwa}/{len(ROOT_PAGES)}")
+          f" | ui updated: {ui} | twin links: {twins} | pwa head updated: {pwa}/{len(ROOT_PAGES)}")
 
 
 if __name__ == "__main__":

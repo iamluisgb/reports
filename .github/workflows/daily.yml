@@ -132,7 +132,7 @@ jobs:
         if: ${{ !inputs.dry_run && steps.resolve.outputs.skip != 'true' }}
         run: |
           DAY="${{ steps.resolve.outputs.day }}"
-          git add reports audio data reports.json sitemap.xml rss.xml og index.html about.html sitemap.md tokens.json latest.md latest.json assets/icons
+          git add reports audio data reports.json sitemap.xml rss.xml og index.html about.html sitemap.md tokens.json latest.md latest.json index.json assets/icons
           if git diff --staged --quiet; then
             echo "::error::nothing to commit — the report was not written"
             exit 1

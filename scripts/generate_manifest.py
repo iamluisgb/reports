@@ -319,6 +319,10 @@ def write_rss(reports: list[dict]) -> None:
             f'      <guid isPermaLink="true">{url}</guid>',
             f"      <pubDate>{rss_date(r['date'])}</pubDate>",
             "      <dc:creator>Hermes Agent</dc:creator>",
+            # The report's own tags, the same list the manifest, the index and the
+            # markdown frontmatter carry; the kind goes last so readers that filter
+            # by "Daily"/"Special" keep working.
+            *[f"      <category>{html.escape(t)}</category>" for t in r.get("tags", [])],
             f"      <category>{'Daily' if r['type'] == 'daily' else 'Special'}</category>",
         ]
         if r["summary"]:

@@ -1509,7 +1509,11 @@
   const palRoot = $('pal-root');
   let reports = null, sel = 0, results = [], lastFocus = null;
   const loadReports = () => reports ? Promise.resolve(reports) :
-    fetch('reports.json').then(r => r.json()).then(d => (reports = d.reports.slice().sort((a, b) => b.date.localeCompare(a.date) || a.file.localeCompare(b.file))));
+    fetch('index.json').then(r => r.json()).then(d => (reports = d.reports.slice().sort((a, b) => b.date.localeCompare(a.date) || a.file.localeCompare(b.file))))
+      .catch(() => fetch('reports.json').then(r => r.json()).then(d => (reports = d.reports.slice().sort((a, b) => b.date.localeCompare(a.date) || a.file.localeCompare(b.file)))));
+  // Diacritics and plurals: "ontology" has to find "Ontologies", "tag" a "tags" section.
+  const fold = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const stem = w => w.length > 3 ? w.replace(/ies$/, 'y').replace(/s$/, '') : w;
   const go = url => () => { location.href = url; };
   const ACTIONS = () => [
     { label: 'Go to the latest briefing', hint: 'Action', run: go(document.querySelector('#today h2 a')?.getAttribute('href') || '#archive') },
@@ -1520,11 +1524,12 @@
     { label: 'RSS feed', hint: 'Page', run: go('rss.xml') },
   ];
   function search(q) {
-    const words = q.toLowerCase().split(/\s+/).filter(Boolean);
-    const actions = ACTIONS().filter(a => words.every(w => a.label.toLowerCase().includes(w)));
+    const words = fold(q).split(/\s+/).filter(Boolean).map(stem);
+    const actions = ACTIONS().filter(a => { const h = fold(a.label); return words.every(w => h.includes(w)); });
     const found = (reports || []).filter(r => {
-      const hay = `${r.title} ${r.summary} ${r.tags.join(' ')} ${r.series || ''} ${MONTHS_LONG[parseDate(r.date).getMonth()]} ${r.date}`.toLowerCase();
-      return words.every(w => hay.includes(w));
+      const hay = fold(`${r.title} ${r.summary} ${(r.tags || []).join(' ')} ${r.series || ''} ${(r.headlines || []).join(' ')} ${(r.sections || []).join(' ')} ${MONTHS_LONG[parseDate(r.date).getMonth()]} ${r.date}`);
+      const toks = hay.split(/[^a-z0-9]+/);
+      return words.every(w => hay.includes(w) || toks.some(t => t === w || stem(t) === w));
     }).map(r => ({ label: headline(r), hint: `${r.type === 'daily' ? 'Daily' : 'Special'} · ${fmtDate(r.date)}`, sub: r.summary, run: go('reports/' + encodeURI(r.file)), href: 'reports/' + encodeURI(r.file) }));
     return words.length ? [...actions.slice(0, 4), ...found.slice(0, 30)] : [...found.slice(0, 6), ...actions.slice(0, 2)];
   }

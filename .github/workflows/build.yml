@@ -61,7 +61,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add reports.json sitemap.xml rss.xml og reports index.html about.html sitemap.md tokens.json latest.md latest.json assets/icons
+          git add reports.json sitemap.xml rss.xml og reports index.html about.html sitemap.md tokens.json latest.md latest.json index.json assets/icons
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else

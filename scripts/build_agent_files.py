@@ -326,6 +326,55 @@ def latest_files(reports: list[dict]) -> tuple[str, str]:
     return md_text, json.dumps(data, ensure_ascii=False, indent=2) + "\n"
 
 
+def index_json(reports: list[dict]) -> str:
+    """The machine-readable index of every report: one request, filter by theme.
+
+    Muse asked for the field set: id, date, title, summary, tags, headlines and the
+    HTML/Markdown URLs. Headlines come from the day's Headlines section; a special
+    reports its `sections` (the H2s of its twin) instead, which is what makes
+    "ontologies" or "MCP" findable across 240 reports.
+    """
+    out: list[dict] = []
+    for e in reports:
+        stem = e["file"][:-5]
+        is_daily = e["type"] == "daily"
+        html = (REPORTS / e["file"]).read_text(encoding="utf-8", errors="replace")
+        row: dict = {
+            "id": stem,
+            "file": e["file"],
+            "date": e["date"],
+            "type": e["type"],
+            "title": f"AI News Daily — {e['date']}" if is_daily else e["title"],
+            "summary": " ".join(e["summary"].split()),
+            "tags": e["tags"],
+            "reading_time_minutes": e["readingTime"],
+            "urls": {"html": f"{BASE}/reports/{e['file']}", "markdown": f"{BASE}/reports/{stem}.md"},
+        }
+        if e.get("audio"):
+            row["urls"]["audio"] = f"{BASE}/audio/{stem}.mp3"
+        if e.get("series"):
+            row["series"] = e["series"]
+        if is_daily:
+            row["headlines"] = [h["title"] for h in headlines(html)]
+        else:
+            twin = REPORTS / f"{stem}.md"
+            if twin.exists():
+                md = twin.read_text(encoding="utf-8")
+                row["sections"] = [ln[3:].strip() for ln in md.splitlines() if ln.startswith("## ")]
+        out.append(row)
+    doc = {
+        "$description": "Index of every AI Reports item. One request; filter by tag, date or text. "
+                        "Full text of a report: its urls.markdown. Newest daily: urls.latest_markdown.",
+        "count": len(out),
+        "updated": reports[0]["date"] if reports else None,
+        "urls": {"page": f"{BASE}/", "latest_md": f"{BASE}/latest.md", "latest_json": f"{BASE}/latest.json",
+                 "sitemap_md": f"{BASE}/sitemap.md", "manifest": f"{BASE}/reports.json",
+                 "feed": f"{BASE}/rss.xml", "design_tokens": f"{BASE}/tokens.json"},
+        "reports": out,
+    }
+    return json.dumps(doc, ensure_ascii=False, indent=2) + "\n"
+
+
 def headline(entry: dict) -> str:
     if entry["type"] == "daily":
         s = entry["summary"]
@@ -342,7 +391,8 @@ def sitemap_md(reports: list[dict]) -> str:
            "written by Hermes Agent and edited by Luis González.", "",
            f"Every report has an HTML page and a markdown twin at the same path (`.html` / `.md`). "
            f"Index: {BASE}/ · RSS: {BASE}/rss.xml · Design tokens: {BASE}/tokens.json", "",
-           f"Newest briefing at a fixed URL: {BASE}/latest.md (full text) · {BASE}/latest.json (metadata).", ""]
+           f"Newest briefing at a fixed URL: {BASE}/latest.md (full text) · {BASE}/latest.json (metadata).",
+           f"Every report in one JSON: {BASE}/index.json (id, date, title, summary, tags, headlines, HTML/markdown URLs).", ""]
     if daily:
         out += ["## Latest briefing", "", line(daily[0]), ""]
     out += ["## Special reports", ""]
@@ -396,6 +446,7 @@ def write(reports: list[dict]) -> int:
     latest_md, latest_json = latest_files(reports)   # after the twins: latest.md reuses one
     changed += _write(ROOT / "latest.md", latest_md)
     changed += _write(ROOT / "latest.json", latest_json)
+    changed += _write(ROOT / "index.json", index_json(reports))
     return changed
 
 
