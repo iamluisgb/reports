@@ -233,6 +233,20 @@ def inject_ui(path: Path) -> bool:
 
 FOOTER_RE = re.compile(r'(<div class="footer">|<footer class="footer">)(.*?)(</div>|</footer>)', re.S)
 TWIN_LINK_RE = re.compile(r'\n\s*<a class="twin"[^>]*>[^<]*</a>')
+MONTHS_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def _twin_date(path: Path) -> str:
+    """'17 Jul 2026' from the twin's frontmatter, or '' when there is no twin."""
+    twin = path.with_suffix(".md")
+    try:
+        m = re.search(r'^date:\s*(\d{4})-(\d{2})-(\d{2})\s*$', twin.read_text(encoding="utf-8"), re.M)
+    except OSError:
+        return ""
+    if not m:
+        return ""
+    y, mo, d = m.groups()
+    return f"{int(d)} {MONTHS_SHORT[int(mo) - 1]} {y}"
 
 
 def inject_twin(path: Path) -> bool:
@@ -240,15 +254,29 @@ def inject_twin(path: Path) -> bool:
 
     The <link rel="alternate" type="text/markdown"> in the <head> is announced to
     feed readers, but an extractor that follows hrefs never sees it: the footer
-    is where the index already links its own Markdown. Idempotent.
+    is where the index already links its own Markdown. A report with no footer
+    (the 17 Jul 2026 single-vs-multi-agent special) gets the same footer the
+    others carry, built here rather than by hand in its HTML. Idempotent.
     """
     text = path.read_text(encoding="utf-8", errors="replace")
-    m = FOOTER_RE.search(text)
-    if not m:
-        return False
-    body = TWIN_LINK_RE.sub("", m.group(2)).rstrip()
     anchor = f'\n      <a class="twin" data-twin href="{path.stem}.md">Markdown</a>'
-    new = text[:m.start()] + m.group(1) + body + anchor + "\n    " + m.group(3) + text[m.end():]
+    m = FOOTER_RE.search(text)
+    if m:
+        body = TWIN_LINK_RE.sub("", m.group(2)).rstrip()
+        new = text[:m.start()] + m.group(1) + body + anchor + "\n    " + m.group(3) + text[m.end():]
+    else:
+        if "data-twin" in text:
+            return False
+        i = text.rfind("</div>")            # the close of <div class="page">, before the script
+        if i == -1:
+            return False
+        date = _twin_date(path)
+        lines = ['    <div class="footer">', '      <span class="handle">@iamluisgb</span>']
+        if date:
+            lines.append(f'      <span class="date">{date}</span>')
+        lines.append(f'      <a class="twin" data-twin href="{path.stem}.md">Markdown</a>')
+        lines.append('    </div>')
+        new = text[:i].rstrip() + "\n" + "\n".join(lines) + "\n  " + text[i:]
     if new == text:
         return False
     path.write_text(new, encoding="utf-8")
