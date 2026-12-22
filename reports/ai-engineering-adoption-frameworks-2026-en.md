@@ -1,6 +1,6 @@
 ---
 title: "AI Adoption in Engineering Teams: What the Evidence Says"
-date: 2026-05-29
+date: 2026-05-20
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/ai-engineering-adoption-frameworks-2026-en.html
 markdown: https://luisgonzalezbernal.com/reports/reports/ai-engineering-adoption-frameworks-2026-en.md
