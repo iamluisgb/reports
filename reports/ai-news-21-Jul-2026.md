@@ -3,9 +3,15 @@ title: "AI News Daily — 2026-07-21"
 date: 2026-07-21
 type: daily
 url: https://luisgonzalezbernal.com/reports/reports/ai-news-21-Jul-2026.html
+markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-21-Jul-2026.md
 summary: "Claude Sonnet 5 · GPT-5.6 · DeepSeek V4 · SB 315"
 tags: [models]
 reading_time_minutes: 4
+headlines:
+  - "OpenAI and Anthropic back safety regulation in Illinois"
+  - "Frontier model wave: Claude Sonnet 5, GPT-5.6, Grok 4.5 and DeepSeek V4"
+  - "Hidden debt of the five tech giants hits $1.65T on opaque AI financing"
+  - "Simon Willison: Claude Fable ships sqlite-utils 4.0rc2 in 37 prompts for $149"
 ---
 AI NEWS DAILY
 

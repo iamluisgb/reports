@@ -3,6 +3,7 @@ title: "Can Agents Run a Business? What the Evidence Shows"
 date: 2026-06-27
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/agents-running-businesses-2026-06-27.html
+markdown: https://luisgonzalezbernal.com/reports/reports/agents-running-businesses-2026-06-27.md
 summary: "Agents given a business to run · Results in support and operations · How business agents are built · Reliability over long horizons · Why projects fail"
 tags: [agents, research]
 reading_time_minutes: 10

@@ -3,6 +3,7 @@ title: "When the bottleneck moves: how engineering teams reorganise around agent
 date: 2026-11-26
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/when-the-bottleneck-moves-2026-11.html
+markdown: https://luisgonzalezbernal.com/reports/reports/when-the-bottleneck-moves-2026-11.md
 summary: "The measured queue · The artifact that carries intent · Review by risk · Tiny teams and their platform · The numbers that do not survive"
 tags: [agents, research, coding]
 reading_time_minutes: 24

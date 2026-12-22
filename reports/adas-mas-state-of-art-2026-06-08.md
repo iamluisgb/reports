@@ -3,6 +3,7 @@ title: "Automated Design of Agentic Systems & Multi-Agent Algorithms: State of t
 date: 2026-06-08
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/adas-mas-state-of-art-2026-06-08.html
+markdown: https://luisgonzalezbernal.com/reports/reports/adas-mas-state-of-art-2026-06-08.md
 summary: "ADAS, Meta Agent Search, LLM-MAS Orchestration & Production Deployment"
 tags: [agents]
 reading_time_minutes: 26

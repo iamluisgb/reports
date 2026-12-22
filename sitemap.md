@@ -4,6 +4,8 @@ Daily briefings and long-form special reports on AI, agents, models and AI engin
 
 Every report has an HTML page and a markdown twin at the same path (`.html` / `.md`). Index: https://luisgonzalezbernal.com/reports/ · RSS: https://luisgonzalezbernal.com/reports/rss.xml · Design tokens: https://luisgonzalezbernal.com/reports/tokens.json
 
+Newest briefing at a fixed URL: https://luisgonzalezbernal.com/reports/latest.md (full text) · https://luisgonzalezbernal.com/reports/latest.json (metadata).
+
 ## Latest briefing
 
 - [Opus 5.6 and Sonnet 5.6 ship](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.md) — 2026-12-22 · 9 min
@@ -26,7 +28,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 - [When the bottleneck moves: how engineering teams reorganise around agents](https://luisgonzalezbernal.com/reports/reports/when-the-bottleneck-moves-2026-11.md) — 2026-11-26 · 24 min
 - [What AI Startups Stole From Palantir's Playbook](https://luisgonzalezbernal.com/reports/reports/palantir-playbook-2026.md) — 2026-05-29 · 28 min
-- [AI Adoption in Engineering Teams: What the Evidence Says](https://luisgonzalezbernal.com/reports/reports/ai-engineering-adoption-frameworks-2026-en.md) — 2026-05-20 · 10 min
+- [AI Adoption in Engineering Teams: What the Evidence Says](https://luisgonzalezbernal.com/reports/reports/ai-engineering-adoption-frameworks-2026-en.md) — 2026-05-29 · 10 min
 
 ### Memory & Knowledge
 

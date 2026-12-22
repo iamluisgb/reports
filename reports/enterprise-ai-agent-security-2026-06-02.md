@@ -3,6 +3,7 @@ title: "Enterprise AI Agent Security — Deep Research Report"
 date: 2026-06-02
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/enterprise-ai-agent-security-2026-06-02.html
+markdown: https://luisgonzalezbernal.com/reports/reports/enterprise-ai-agent-security-2026-06-02.md
 summary: "OpenShell, NemoClaw, Hermes Agent, and the new runtime security layer for autonomous agents"
 tags: [agents, security, regulation, business]
 reading_time_minutes: 13

@@ -3,9 +3,33 @@ title: "AI News Daily — 2026-07-16"
 date: 2026-07-16
 type: daily
 url: https://luisgonzalezbernal.com/reports/reports/ai-news-16-Jul-2026.html
+markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-16-Jul-2026.md
 summary: "Agent infra · AI model wave · Open weights · Security guidance"
 tags: [agents, models, open-source, infrastructure]
 reading_time_minutes: 4
+headlines:
+  - "Anthropic & Blackstone launch Ode: betting $53B that implementation beats models"
+  - "July 2026 AI Model Wave: Claude Sonnet 5, GPT-5.6, Grok 4.5, DeepSeek V4"
+  - "Five Eyes publishes security guidance for Agentic AI in critical infrastructure"
+  - "Stripe + Advent offer to buy PayPal for >$53B"
+  - "Inkling: Open-Weights Model — 851 pts on HN"
+  - "Grok Build is Open Source — xAI releases its toolkit"
+  - "Coasty (YC S26) — API for Computer-Use Agents"
+  - "Anthropic Claude for Teachers — Detroit Public Schools pilot"
+  - "Ring-Zero: Scaling Zero RL to a Trillion Parameters for Emergent Reasoning"
+  - "Harness Handbook: Making Evolving Agent Harnesses Readable, Navigable, and Editable"
+  - "Oracle Agent Memory: Enterprise Memory Substrate for Long-Horizon AI Agents"
+  - "Self-Improvements in Modern Agentic Systems: A Survey"
+  - "SPINE: Bridging the Cyber-Physical Gap with Agentic AI"
+  - "Adaptive Filtering of the KV Cache: Diagnosing Structural-Role Bias in LLM Inference"
+  - "DevicesWorld: Benchmarking Cross-Device Agents in Heterogeneous Environments"
+  - "Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models"
+  - "Kubernetes won the container decade. Google's Agent Substrate wants the next one."
+  - "High-Bandwidth Flash: Efficient Storage for Model Weights"
+  - "How Far Can Root Cause Analysis Go on Real-World Telemetry Data?"
+  - "Inkling: Our Open-Weights Model — 851 pts / 214 comments"
+  - "Grok Build is Open Source — 367 pts / 398 comments"
+  - "SQLite should have (Rust-style) editions — 194 pts / 75 comments"
 ---
 AI NEWS DAILY
 

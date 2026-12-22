@@ -3,6 +3,7 @@ title: "Context Lakes: What Multi-Agent Systems Need to Share"
 date: 2026-07-27
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/context-lake-2026-07-27.html
+markdown: https://luisgonzalezbernal.com/reports/reports/context-lake-2026-07-27.md
 summary: "The definition · Why vectors and per-agent memory don't add up · What exists and what it measures · The failures shared context prevents · What is still open"
 tags: [agents, research, memory]
 reading_time_minutes: 12

@@ -3,6 +3,7 @@ title: "Building Agent Skills in 2026: Progressive Disclosure as a Design Patter
 date: 2026-06-28
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/building-agent-skills-2026-06-28.html
+markdown: https://luisgonzalezbernal.com/reports/reports/building-agent-skills-2026-06-28.md
 summary: "What a Skill is · Skills vs. tools · The three-tier disclosure model · How to author one · The context-tax discipline · Security"
 tags: [agents, security]
 reading_time_minutes: 7

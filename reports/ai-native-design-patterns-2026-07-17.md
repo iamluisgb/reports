@@ -3,6 +3,7 @@ title: "AI-Native Design: Autonomy, Trust and the Limits of Chat"
 date: 2026-07-17
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/ai-native-design-patterns-2026-07-17.html
+markdown: https://luisgonzalezbernal.com/reports/reports/ai-native-design-patterns-2026-07-17.md
 summary: "Guidelines and patterns · Choosing the level of autonomy · What builds appropriate trust · Chat against generated interfaces · What product teams report"
 tags: [research, coding]
 reading_time_minutes: 9

@@ -204,6 +204,47 @@ class Markdown(HTMLParser):
         return text.strip() + "\n"
 
 
+NEWS_ITEM_RE = re.compile(
+    r'<div class="title">(.*?)</div>\s*'
+    r'(?:<div class="desc">(.*?)</div>\s*)?'
+    r'<div class="sources">(.*?)</div>',
+    re.S,
+)
+
+
+def headlines(html: str) -> list[dict]:
+    """The day's headline items: title, one-line description and their source links.
+
+    Read from the HTML, not from the writer's bundle (which is not kept), so the
+    frontmatter and latest.json say exactly what the page says.
+    """
+    out: list[dict] = []
+    head = html.find('>Headlines</div>')
+    if head != -1:                       # only the Headlines section, not every section's items
+        rest = html[head:]
+        nxt = rest.find('section-label', rest.find('news-item') if 'news-item' in rest else 1)
+        if nxt != -1:
+            html = rest[:nxt]
+    for block in html.split('<div class="news-item">')[1:]:
+        m = NEWS_ITEM_RE.search(block)
+        if not m:
+            continue
+        srcs = re.findall(r'<a href="([^"]+)"[^>]*>([^<]+)</a>', m.group(3))
+        item = {"rank": len(out) + 1, "title": unescape(m.group(1)).strip()}
+        if m.group(2):
+            item["description"] = unescape(m.group(2)).strip()
+        for href, label in srcs:
+            key = label.strip().lower()
+            if key.startswith("hn"):
+                item["hn"] = href
+            elif key.startswith("original") or "source" not in item:
+                item["source"] = href
+        if "source" not in item and "hn" in item:   # a self post: one link, not two
+            item["source"] = item["hn"]
+        out.append(item)
+    return out
+
+
 def report_markdown(entry: dict) -> str:
     path = REPORTS / entry["file"]
     html = path.read_text(encoding="utf-8", errors="replace")
@@ -217,13 +258,72 @@ def report_markdown(entry: dict) -> str:
         f"date: {entry['date']}",
         f"type: {entry['type']}",
         f"url: {url}",
+        f"markdown: {BASE}/reports/{entry['file'][:-5]}.md",
         f"summary: {json.dumps(entry['summary'], ensure_ascii=False)}",
         f"tags: [{', '.join(entry['tags'])}]",
         f"reading_time_minutes: {entry['readingTime']}",
-        "---",
-        "",
     ]
+    if entry.get("audio"):
+        front.append(f"audio: {BASE}/audio/{entry['file'][:-5]}.mp3")
+    if entry["type"] == "daily":
+        items = headlines(html)
+        if items:
+            front.append("headlines:")
+            front += [f"  - {json.dumps(h['title'], ensure_ascii=False)}" for h in items]
+    front += ["---", ""]
     return "\n".join(front) + conv.markdown()
+
+
+def latest_files(reports: list[dict]) -> tuple[str, str]:
+    """The newest daily under fixed URLs: `latest.md` (full text) and `latest.json` (metadata).
+
+    A briefing is dated, so asking for "today's" means guessing the date and the doubled
+    `reports/reports/` path or downloading the 33 KB sitemap.md. These two answer at one
+    stable URL; the date, the twin and the audio ride inside.
+    """
+    daily = [r for r in reports if r["type"] == "daily"]
+    if not daily:
+        return "", ""
+    newest = daily[0]
+    prev = daily[1]["date"] if len(daily) > 1 else None
+    stem = newest["file"][:-5]
+    page = f"{BASE}/reports/{newest['file']}"
+    twin = f"{BASE}/reports/{stem}.md"
+    audio = f"{BASE}/audio/{stem}.mp3" if newest.get("audio") else None
+
+    twin_md = (REPORTS / f"{stem}.md").read_text(encoding="utf-8")
+    if twin_md.startswith("---\n"):
+        _, front, body = twin_md.split("---\n", 2)
+        extra = ["latest: true", f"mirror_of: {twin}"]
+        if prev:
+            extra.append(f"previous: {prev}")
+        md_text = "---\n" + front + "\n".join(extra) + "\n---\n"
+        md_text += (
+            f"\n> Latest daily briefing — {newest['date']}. This URL always carries the newest one. "
+            f"Canonical page: {page} · Markdown twin: {twin}"
+            + (f" · Audio: {audio}" if audio else "")
+            + f" · Metadata: {BASE}/latest.json · Index: {BASE}/sitemap.md\n"
+        ) + body
+    else:                                   # the twin was not written yet: ship the twin as is
+        md_text = twin_md
+
+    html = (REPORTS / newest["file"]).read_text(encoding="utf-8", errors="replace")
+    data = {
+        "$description": "Newest AI News Daily briefing. Fixed URL; full markdown text at "
+                        f"{BASE}/latest.md. One day: {BASE}/reports/ai-news-YYYY-MM-DD.md",
+        "date": newest["date"],
+        "title": f"AI News Daily — {newest['date']}",
+        "summary": newest["summary"],
+        "tags": newest["tags"],
+        "reading_time_minutes": newest["readingTime"],
+        "urls": {"html": page, "markdown": twin, "latest_markdown": f"{BASE}/latest.md",
+                 **({"audio": audio} if audio else {})},
+        "headlines": headlines(html),
+        "previous": prev,
+        "index": {"all_reports": f"{BASE}/sitemap.md", "manifest": f"{BASE}/reports.json",
+                  "design_tokens": f"{BASE}/tokens.json"},
+    }
+    return md_text, json.dumps(data, ensure_ascii=False, indent=2) + "\n"
 
 
 def headline(entry: dict) -> str:
@@ -241,7 +341,8 @@ def sitemap_md(reports: list[dict]) -> str:
            "Daily briefings and long-form special reports on AI, agents, models and AI engineering, "
            "written by Hermes Agent and edited by Luis González.", "",
            f"Every report has an HTML page and a markdown twin at the same path (`.html` / `.md`). "
-           f"Index: {BASE}/ · RSS: {BASE}/rss.xml · Design tokens: {BASE}/tokens.json", ""]
+           f"Index: {BASE}/ · RSS: {BASE}/rss.xml · Design tokens: {BASE}/tokens.json", "",
+           f"Newest briefing at a fixed URL: {BASE}/latest.md (full text) · {BASE}/latest.json (metadata).", ""]
     if daily:
         out += ["## Latest briefing", "", line(daily[0]), ""]
     out += ["## Special reports", ""]
@@ -292,6 +393,9 @@ def write(reports: list[dict]) -> int:
         changed += _write(REPORTS / (entry["file"][:-5] + ".md"), report_markdown(entry))
     changed += _write(ROOT / "sitemap.md", sitemap_md(reports))
     changed += _write(ROOT / "tokens.json", tokens_json())
+    latest_md, latest_json = latest_files(reports)   # after the twins: latest.md reuses one
+    changed += _write(ROOT / "latest.md", latest_md)
+    changed += _write(ROOT / "latest.json", latest_json)
     return changed
 
 

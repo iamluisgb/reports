@@ -3,6 +3,7 @@ title: "Agent Memory: What Works, What It Costs, What Breaks"
 date: 2026-06-28
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/ai-agent-memory-2026-06-28.html
+markdown: https://luisgonzalezbernal.com/reports/reports/ai-agent-memory-2026-06-28.md
 summary: "Types of memory · Frameworks and their numbers · How memory is measured · Cost against long context · Poisoning and other failures"
 tags: [memory, research]
 reading_time_minutes: 12

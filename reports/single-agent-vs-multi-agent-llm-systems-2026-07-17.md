@@ -3,6 +3,7 @@ title: "Single-Agent vs. Multi-Agent LLM Systems: The Architectural Debate"
 date: 2026-07-17
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/single-agent-vs-multi-agent-llm-systems-2026-07-17.html
+markdown: https://luisgonzalezbernal.com/reports/reports/single-agent-vs-multi-agent-llm-systems-2026-07-17.md
 summary: "21 papers analyzed · Debate, roles, and voting paradigms · MoE isomorphism · Cost-normalized benchmarks · Open problems"
 tags: [agents, research]
 reading_time_minutes: 15

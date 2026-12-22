@@ -3,6 +3,7 @@ title: "ArXiv CS.AI Trend Report — 6 Signals From 3,862 Papers (May–Jun 2026
 date: 2026-06-27
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/arxiv-trends-2026-06-27.html
+markdown: https://luisgonzalezbernal.com/reports/reports/arxiv-trends-2026-06-27.md
 summary: "ArXiv CS.AI trend analysis · May–Jun 2026 · Cluster mapping · Emerging vs established · What matters for builders"
 tags: [agents, research, infrastructure]
 reading_time_minutes: 10

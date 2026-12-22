@@ -3,6 +3,7 @@ title: "What the World's Best Websites Are Doing in the AI Era (2026)"
 date: 2026-10-03
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/world-class-websites-2026-10-03.html
+markdown: https://luisgonzalezbernal.com/reports/reports/world-class-websites-2026-10-03.md
 summary: "Performance · Rendering architecture · Agent-readable web · WebMCP & ACP · Design systems as API · Design craft · Accessibility · 59 sources"
 tags: [agents, coding]
 reading_time_minutes: 38

@@ -1,8 +1,9 @@
 ---
 title: "AI Adoption in Engineering Teams: What the Evidence Says"
-date: 2026-05-20
+date: 2026-05-29
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/ai-engineering-adoption-frameworks-2026-en.html
+markdown: https://luisgonzalezbernal.com/reports/reports/ai-engineering-adoption-frameworks-2026-en.md
 summary: "Controlled studies of productivity · How to measure it · Code quality and security · How teams and roles change · Governance and adoption"
 tags: [research, coding, business]
 reading_time_minutes: 10

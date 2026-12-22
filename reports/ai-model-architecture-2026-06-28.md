@@ -3,6 +3,7 @@ title: "The Architecture of Frontier AI in 2026: Five Shifts"
 date: 2026-06-28
 type: special
 url: https://luisgonzalezbernal.com/reports/reports/ai-model-architecture-2026-06-28.html
+markdown: https://luisgonzalezbernal.com/reports/reports/ai-model-architecture-2026-06-28.md
 summary: "MoE is the default · Test-time compute is the new scaling axis · Efficient attention breaks the context ceiling · Speculative decoding ships in the weights · The frontier is contested across five labs"
 tags: [models, infrastructure]
 reading_time_minutes: 9
