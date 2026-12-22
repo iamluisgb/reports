@@ -37,10 +37,15 @@ files); the workflow refuses to overwrite, and so should you.
    - A `<div class="subtitle">…</div>` (and for specials, a `<div class="date-line">DD Mon YYYY</div>`)
      — the subtitle becomes the card/RSS summary **and** the social share description.
 3. Commit and push to `master`. **Do not** hand-edit `reports.json`, `sitemap.xml`,
-   `rss.xml`, `sitemap.md`, `tokens.json`, the `.md` twins in `reports/`, the `og/` images,
+   `rss.xml`, `sitemap.md`, `tokens.json`, `latest.md`, `latest.json`, `index.json`,
+   the `.md` twins in `reports/`, the `og/` images, the twin link
+   `<a class="twin" data-twin …>Markdown</a>` in a report's footer,
    the index content between `<!-- index:start -->` and `<!-- index:end -->`, or the
    `<!-- og:start -->…<!-- og:end -->`, `<!-- ui:start -->…<!-- ui:end -->` and
    `<!-- pwa:start -->…<!-- pwa:end -->` blocks; CI regenerates them all on push.
+   What those agent-facing files are: `latest.md` / `latest.json` (newest daily at a
+   fixed URL) and `index.json` (all reports: id, date, title, summary, tags, headlines
+   or sections, HTML/markdown/audio URLs), all written by `scripts/build_agent_files.py`.
    Don't add font links, scripts or page chrome (theme code, player code, progress bar,
    prev/next) to a report yourself: the ui block brings the fonts, `site.js`, `report.js`
    and `pwa.js`, which add them to every page. Follow **Design system** below for the markup.
