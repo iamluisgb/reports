@@ -6,7 +6,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ## Latest briefing
 
-- [Anthropic's developer revolt hits a GitHub record](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-21.md) — 2026-12-21 · 9 min
+- [Opus 5.6 and Sonnet 5.6 ship](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.md) — 2026-12-22 · 9 min
 
 ## Special reports
 
@@ -48,6 +48,7 @@ Every report has an HTML page and a markdown twin at the same path (`.html` / `.
 
 ### December 2026
 
+- [Opus 5.6 and Sonnet 5.6 ship](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.md) — 2026-12-22 · 9 min
 - [Anthropic's developer revolt hits a GitHub record](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-21.md) — 2026-12-21 · 9 min
 - [Opus 5.5 refuses biology-adjacent code](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-20.md) — 2026-12-20 · 8 min
 - [Anthropic expands AI-research safeguards](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-19.md) — 2026-12-19 · 8 min
