@@ -230,7 +230,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 - [Agent infra](https://luisgonzalezbernal.com/reports/reports/ai-news-16-Jul-2026.md) — 2026-07-16 · 4 min
 - [Claude Science](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-07-15.md) — 2026-07-15 · 6 min
 - [Apple SpeechAnalyzer](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-07-14.md) — 2026-07-14 · 5 min
-- [Anthropic ups Claude Code limits](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-07-13.md) — 2026-07-13 · 5 min
+- [Anthropic ups Claude Code limits](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-07-13.md) — 2026-07-13 · 6 min
 - [Google, OpenAI, Mistral](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-07-12.md) — 2026-07-12 · 4 min
 - [Apple sues OpenAI](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-07-11.md) — 2026-07-11 · 5 min
 - [GPT-5.6](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-07-10.md) — 2026-07-10 · 4 min
