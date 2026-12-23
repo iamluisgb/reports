@@ -46,6 +46,13 @@ files); the workflow refuses to overwrite, and so should you.
    What those agent-facing files are: `latest.md` / `latest.json` (newest daily at a
    fixed URL) and `index.json` (all reports: id, date, title, summary, tags, headlines
    or sections, HTML/markdown/audio URLs), all written by `scripts/build_agent_files.py`.
+   In all three, and in a daily twin's frontmatter, each entry of `headlines` is
+   `{title, kind, sources: [{label, url}]}`. `kind` comes from the section: `headline`
+   (Headlines), `paper` (Papers) or `opinion` (Why It Matters, titled by its bold lead or
+   first sentence); the other sections are left out. `sources` holds only links the report
+   has, so it is `[]` when there are none. `latest.json` adds `rank`, `description` and the
+   older `source`/`hn`. The homepage search reads `headlines` from `index.json`: change
+   the shape in both places.
    Don't add font links, scripts or page chrome (theme code, player code, progress bar,
    prev/next) to a report yourself: the ui block brings the fonts, `site.js`, `report.js`
    and `pwa.js`, which add them to every page. Follow **Design system** below for the markup.

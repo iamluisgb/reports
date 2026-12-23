@@ -204,45 +204,96 @@ class Markdown(HTMLParser):
         return text.strip() + "\n"
 
 
+# A daily section opens with a .section-label; the 21 May 2026 report uses a bare <h2>.
+SECTION_RE = re.compile(r'<div class="section-label"[^>]*>(.*?)</div>|<h2[^>]*>(.*?)</h2>', re.S)
 NEWS_ITEM_RE = re.compile(
     r'<div class="title">(.*?)</div>\s*'
     r'(?:<div class="desc">(.*?)</div>\s*)?'
     r'<div class="sources">(.*?)</div>',
     re.S,
 )
+OPINION_RE = re.compile(r'<div class="follow-item">(.*?)</div>', re.S)
+BULLET_RE = re.compile(r'<span class="bullet">.*?</span>', re.S)
+LINK_RE = re.compile(r'<a\b[^>]*?\bhref="([^"]+)"[^>]*>(.*?)</a>', re.S)
+
+
+def _text(fragment: str) -> str:
+    return " ".join(unescape(re.sub(r"<[^>]+>", "", fragment)).split())
+
+
+def _kind(label: str) -> str | None:
+    """What a section's items are; None for the sections the metadata leaves out."""
+    label = re.sub(r"^\W+", "", _text(label)).lower()   # July 2026 labels open with an emoji
+    if label.startswith("headlines"):
+        return "headline"
+    if label.startswith("papers"):
+        return "paper"
+    if label.startswith("why it matters"):
+        return "opinion"
+    return None
+
+
+def _links(fragment: str) -> list[dict]:
+    return [{"label": _text(label), "url": unescape(href).strip()}
+            for href, label in LINK_RE.findall(fragment) if href.startswith(("http://", "https://"))]
+
+
+def _opinion(block: str) -> dict:
+    """An opinion has no title on the page: use its bold lead, or its first sentence."""
+    block = BULLET_RE.sub("", block).strip()
+    text = _text(block)
+    lead = re.match(r"(?:<span[^>]*>)?\s*<strong>(.*?)</strong>", block, re.S)
+    title = _text(lead.group(1)).rstrip(":.") if lead else re.split(r"(?<=[.!?])\s+(?=[A-Z0-9$\"'“‘])", text)[0]
+    return {"title": title, "kind": "opinion", "description": text, "sources": _links(block)}
 
 
 def headlines(html: str) -> list[dict]:
-    """The day's headline items: title, one-line description and their source links.
+    """The day's headlines, papers and opinions: title, kind, description and source links.
 
     Read from the HTML, not from the writer's bundle (which is not kept), so the
-    frontmatter and latest.json say exactly what the page says.
+    frontmatter, index.json and latest.json say exactly what the page says. `sources`
+    is empty when the page links none. `rank` counts within a kind, like the page.
     """
     out: list[dict] = []
-    head = html.find('>Headlines</div>')
-    if head != -1:                       # only the Headlines section, not every section's items
-        rest = html[head:]
-        nxt = rest.find('section-label', rest.find('news-item') if 'news-item' in rest else 1)
-        if nxt != -1:
-            html = rest[:nxt]
-    for block in html.split('<div class="news-item">')[1:]:
-        m = NEWS_ITEM_RE.search(block)
-        if not m:
+    marks = list(SECTION_RE.finditer(html))
+    for i, mark in enumerate(marks):
+        kind = _kind(mark.group(1) or mark.group(2) or "")
+        if not kind:
             continue
-        srcs = re.findall(r'<a href="([^"]+)"[^>]*>([^<]+)</a>', m.group(3))
-        item = {"rank": len(out) + 1, "title": unescape(m.group(1)).strip()}
-        if m.group(2):
-            item["description"] = unescape(m.group(2)).strip()
-        for href, label in srcs:
-            key = label.strip().lower()
-            if key.startswith("hn"):
-                item["hn"] = href
-            elif key.startswith("original") or "source" not in item:
-                item["source"] = href
-        if "source" not in item and "hn" in item:   # a self post: one link, not two
-            item["source"] = item["hn"]
-        out.append(item)
+        section = html[mark.end():marks[i + 1].start() if i + 1 < len(marks) else len(html)]
+        if kind == "opinion":
+            items = [_opinion(block) for block in OPINION_RE.findall(section)]
+        else:
+            items = []
+            for block in section.split('<div class="news-item">')[1:]:
+                m = NEWS_ITEM_RE.search(block)
+                if not m:
+                    continue
+                item = {"title": _text(m.group(1)), "kind": kind}
+                if m.group(2):
+                    item["description"] = _text(m.group(2))
+                items.append(item | {"sources": _links(m.group(3))})
+        out += [{"rank": n, **item} for n, item in enumerate(items, 1)]
     return out
+
+
+def brief(item: dict) -> dict:
+    """The fields the frontmatter and index.json carry; latest.json has the rest."""
+    return {k: item[k] for k in ("title", "kind", "sources")}
+
+
+def with_legacy_links(item: dict) -> dict:
+    """latest.json shipped `source` and `hn` before `sources`; keep them for its readers."""
+    item = dict(item)
+    for link in item["sources"]:
+        key = link["label"].lower()
+        if key.startswith("hn"):
+            item["hn"] = link["url"]
+        elif key.startswith("original") or "source" not in item:
+            item["source"] = link["url"]
+    if "source" not in item and "hn" in item:   # a self post: one link, not two
+        item["source"] = item["hn"]
+    return item
 
 
 def report_markdown(entry: dict) -> str:
@@ -269,7 +320,10 @@ def report_markdown(entry: dict) -> str:
         items = headlines(html)
         if items:
             front.append("headlines:")
-            front += [f"  - {json.dumps(h['title'], ensure_ascii=False)}" for h in items]
+            for h in items:   # JSON strings and lists are valid YAML
+                front += [f"  - title: {json.dumps(h['title'], ensure_ascii=False)}",
+                          f"    kind: {h['kind']}",
+                          f"    sources: {json.dumps(h['sources'], ensure_ascii=False)}"]
     front += ["---", ""]
     return "\n".join(front) + conv.markdown()
 
@@ -318,7 +372,7 @@ def latest_files(reports: list[dict]) -> tuple[str, str]:
         "reading_time_minutes": newest["readingTime"],
         "urls": {"html": page, "markdown": twin, "latest_markdown": f"{BASE}/latest.md",
                  **({"audio": audio} if audio else {})},
-        "headlines": headlines(html),
+        "headlines": [with_legacy_links(h) for h in headlines(html)],
         "previous": prev,
         "index": {"all_reports": f"{BASE}/sitemap.md", "manifest": f"{BASE}/reports.json",
                   "design_tokens": f"{BASE}/tokens.json"},
@@ -330,7 +384,8 @@ def index_json(reports: list[dict]) -> str:
     """The machine-readable index of every report: one request, filter by theme.
 
     Muse asked for the field set: id, date, title, summary, tags, headlines and the
-    HTML/Markdown URLs. Headlines come from the day's Headlines section; a special
+    HTML/Markdown URLs. Headlines are {title, kind, sources}, with kind headline, paper
+    or opinion (the Headlines, Papers and Why It Matters sections); a special
     reports its `sections` (the H2s of its twin) instead, which is what makes
     "ontologies" or "MCP" findable across 240 reports.
     """
@@ -355,7 +410,7 @@ def index_json(reports: list[dict]) -> str:
         if e.get("series"):
             row["series"] = e["series"]
         if is_daily:
-            row["headlines"] = [h["title"] for h in headlines(html)]
+            row["headlines"] = [brief(h) for h in headlines(html)]
         else:
             twin = REPORTS / f"{stem}.md"
             if twin.exists():
@@ -364,15 +419,21 @@ def index_json(reports: list[dict]) -> str:
         out.append(row)
     doc = {
         "$description": "Index of every AI Reports item. One request; filter by tag, date or text. "
+                        "A daily's headlines carry kind (headline, paper, opinion) and sources (label, url; "
+                        "empty when the report links none). "
                         "Full text of a report: its urls.markdown. Newest daily: urls.latest_markdown.",
         "count": len(out),
         "updated": reports[0]["date"] if reports else None,
         "urls": {"page": f"{BASE}/", "latest_md": f"{BASE}/latest.md", "latest_json": f"{BASE}/latest.json",
                  "sitemap_md": f"{BASE}/sitemap.md", "manifest": f"{BASE}/reports.json",
                  "feed": f"{BASE}/rss.xml", "design_tokens": f"{BASE}/tokens.json"},
-        "reports": out,
+        "reports": [],
     }
-    return json.dumps(doc, ensure_ascii=False, indent=2) + "\n"
+    # One report per line: indenting the source lists would add half as much again, and a
+    # new day still diffs as one line.
+    head = json.dumps(doc, ensure_ascii=False, indent=2).removesuffix("[]\n}")
+    rows = ",\n".join(json.dumps(row, ensure_ascii=False, separators=(",", ":")) for row in out)
+    return f"{head}[\n{rows}\n]\n}}\n"
 
 
 def headline(entry: dict) -> str:
@@ -392,7 +453,7 @@ def sitemap_md(reports: list[dict]) -> str:
            f"Every report has an HTML page and a markdown twin at the same path (`.html` / `.md`). "
            f"Index: {BASE}/ · RSS: {BASE}/rss.xml · Design tokens: {BASE}/tokens.json", "",
            f"Newest briefing at a fixed URL: {BASE}/latest.md (full text) · {BASE}/latest.json (metadata).",
-           f"Every report in one JSON: {BASE}/index.json (id, date, title, summary, tags, headlines, HTML/markdown URLs).", ""]
+           f"Every report in one JSON: {BASE}/index.json (id, date, title, summary, tags, headlines with kind and sources, HTML/markdown URLs).", ""]
     if daily:
         out += ["## Latest briefing", "", line(daily[0]), ""]
     out += ["## Special reports", ""]
