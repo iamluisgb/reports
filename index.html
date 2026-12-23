@@ -1532,7 +1532,7 @@
     const words = fold(q).split(/\s+/).filter(Boolean).map(stem);
     const actions = ACTIONS().filter(a => { const h = fold(a.label); return words.every(w => h.includes(w)); });
     const found = (reports || []).filter(r => {
-      const hay = fold(`${r.title} ${r.summary} ${(r.tags || []).join(' ')} ${r.series || ''} ${(r.headlines || []).join(' ')} ${(r.sections || []).join(' ')} ${MONTHS_LONG[parseDate(r.date).getMonth()]} ${r.date}`);
+      const hay = fold(`${r.title} ${r.summary} ${(r.tags || []).join(' ')} ${r.series || ''} ${(r.headlines || []).map(h => h.title || h).join(' ')} ${(r.sections || []).join(' ')} ${MONTHS_LONG[parseDate(r.date).getMonth()]} ${r.date}`);
       const toks = hay.split(/[^a-z0-9]+/);
       return words.every(w => hay.includes(w) || toks.some(t => t === w || stem(t) === w));
     }).map(r => ({ label: headline(r), hint: `${r.type === 'daily' ? 'Daily' : 'Special'} · ${fmtDate(r.date)}`, sub: r.summary, run: go('reports/' + encodeURI(r.file)), href: 'reports/' + encodeURI(r.file) }));
