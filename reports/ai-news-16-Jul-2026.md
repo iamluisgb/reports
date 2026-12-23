@@ -8,28 +8,48 @@ summary: "Agent infra · AI model wave · Open weights · Security guidance"
 tags: [agents, models, open-source, infrastructure]
 reading_time_minutes: 4
 headlines:
-  - "Anthropic & Blackstone launch Ode: betting $53B that implementation beats models"
-  - "July 2026 AI Model Wave: Claude Sonnet 5, GPT-5.6, Grok 4.5, DeepSeek V4"
-  - "Five Eyes publishes security guidance for Agentic AI in critical infrastructure"
-  - "Stripe + Advent offer to buy PayPal for >$53B"
-  - "Inkling: Open-Weights Model — 851 pts on HN"
-  - "Grok Build is Open Source — xAI releases its toolkit"
-  - "Coasty (YC S26) — API for Computer-Use Agents"
-  - "Anthropic Claude for Teachers — Detroit Public Schools pilot"
-  - "Ring-Zero: Scaling Zero RL to a Trillion Parameters for Emergent Reasoning"
-  - "Harness Handbook: Making Evolving Agent Harnesses Readable, Navigable, and Editable"
-  - "Oracle Agent Memory: Enterprise Memory Substrate for Long-Horizon AI Agents"
-  - "Self-Improvements in Modern Agentic Systems: A Survey"
-  - "SPINE: Bridging the Cyber-Physical Gap with Agentic AI"
-  - "Adaptive Filtering of the KV Cache: Diagnosing Structural-Role Bias in LLM Inference"
-  - "DevicesWorld: Benchmarking Cross-Device Agents in Heterogeneous Environments"
-  - "Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models"
-  - "Kubernetes won the container decade. Google's Agent Substrate wants the next one."
-  - "High-Bandwidth Flash: Efficient Storage for Model Weights"
-  - "How Far Can Root Cause Analysis Go on Real-World Telemetry Data?"
-  - "Inkling: Our Open-Weights Model — 851 pts / 214 comments"
-  - "Grok Build is Open Source — 367 pts / 398 comments"
-  - "SQLite should have (Rust-style) editions — 194 pts / 75 comments"
+  - title: "Anthropic & Blackstone launch Ode: betting $53B that implementation beats models"
+    kind: headline
+    sources: [{"label": "TechCrunch", "url": "https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/"}]
+  - title: "July 2026 AI Model Wave: Claude Sonnet 5, GPT-5.6, Grok 4.5, DeepSeek V4"
+    kind: headline
+    sources: [{"label": "Raulji Tech", "url": "https://www.rauljitechnologies.com/blog/july-2026-ai-model-wave/"}]
+  - title: "Five Eyes publishes security guidance for Agentic AI in critical infrastructure"
+    kind: headline
+    sources: [{"label": "Crescendo AI", "url": "https://www.crescendo.ai/news/latest-ai-news-and-updates"}]
+  - title: "Stripe + Advent offer to buy PayPal for >$53B"
+    kind: headline
+    sources: [{"label": "Reuters", "url": "https://www.reuters.com/business/finance/stripe-advent-offer-buy-paypal-more-than-53-billion-sources-say-2026-07-15/"}]
+  - title: "Ring-Zero: Scaling Zero RL to a Trillion Parameters for Emergent Reasoning"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2607.12395"}]
+  - title: "Harness Handbook: Making Evolving Agent Harnesses Readable, Navigable, and Editable"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2607.13285"}]
+  - title: "Oracle Agent Memory: Enterprise Memory Substrate for Long-Horizon AI Agents"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2607.13157"}]
+  - title: "Self-Improvements in Modern Agentic Systems: A Survey"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2607.13104"}]
+  - title: "SPINE: Bridging the Cyber-Physical Gap with Agentic AI"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2607.13049"}]
+  - title: "Adaptive Filtering of the KV Cache: Diagnosing Structural-Role Bias in LLM Inference"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2607.13205"}]
+  - title: "DevicesWorld: Benchmarking Cross-Device Agents in Heterogeneous Environments"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2607.13465"}]
+  - title: "Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2607.12463"}]
+  - title: "Implementation > models"
+    kind: opinion
+    sources: []
+  - title: "Agent infrastructure se estandariza"
+    kind: opinion
+    sources: []
 ---
 AI NEWS DAILY
 

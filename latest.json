@@ -18,37 +18,174 @@
     {
       "rank": 1,
       "title": "Mistral Discovery: frontier AI aimed at scientists",
+      "kind": "headline",
       "description": "Mistral's new frontier-class release, positioned for scientific work rather than chat. 1,429 points — the community is treating it as the model story of the week.",
+      "sources": [
+        {
+          "label": "Original",
+          "url": "https://mistral.ai/news/mistral-discovery/"
+        },
+        {
+          "label": "HN",
+          "url": "https://news.ycombinator.com/item?id=51008586"
+        }
+      ],
       "source": "https://mistral.ai/news/mistral-discovery/",
       "hn": "https://news.ycombinator.com/item?id=51008586"
     },
     {
       "rank": 2,
       "title": "Claude Opus 5.6 turns on data retention by default",
+      "kind": "headline",
       "description": "Anthropic's changelog confirms Opus 5.6 requires data retention unless you opt out. 644 points and 272 comments — expect enterprise procurement to start asking questions.",
+      "sources": [
+        {
+          "label": "Original",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+        },
+        {
+          "label": "HN",
+          "url": "https://news.ycombinator.com/item?id=51009951"
+        }
+      ],
       "source": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "hn": "https://news.ycombinator.com/item?id=51009951"
     },
     {
       "rank": 3,
       "title": "Cloudflare's Responsible AI page drops its no-training pledge",
+      "kind": "headline",
       "description": "The page no longer says customer data is excluded from LLM training. A quiet wording change, spotted and archived by HN.",
+      "sources": [
+        {
+          "label": "HN",
+          "url": "https://news.ycombinator.com/item?id=51016411"
+        }
+      ],
       "hn": "https://news.ycombinator.com/item?id=51016411",
       "source": "https://news.ycombinator.com/item?id=51016411"
     },
     {
       "rank": 4,
       "title": "New York governor vetoes the open-web threat",
+      "kind": "headline",
       "description": "Hochul vetoed the bill EFF had flagged as a danger to the open web. A rare win, and one that sets a precedent other statehouses will read.",
+      "sources": [
+        {
+          "label": "Original",
+          "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+        },
+        {
+          "label": "HN",
+          "url": "https://news.ycombinator.com/item?id=50998293"
+        }
+      ],
       "source": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
       "hn": "https://news.ycombinator.com/item?id=50998293"
     },
     {
       "rank": 5,
       "title": "Linux on Apple Silicon, M1 through M6",
+      "kind": "headline",
       "description": "Aurora Silicon documents native Linux support across Apple's entire Apple-silicon lineup. 816 points and 672 comments — the de facto status page for the effort.",
+      "sources": [
+        {
+          "label": "Original",
+          "url": "https://aurorasilicon.org/"
+        },
+        {
+          "label": "HN",
+          "url": "https://news.ycombinator.com/item?id=51006486"
+        }
+      ],
       "source": "https://aurorasilicon.org/",
       "hn": "https://news.ycombinator.com/item?id=51006486"
+    },
+    {
+      "rank": 1,
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "kind": "paper",
+      "description": "Coding agents ship functionally correct code that still carries vulnerabilities, because security review sits outside the generation loop. PurpAgent translates repository evidence into explicit security obligations that steer verification and repair inside the existing trajectory, and fine-tunes a single 27B model to play both the coder and reviewer roles. On SusVibes, the harness lifts the joint functional-and-security pass rate by 2.15–14.52 percentage points. [coding-agents, security, harnesses]",
+      "sources": [
+        {
+          "label": "arXiv",
+          "url": "http://arxiv.org/abs/2612.37651v1"
+        }
+      ],
+      "source": "http://arxiv.org/abs/2612.37651v1"
+    },
+    {
+      "rank": 2,
+      "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+      "kind": "paper",
+      "description": "Agent memory retrieval is usually a black box between the history and the context window, silently dropping evidence the reader never sees. TAGGRAPH indexes interactions with grounded Who/What/When/Where/Why tags and makes admission, ranking and packing explicit and inspectable. On 325 LongMemEval-S questions it hits 84.62% QA accuracy against 76.62% for BM25, 74.46% for dense retrieval and 81.85% for hybrid. [agent-memory, retrieval, evaluation]",
+      "sources": [
+        {
+          "label": "arXiv",
+          "url": "http://arxiv.org/abs/2612.36145v1"
+        }
+      ],
+      "source": "http://arxiv.org/abs/2612.36145v1"
+    },
+    {
+      "rank": 3,
+      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+      "kind": "paper",
+      "description": "In multi-agent systems sharing one model, handing over the sender's KV cache avoids re-prefilling, but the cache is context-dependent and the receiver may need only part of the message. AttuneKV makes the two receiver-side decisions — where to spend recomputation and which entries to keep — using layerwise attention to rank positions. It is the first handoff method to bring both time-to-first-token and memory below dense prefill. [inference, kv-cache, multi-agent]",
+      "sources": [
+        {
+          "label": "arXiv",
+          "url": "http://arxiv.org/abs/2612.37607v1"
+        }
+      ],
+      "source": "http://arxiv.org/abs/2612.37607v1"
+    },
+    {
+      "rank": 4,
+      "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+      "kind": "paper",
+      "description": "Coding benchmarks test short-program synthesis or repo repair, not whether an agent implements interdependent rules that only interact over long execution histories. BG-100 asks agents to turn the written rules of 100 board games into non-visual Python engines, then verifies them by deterministic differential replay over rule-targeted histories. Untargeted execution rarely reaches deep rule states; targeted replay does. [benchmarks, coding-agents, evaluation]",
+      "sources": [
+        {
+          "label": "arXiv",
+          "url": "http://arxiv.org/abs/2612.34655v1"
+        }
+      ],
+      "source": "http://arxiv.org/abs/2612.34655v1"
+    },
+    {
+      "rank": 5,
+      "title": "CFR-bench: A Benchmark for Evaluating Large Language Models on Complex Code Reasoning",
+      "kind": "paper",
+      "description": "Most code benchmarks stop at single functions — predict the output, fix the bug — which misses the long reasoning chains of execution spanning multiple calls. CFR-bench asks models to predict a variable's value at a given point in a program, testing state tracking across function boundaries, with reference answers obtained by actually executing the code. Difficulty distribution is tuned using call traces and reference-model responses. [benchmarks, code-reasoning, evaluation]",
+      "sources": [
+        {
+          "label": "arXiv",
+          "url": "http://arxiv.org/abs/2612.36165v1"
+        }
+      ],
+      "source": "http://arxiv.org/abs/2612.36165v1"
+    },
+    {
+      "rank": 1,
+      "title": "Data governance has quietly become a routing problem, not a policy one.",
+      "kind": "opinion",
+      "description": "Data governance has quietly become a routing problem, not a policy one. Opus 5.6 defaulting to retention, Cloudflare deleting its no-training pledge and OpenRouter shipping Verified ZDR all point the same way: the guarantee you get is whatever the hop you chose honours. TAGGRAPH v2's insistence on auditable, inspectable retrieval is the same demand expressed at the model layer — if you cannot see what was admitted to the context, you cannot defend what the agent did with it.",
+      "sources": []
+    },
+    {
+      "rank": 2,
+      "title": "The coding-agent evaluation frontier has moved from 'does it run' to 'can you trust it', and today's papers map the new bar precisely.",
+      "kind": "opinion",
+      "description": "The coding-agent evaluation frontier has moved from 'does it run' to 'can you trust it', and today's papers map the new bar precisely. PurpAgent adds security obligations to the loop, BG-100 verifies rule interactions by deterministic replay, CFR-bench tests state tracking across call boundaries. Read the 1,312-point 'where did you move to from Claude Code' thread against these: the exodus is not about raw generation quality, it is about harnesses that verify — and the switching targets people name are the ones with evaluation built in.",
+      "sources": []
+    },
+    {
+      "rank": 3,
+      "title": "The efficiency gains are shifting down the stack.",
+      "kind": "opinion",
+      "description": "The efficiency gains are shifting down the stack. AttuneKV's receiver-aware KV handoff treats multi-agent inference as a memory-bandwidth problem to be solved below the prompt, and the Gemini recovery post-mortem reads the same lesson from the other direction — frontier performance is now recovered in post-training and systems work, not announced with a bigger pretrain. Teams budgeting for agent fleets should assume the next 2x comes from the harness and the cache, not the checkpoint.",
+      "sources": []
     }
   ],
   "previous": "2026-12-22",

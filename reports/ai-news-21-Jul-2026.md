@@ -8,10 +8,54 @@ summary: "Claude Sonnet 5 · GPT-5.6 · DeepSeek V4 · SB 315"
 tags: [models]
 reading_time_minutes: 4
 headlines:
-  - "OpenAI and Anthropic back safety regulation in Illinois"
-  - "Frontier model wave: Claude Sonnet 5, GPT-5.6, Grok 4.5 and DeepSeek V4"
-  - "Hidden debt of the five tech giants hits $1.65T on opaque AI financing"
-  - "Simon Willison: Claude Fable ships sqlite-utils 4.0rc2 in 37 prompts for $149"
+  - title: "OpenAI and Anthropic back safety regulation in Illinois"
+    kind: headline
+    sources: [{"label": "AI Weekly", "url": "https://aiweekly.co/es/ai-news-today/anthropic-news"}]
+  - title: "Frontier model wave: Claude Sonnet 5, GPT-5.6, Grok 4.5 and DeepSeek V4"
+    kind: headline
+    sources: [{"label": "Raulji Technologies", "url": "https://www.rauljitechnologies.com/blog/july-2026-ai-model-wave/"}]
+  - title: "Hidden debt of the five tech giants hits $1.65T on opaque AI financing"
+    kind: headline
+    sources: [{"label": "Nikkei Asia", "url": "https://asia.nikkei.com/business/technology/five-us-tech-giants-hidden-debts-soar-to-1.65tn-on-opaque-ai-funding"}]
+  - title: "Simon Willison: Claude Fable ships sqlite-utils 4.0rc2 in 37 prompts for $149"
+    kind: headline
+    sources: [{"label": "Simon Willison", "url": "https://simonwillison.net/2026/Jul/20/cheap-reverse-engineering/"}]
+  - title: "Understanding Reasoning from Pretraining to Post-Training"
+    kind: paper
+    sources: [{"label": "arXiv 2607.16097", "url": "https://arxiv.org/abs/2607.16097"}]
+  - title: "When Does Muon Help Agentic Reinforcement Learning?"
+    kind: paper
+    sources: [{"label": "arXiv 2607.16169", "url": "https://arxiv.org/abs/2607.16169"}]
+  - title: "S1-Omni: Unified Multimodal Reasoning Model for Scientific Understanding"
+    kind: paper
+    sources: [{"label": "arXiv 2607.15686", "url": "https://arxiv.org/abs/2607.15686"}]
+  - title: "Apple-π: Benchmarking Thinking with Video for Law-Grounded Physical Intelligence"
+    kind: paper
+    sources: [{"label": "arXiv 2607.16401", "url": "https://arxiv.org/abs/2607.16401"}]
+  - title: "DSWorld: Data Science World Model for Efficient Autonomous Agents"
+    kind: paper
+    sources: [{"label": "arXiv 2607.15901", "url": "https://arxiv.org/abs/2607.15901"}]
+  - title: "Environment-free Synthetic Data Generation for API-Calling Agents"
+    kind: paper
+    sources: [{"label": "arXiv 2607.16900", "url": "https://arxiv.org/abs/2607.16900"}]
+  - title: "LLM-as-a-Coach: Experiential Learning for Non-Verifiable Tasks"
+    kind: paper
+    sources: [{"label": "arXiv 2607.18110", "url": "https://arxiv.org/abs/2607.18110"}]
+  - title: "PlanFlip: Attacking Multi-Agent LLM Systems via Planning-Phase Prompt Injection"
+    kind: paper
+    sources: [{"label": "arXiv 2607.16199", "url": "https://arxiv.org/abs/2607.16199"}]
+  - title: "ArXiv API rate-limited"
+    kind: paper
+    sources: [{"label": "arXiv CS.AI", "url": "https://arxiv.org/list/cs.AI/recent"}]
+  - title: "The July 2026 model wave (Sonnet 5, GPT-5.6, Grok 4.5, DeepSeek V4) confirms frontier competition is accelerating, not consolidating."
+    kind: opinion
+    sources: []
+  - title: "Agent swarms and the economics of small models running in parallel (Cursor, the PlanFlip attack vector) indicate production architecture is migrating from single-frontier to multi-agent orchestration — exactly where Quiron operates."
+    kind: opinion
+    sources: []
+  - title: "The $1.65T hidden debt and SB 315 regulation point to an industry of massive investment with systemic risk — but also regulatory maturation."
+    kind: opinion
+    sources: []
 ---
 AI NEWS DAILY
 

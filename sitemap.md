@@ -5,7 +5,7 @@ Daily briefings and long-form special reports on AI, agents, models and AI engin
 Every report has an HTML page and a markdown twin at the same path (`.html` / `.md`). Index: https://luisgonzalezbernal.com/reports/ · RSS: https://luisgonzalezbernal.com/reports/rss.xml · Design tokens: https://luisgonzalezbernal.com/reports/tokens.json
 
 Newest briefing at a fixed URL: https://luisgonzalezbernal.com/reports/latest.md (full text) · https://luisgonzalezbernal.com/reports/latest.json (metadata).
-Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id, date, title, summary, tags, headlines, HTML/markdown URLs).
+Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id, date, title, summary, tags, headlines with kind and sources, HTML/markdown URLs).
 
 ## Latest briefing
 
