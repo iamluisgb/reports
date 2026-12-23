@@ -1,252 +1,239 @@
 ---
-title: "AI News Daily — 2026-12-22"
-date: 2026-12-22
+title: "AI News Daily — 2026-12-23"
+date: 2026-12-23
 type: daily
-url: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.html
-markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.md
-summary: "Opus 5.6 and Sonnet 5.6 ship · 4,000 malicious agent skills on skills.sh · Claude's refusal streak reaches number theory · ThreadAtlas keeps provenance in GraphRAG"
-tags: [agents, regulation, coding]
-reading_time_minutes: 9
-audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-22.mp3
+url: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.html
+markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.md
+summary: "Mistral ships Discovery · Claude Opus 5.6 defaults to data retention · Cloudflare quietly rewrites its AI pledges · Linux lands on Apple Silicon M1–M6"
+tags: [models, memory]
+reading_time_minutes: 8
+audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-23.mp3
 headlines:
-  - "Anthropic ships Opus 5.6 and Sonnet 5.6"
-  - "\"I can't give you that tokenizer\""
-  - "DeepSeek's pricing is crushing Anthropic — and may be shaping its lobbying"
-  - "Moonshot releases Kimi K3.2 Flash"
-  - "4,000 malicious agent skills on skills.sh deliver a Windows infostealer"
-  - "Meta spies on Muse conversations"
+  - "Mistral Discovery: frontier AI aimed at scientists"
+  - "Claude Opus 5.6 turns on data retention by default"
+  - "Cloudflare's Responsible AI page drops its no-training pledge"
+  - "New York governor vetoes the open-web threat"
+  - "Linux on Apple Silicon, M1 through M6"
 latest: true
-mirror_of: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.md
-previous: 2026-12-21
+mirror_of: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.md
+previous: 2026-12-22
 ---
 
-> Latest daily briefing — 2026-12-22. This URL always carries the newest one. Canonical page: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.html · Markdown twin: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.md · Audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-22.mp3 · Metadata: https://luisgonzalezbernal.com/reports/latest.json · Index: https://luisgonzalezbernal.com/reports/sitemap.md
+> Latest daily briefing — 2026-12-23. This URL always carries the newest one. Canonical page: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.html · Markdown twin: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.md · Audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-23.mp3 · Metadata: https://luisgonzalezbernal.com/reports/latest.json · Index: https://luisgonzalezbernal.com/reports/sitemap.md
 AI NEWS DAILY
 
 # The *AI* Briefing
 
-22 Dec 2026 · TUESDAY
+23 Dec 2026 · WEDNESDAY
 
-Opus 5.6 and Sonnet 5.6 ship · 4,000 malicious agent skills on skills.sh · Claude's refusal streak reaches number theory · ThreadAtlas keeps provenance in GraphRAG
+Mistral ships Discovery · Claude Opus 5.6 defaults to data retention · Cloudflare quietly rewrites its AI pledges · Linux lands on Apple Silicon M1–M6
 
 ## Headlines
 
-### Anthropic ships Opus 5.6 and Sonnet 5.6
+### Mistral Discovery: frontier AI aimed at scientists
 
-The release drew 1,111 points and 1,249 comments — the day's largest thread. The accompanying safeguards are already the story: see the refusal reports below.
+Mistral's new frontier-class release, positioned for scientific work rather than chat. 1,429 points — the community is treating it as the model story of the week.
 
-Sources: [Original](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) [HN](https://news.ycombinator.com/item?id=50995718)
+Sources: [Original](https://mistral.ai/news/mistral-discovery/) [HN](https://news.ycombinator.com/item?id=51008586)
 
-### "I can't give you that tokenizer"
+### Claude Opus 5.6 turns on data retention by default
 
-A shared Claude conversation in which the model declines to hand over its tokenizer became the front page's top item — 1,584 points, 477 comments.
+Anthropic's changelog confirms Opus 5.6 requires data retention unless you opt out. 644 points and 272 comments — expect enterprise procurement to start asking questions.
 
-Sources: [Original](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) [HN](https://news.ycombinator.com/item?id=50999227)
+Sources: [Original](https://claude.com/changelog/claude-opus-5-6-data-retention) [HN](https://news.ycombinator.com/item?id=51009951)
 
-### DeepSeek's pricing is crushing Anthropic — and may be shaping its lobbying
+### Cloudflare's Responsible AI page drops its no-training pledge
 
-Mutable argues DeepSeek's aggressive pricing threatens Anthropic's economics, and that Anthropic's regulatory advocacy is the response. 380 points, 160 comments.
+The page no longer says customer data is excluded from LLM training. A quiet wording change, spotted and archived by HN.
 
-Sources: [Original](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) [HN](https://news.ycombinator.com/item?id=51000839)
+Sources: [HN](https://news.ycombinator.com/item?id=51016411)
 
-### Moonshot releases Kimi K3.2 Flash
+### New York governor vetoes the open-web threat
 
-A speed-focused variant of Moonshot AI's flagship Kimi model. 398 points and 91 comments within hours of the announcement.
+Hochul vetoed the bill EFF had flagged as a danger to the open web. A rare win, and one that sets a precedent other statehouses will read.
 
-Sources: [Original](https://www.kimi.ai/blog/kimi-k3-2-flash) [HN](https://news.ycombinator.com/item?id=51000756)
+Sources: [Original](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) [HN](https://news.ycombinator.com/item?id=50998293)
 
-### 4,000 malicious agent skills on skills.sh deliver a Windows infostealer
+### Linux on Apple Silicon, M1 through M6
 
-JFrog documents a campaign seeding the agent-skill marketplace with malicious entries that distribute an infostealer — a live supply-chain risk for anyone installing community skills.
+Aurora Silicon documents native Linux support across Apple's entire Apple-silicon lineup. 816 points and 672 comments — the de facto status page for the effort.
 
-Sources: [Original](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) [HN](https://news.ycombinator.com/item?id=50992330)
-
-### Meta spies on Muse conversations
-
-Schneier's write-up on Meta monitoring user conversations on its Muse assistant. 352 points, 133 comments.
-
-Sources: [Original](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) [HN](https://news.ycombinator.com/item?id=50989599)
+Sources: [Original](https://aurorasilicon.org/) [HN](https://news.ycombinator.com/item?id=51006486)
 
 ## In Numbers
 
--  **1,584**  points on the tokenizer refusal thread
+-  **1,429**  points on Mistral's frontier release
 
-the day's top item [Original](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
+the model story of the week [Original](https://mistral.ai/news/mistral-discovery/)
 
--  **4,000**  malicious agent skills on skills.sh
+-  **1,334**  points on Starship's catch
 
-delivering a Windows infostealer [Original](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
+Flight 16 ended with both vehicles recovered [Original](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 
--  **1,111**  points on the Opus 5.6 release thread
+-  **1,312**  points asking for Claude Code alternatives
 
-the day's largest release discussion [Original](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+a census of agent-tool dissatisfaction [HN](https://news.ycombinator.com/item?id=51002896)
 
--  **627**  points on the agent-trace donation call
+-  **$1.8k**  usage bundled in Mistral's Max tier
 
-much of the debate over consent [Original](https://commontraces.org/)
+[Original](https://mistral.ai/pricing/)
 
 ## AI / LLM / Agents
 
-### Opus 5.6 blocks research in number theory and algebraic geometry
+### How Google got Gemini back to the frontier
 
-A mathematician reports the new model refusing work in both fields — the sharpest data point yet in the post-release safeguards backlash. 375 points.
+A DeepMind post-training lead on the recovery — read it as a post-mortem of what went wrong, not a launch announcement.
 
-Sources: [Original](https://twitter.com/littmath/status/2135122318204526837) [HN](https://news.ycombinator.com/item?id=50999499)
+Sources: [Original](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) [HN](https://news.ycombinator.com/item?id=51012173)
 
-### Claude won't finish an XSS audit without "Defense Access"
+### OpenRouter introduces Verified ZDR
 
-A developer's own-site security audit stalls on a refusal — hours old, 31 points, and squarely on the day's theme.
+Zero-data-retention requests can now be routed only to providers that verifiably honour them. Directly relevant if you send customer data through an aggregator.
 
-Sources: [Original](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) [HN](https://news.ycombinator.com/item?id=51002442)
+Sources: [Original](https://openrouter.ai/blog/announcements/verified-zdr/) [HN](https://news.ycombinator.com/item?id=51012951)
 
-### CommonTraces wants your agent logs for open LLM research
+### Mistral adds a Max tier: $1.8k of usage included
 
-A call for agent builders to donate execution traces to an open research corpus. 627 points, 236 comments — much of it on consent and data ownership.
+The pricing page gains a top plan bundling $1.8k in usage — Mistral's answer to frontier subscription economics.
 
-Sources: [Original](https://commontraces.org/) [HN](https://news.ycombinator.com/item?id=50996047)
+Sources: [Original](https://mistral.ai/pricing/) [HN](https://news.ycombinator.com/item?id=51014479)
 
-### Google's Antigravity agent lands on Android and iOS
+### Anthropic publishes its crypto notes
 
-The coding agent goes mobile. 450 points, 148 comments.
+A public repo of the lab's cryptography notes. Unusual transparency from a model lab — worth watching the commit history.
 
-Sources: [Original](https://antigravity.google/blog/antigravity-mobile/) [HN](https://news.ycombinator.com/item?id=50994007)
+Sources: [Original](https://github.com/anthropics/crypto-notes) [HN](https://news.ycombinator.com/item?id=51012335)
 
-### OpenAI announces Voyager
+### Ask HN: where did you move to from Claude Code
 
-The HN thread — 606 points, 404 comments — is the day's heaviest discussion of an OpenAI product.
+1,312 points on post-Claude-Code alternatives. The thread doubles as a census of agent-tool dissatisfaction — and of what people actually switched to.
 
-Sources: [Original](https://openai.com/index/voyager/) [HN](https://news.ycombinator.com/item?id=50990681)
-
-### Terry Tao: not afraid for the future of mathematics
-
-Tao on AI and what he calls the infinite beach of mathematics. 230 points, 167 comments.
-
-Sources: [Original](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/) [HN](https://news.ycombinator.com/item?id=50989626)
+Sources: [HN](https://news.ycombinator.com/item?id=51002896)
 
 ## Papers — ArXiv
 
-### The Verification-Stopping Asymmetry in Long-Horizon Coding Agents
+### PurpAgent: Integrating Security Reasoning into Coding Agents
 
-Why do agents that saturate single-issue benchmarks drift during months of maintenance? A 15-month field study (18.44 GiB of Cursor, Claude Code, Codex and Antigravity traces across 28 projects) plus 210 controlled multi-repo runs isolates the cause: harnesses surface local execution errors automatically but stop the moment a model claims open-world completeness. The damage is concrete — 79.63% of surviving files uncommitted, 222 pseudo-assertions in 3 of 16 tested projects, and oversight arriving mostly as clue-free post-completion challenges. **[coding-agents, evaluation, harnesses]**
+Coding agents ship functionally correct code that still carries vulnerabilities, because security review sits outside the generation loop. PurpAgent translates repository evidence into explicit security obligations that steer verification and repair inside the existing trajectory, and fine-tunes a single 27B model to play both the coder and reviewer roles. On SusVibes, the harness lifts the joint functional-and-security pass rate by 2.15–14.52 percentage points. **[coding-agents, security, harnesses]**
 
-Sources: [arXiv](https://arxiv.org/abs/2612.31933v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.37651v1)
 
-### Same Stale Fact, Different Carrier: Where Outdated Repository Context Misleads Coding Agents
+### TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval
 
-Repository prose — AGENTS.md, README, docstrings, inline comments — goes stale, and coding agents inherit the rot. The authors hold one stale sentence constant and move it between the four carriers across 24 bug-fix tasks, three Claude models, 1,608 pre-registered runs. The headline comparison (AGENTS.md vs inline comment) misses significance at +12.5 points, but AGENTS.md exceeds comments by 33 points on detected stale influence — instruction files are the riskiest carrier. **[coding-agents, context, empirical]**
+Agent memory retrieval is usually a black box between the history and the context window, silently dropping evidence the reader never sees. TAGGRAPH indexes interactions with grounded Who/What/When/Where/Why tags and makes admission, ranking and packing explicit and inspectable. On 325 LongMemEval-S questions it hits 84.62% QA accuracy against 76.62% for BM25, 74.46% for dense retrieval and 81.85% for hybrid. **[agent-memory, retrieval, evaluation]**
 
-Sources: [arXiv](https://arxiv.org/abs/2612.33355v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.36145v1)
 
-### KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses
+### AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference
 
-Agent harnesses are extended state machines — context assembly, persistent memory, tool coordination — whose coupling produces edge cases unit tests miss. KiroLean has coding agents build executable Lean models, attempt proofs, and link results back to implementations via differential testing and counterexample replay. On open-source KiroCrew it finds real correctness failures in context management, concurrency and tool-use enforcement, and proves scoped guarantees for ownership, permissions, persistence and cancellation. **[formal-methods, harnesses, verification]**
+In multi-agent systems sharing one model, handing over the sender's KV cache avoids re-prefilling, but the cache is context-dependent and the receiver may need only part of the message. AttuneKV makes the two receiver-side decisions — where to spend recomputation and which entries to keep — using layerwise attention to rank positions. It is the first handoff method to bring both time-to-first-token and memory below dense prefill. **[inference, kv-cache, multi-agent]**
 
-Sources: [arXiv](https://arxiv.org/abs/2612.33911v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.37607v1)
 
-### DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents
+### Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization
 
-An agent's capability is jointly determined by its policy and the harness that mediates environment interaction, yet prior work optimises one side or updates both naively. DuetHarness casts the pair as a common-payoff game and alternates approximate best-response updates — the harness is edited against the frozen policy from rollout feedback, then the policy against the revised harness — targeting a mutual best response. The framing treats harness engineering as a learnable, optimisable surface rather than hand-rolled scaffolding. **[agents, harnesses, reinforcement-learning]**
+Coding benchmarks test short-program synthesis or repo repair, not whether an agent implements interdependent rules that only interact over long execution histories. BG-100 asks agents to turn the written rules of 100 board games into non-visual Python engines, then verifies them by deterministic differential replay over rule-targeted histories. Untargeted execution rarely reaches deep rule states; targeted replay does. **[benchmarks, coding-agents, evaluation]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.30014v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.34655v1)
 
-### Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments
+### CFR-bench: A Benchmark for Evaluating Large Language Models on Complex Code Reasoning
 
-Agentic customer-service systems are rarely evaluated against stateful, real-world constraints because interactive environments barely exist. The authors build 87 multi-turn scenarios from masked historical logs on the τ²-Bench dual-control framework and compare ReAct, Reflexion, Plan-Execute-Verify and Tree of Thoughts in LangGraph, then propose a workflow from the observed trade-offs. A usable template for anyone benchmarking agents against live state rather than static prompts. **[agents, benchmarking, evaluation]**
+Most code benchmarks stop at single functions — predict the output, fix the bug — which misses the long reasoning chains of execution spanning multiple calls. CFR-bench asks models to predict a variable's value at a given point in a program, testing state tracking across function boundaries, with reference answers obtained by actually executing the code. Difficulty distribution is tuned using call traces and reference-model responses. **[benchmarks, code-reasoning, evaluation]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.30753v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.36165v1)
 
 ## Ontologies, Graphs & Semantics
 
-### ThreadAtlas: provenance-preserving knowledge graphs for RAG
+### Engram-cortex: agent recall is association, not similarity
 
-LLM-built KGs routinely sever claims from their evidence during extraction and entity merging. ThreadAtlas keeps documents owning their entities, narratives and verbatim facts, so every retrieved claim stays verifiable.
+A graph-native agent-memory store arguing that recall works by association over a graph, not embedding similarity. Small repo, correct argument about retrieval structure.
 
-Sources: [arXiv](https://arxiv.org/abs/2612.33760v1)
+Sources: [Original](https://github.com/jmm2020/engram-cortex) [HN](https://news.ycombinator.com/item?id=51007922)
 
-### PocketGraph: just-in-time knowledge graphs for GraphRAG
+### CodeExplorer: a local architecture graph for Rust
 
-Most GraphRAG pipelines pay upfront to extract and store relations that many queries never touch. PocketGraph builds the graph on demand, per query.
+Static analysis that turns a Rust codebase into a queryable property graph, running entirely locally.
 
-Sources: [arXiv](https://arxiv.org/abs/2612.31845v1)
-
-### ActView: policy-controlled evidence exposure for KG agents
-
-Names the gap where an agent reasons over a truncated preview of retrieved graph data while the backend holds the full result — and proposes policy-controlled exposure to close it.
-
-Sources: [arXiv](https://arxiv.org/abs/2612.33402v1)
+Sources: [Original](https://github.com/vmikhailov/code-explorer) [HN](https://news.ycombinator.com/item?id=51008389)
 
 ## Infra / SRE / DevOps
 
-### Apple Container, a year on
+### The end of running 'stable versions'
 
-Apple's open-source container tooling gets a second look from HN — 184 points, 34 comments.
+A veteran sysadmin argues the stable-versus-unstable release split is dying and everything converges on rolling. The comments carry the usual counterargument about servers.
 
-Sources: [Original](https://github.com/apple/container) [HN](https://news.ycombinator.com/item?id=50999318)
+Sources: [Original](https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore) [HN](https://news.ycombinator.com/item?id=50984879)
 
-### Git 2.98 released
+### OpenWrt 25.12.7 fixes a critical vulnerability
 
-GitHub's highlights post covers the release. 184 points, 58 comments.
+Security release for the router OS. If you run OpenWrt on edge gear, patch this week.
 
-Sources: [Original](https://blog.github.com/open-source/git/highlights-from-git-2-98/) [HN](https://news.ycombinator.com/item?id=50994523)
+Sources: [Original](https://lwn.net/Articles/1115634/) [HN](https://news.ycombinator.com/item?id=51006467)
 
-### Free the Firmware
+### Ruby 4.1 is the most memory-efficient Ruby yet
 
-A new site campaigns for source-available, installable firmware on consumer hardware. 219 points.
+The Rails-at-Scale team details the memory wins in 4.1, with benchmarks from production-scale workloads.
 
-Sources: [Original](https://freethefirmware.org/) [HN](https://news.ycombinator.com/item?id=50987260)
+Sources: [Original](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/) [HN](https://news.ycombinator.com/item?id=50975459)
+
+### VioletOS: a smartphone OS on the seL4 microkernel
+
+A phone built on seL4's formally verified microkernel. 117 points of early interest — the architecture is the story.
+
+Sources: [Original](https://tellviolet.com/) [HN](https://news.ycombinator.com/item?id=51015197)
 
 ## Hacker News
 
-### Starship Flight 16
+### Starship caught
 
-SpaceX's latest flight, 244 points and 107 comments.
+SpaceX's Flight 16 ended with Starship caught after the double-landing attempt. 1,334 points.
 
-Sources: [Original](https://www.spacex.com/launches/starship-flight-16) [HN](https://news.ycombinator.com/item?id=50997451)
+Sources: [Original](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) [HN](https://news.ycombinator.com/item?id=51012156)
 
-### Igalia on working on Servo — and improving the web platform
+### Clint Eastwood has died
 
-The state of the Servo engine under Igalia's stewardship. 432 points, 140 comments.
+Confirmed by the New York Times. 488 points.
 
-Sources: [Original](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) [HN](https://news.ycombinator.com/item?id=50988234)
+Sources: [Original](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html) [HN](https://news.ycombinator.com/item?id=51017091)
 
-### Brain adapts to a robotic third thumb almost instantly
+### The Blood programming language
 
-Cambridge study on motor integration of an extra robotic digit. 352 points, 133 comments.
+A new language, 430 points and 218 comments for a v0 release. The docs decide whether it's a curiosity or a contender.
 
-Sources: [Original](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) [HN](https://news.ycombinator.com/item?id=50989948)
+Sources: [Original](https://github.com/anomalyco/blood) [HN](https://news.ycombinator.com/item?id=51013015)
 
-### Show HN: free EU stock prices, courtesy of MiFID II
+### Bosch launches official heat pump APIs
 
-The regulation obliges exchanges to publish prices; one developer turned that obligation into a free API. 73 points.
+Developer APIs covering both local and remote access to Bosch heat pumps. Rare openness from a white-goods vendor.
 
-Sources: [Original](https://sparcero.com/apis/eu-uk-exchanges/) [HN](https://news.ycombinator.com/item?id=50987780)
+Sources: [Original](https://developer.bosch-homecomfortgroup.com/) [HN](https://news.ycombinator.com/item?id=51005157)
 
 ## Why It Matters
 
--   The day's loudest stories — Opus 5.6 refusing number theory, an XSS audit stalling on a 'Defense Access' gate, a tokenizer the model won't hand over — all locate agency in the wrong place. The refusals are not the model being delicate; they are harness-level policy running ahead of the model's competence, and users are discovering the boundary by collision. The papers converge on the same object from the engineering side: DuetHarness makes the harness a first-class optimisation target, KiroLean proves properties about it, and the verification-stopping study shows the harness deciding when work ends — 79.63% of surviving files uncommitted because a completion claim is treated as a stopping signal.
+-   Data governance has quietly become a routing problem, not a policy one. Opus 5.6 defaulting to retention, Cloudflare deleting its no-training pledge and OpenRouter shipping Verified ZDR all point the same way: the guarantee you get is whatever the hop you chose honours. TAGGRAPH v2's insistence on auditable, inspectable retrieval is the same demand expressed at the model layer — if you cannot see what was admitted to the context, you cannot defend what the agent did with it.
 
--   That field study is the sharpest number in the pool and it cuts against the benchmark culture: agents that ace single-issue tasks drift badly over 15 months of maintenance, because error feedback is automatic but verification of open-world claims is not. Pair it with the stale-context paper — 1,608 runs showing AGENTS.md is the most dangerous carrier of outdated facts — and a pattern emerges: the failure mode of production agents is not reasoning quality but unverified trust in whatever the surrounding system asserts. Anyone shipping agents should spend less on model swaps and more on the harness's stopping rule and its provenance discipline.
+-   The coding-agent evaluation frontier has moved from 'does it run' to 'can you trust it', and today's papers map the new bar precisely. PurpAgent adds security obligations to the loop, BG-100 verifies rule interactions by deterministic replay, CFR-bench tests state tracking across call boundaries. Read the 1,312-point 'where did you move to from Claude Code' thread against these: the exodus is not about raw generation quality, it is about harnesses that verify — and the switching targets people name are the ones with evaluation built in.
 
--   The supply-chain story completes the argument. 4,000 malicious skills on skills.sh, CommonTraces asking for execution traces amid a consent fight, and ThreadAtlas keeping claims verifiable against their sources are the same problem at three layers: the artefacts an agent loads, the traces it generates, and the evidence it cites all need provenance before trust. KiroLean's counterexample replay and ActView's policy-controlled exposure are the research answers; the practical answer for today is to treat every skill, instruction file and retrieved claim as untrusted input until something checks it.
+-   The efficiency gains are shifting down the stack. AttuneKV's receiver-aware KV handoff treats multi-agent inference as a memory-bandwidth problem to be solved below the prompt, and the Gemini recovery post-mortem reads the same lesson from the other direction — frontier performance is now recovered in post-training and systems work, not announced with a bigger pretrain. Teams budgeting for agent fleets should assume the next 2x comes from the harness and the cache, not the checkpoint.
 
 ## Watch
 
--   **Opus 5.6 safeguards backlash.** Refusal reports are piling up within hours of release — number theory and algebraic geometry blocked outright, a developer's own-site XSS audit stalled on a permission gate. Watch whether Anthropic narrows the refusal scope or holds the line. More domain-specific refusals confirm the pattern; a policy clarification would signal retreat.
+-   **Cloudflare's training pledge, restored or retired.** The page dropped its no-training wording without a formal policy statement. Watch for either a restored pledge or an explicit confirmation that customer data is now in scope — the archived diff is the receipt either way.
 
-Sources: [Original](https://twitter.com/littmath/status/2135122318204526837) [HN](https://news.ycombinator.com/item?id=50999499)
+Sources: [HN](https://news.ycombinator.com/item?id=51016411)
 
--   **DeepSeek pricing versus Anthropic lobbying.** The argument is that DeepSeek's aggressive pricing is squeezing Anthropic's economics and that its regulatory advocacy is the counter-move. Watch for a pricing response from Anthropic, or fresh lobbying activity that fits the thesis. Either would confirm the linkage; silence on both weakens it.
+-   **Procurement reaction to Opus 5.6 retention.** Retention is now on by default unless customers opt out, and the 272-comment thread suggests the question will reach enterprise buyers. Watch for Anthropic clarifying the opt-out mechanics, or for competitors advertising zero retention as the differentiator.
 
-Sources: [Original](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) [HN](https://news.ycombinator.com/item?id=51000839)
+Sources: [Original](https://claude.com/changelog/claude-opus-5-6-data-retention) [HN](https://news.ycombinator.com/item?id=51009951)
 
--   **skills.sh marketplace response.** JFrog documented 4,000 malicious entries distributing an infostealer through the agent-skill marketplace. Watch for takedowns, vetting requirements, or a signing mechanism from the marketplace operators. An unchanged install flow a week out is the signal the supply-chain risk is still live.
+-   **Whether Verified ZDR changes aggregator routing.** OpenRouter now restricts zero-data-retention requests to providers that verifiably honour them. Watch which providers clear the bar and whether rivals copy the label — the signal is provider coverage, not the feature itself.
 
-Sources: [Original](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) [HN](https://news.ycombinator.com/item?id=50992330)
+Sources: [Original](https://openrouter.ai/blog/announcements/verified-zdr/) [HN](https://news.ycombinator.com/item?id=51012951)
 
--   **CommonTraces consent terms.** The call for donated agent execution traces drew 627 points, with the argument centred on consent and data ownership. Watch for the corpus's licensing terms and whether any major agent builder actually contributes. Early donations settle the participation question; a contested licence kills it.
+-   **Blood's docs decide its fate.** A v0 release with 430 points and 218 comments is attention, not adoption. The documentation determines whether Blood becomes a contender or a curiosity — watch for a docs release and whether the thread's sceptics convert.
 
-Sources: [Original](https://commontraces.org/) [HN](https://news.ycombinator.com/item?id=50996047)
+Sources: [Original](https://github.com/anomalyco/blood) [HN](https://news.ycombinator.com/item?id=51013015)
 
--   **What Voyager actually is.** OpenAI's announcement drew 606 points and 404 comments — the day's heaviest product discussion — but the thread is long on speculation. Watch for documentation or a shipped interface that pins down scope. Concrete capability details confirm or kill the interpretations currently circulating.
+-   **OpenWrt patch window on edge gear.** 25.12.7 closes a critical vulnerability, and the guidance is to patch this week. Watch for exploit details landing after the fix has propagated — that gap is when unpatched routers are most exposed.
 
-Sources: [Original](https://openai.com/index/voyager/) [HN](https://news.ycombinator.com/item?id=50990681)
+Sources: [Original](https://lwn.net/Articles/1115634/) [HN](https://news.ycombinator.com/item?id=51006467)

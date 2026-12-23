@@ -9,7 +9,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ## Latest briefing
 
-- [Opus 5.6 and Sonnet 5.6 ship](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.md) — 2026-12-22 · 9 min
+- [Mistral ships Discovery](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.md) — 2026-12-23 · 8 min
 
 ## Special reports
 
@@ -51,6 +51,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ### December 2026
 
+- [Mistral ships Discovery](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.md) — 2026-12-23 · 8 min
 - [Opus 5.6 and Sonnet 5.6 ship](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.md) — 2026-12-22 · 9 min
 - [Anthropic's developer revolt hits a GitHub record](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-21.md) — 2026-12-21 · 9 min
 - [Opus 5.5 refuses biology-adjacent code](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-20.md) — 2026-12-20 · 8 min

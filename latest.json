@@ -1,65 +1,57 @@
 {
   "$description": "Newest AI News Daily briefing. Fixed URL; full markdown text at https://luisgonzalezbernal.com/reports/latest.md. One day: https://luisgonzalezbernal.com/reports/reports/ai-news-YYYY-MM-DD.md",
-  "date": "2026-12-22",
-  "title": "AI News Daily — 2026-12-22",
-  "summary": "Opus 5.6 and Sonnet 5.6 ship · 4,000 malicious agent skills on skills.sh · Claude's refusal streak reaches number theory · ThreadAtlas keeps provenance in GraphRAG",
+  "date": "2026-12-23",
+  "title": "AI News Daily — 2026-12-23",
+  "summary": "Mistral ships Discovery · Claude Opus 5.6 defaults to data retention · Cloudflare quietly rewrites its AI pledges · Linux lands on Apple Silicon M1–M6",
   "tags": [
-    "agents",
-    "regulation",
-    "coding"
+    "models",
+    "memory"
   ],
-  "reading_time_minutes": 9,
+  "reading_time_minutes": 8,
   "urls": {
-    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.html",
-    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-22.md",
+    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.html",
+    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.md",
     "latest_markdown": "https://luisgonzalezbernal.com/reports/latest.md",
-    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-22.mp3"
+    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-23.mp3"
   },
   "headlines": [
     {
       "rank": 1,
-      "title": "Anthropic ships Opus 5.6 and Sonnet 5.6",
-      "description": "The release drew 1,111 points and 1,249 comments — the day's largest thread. The accompanying safeguards are already the story: see the refusal reports below.",
-      "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "hn": "https://news.ycombinator.com/item?id=50995718"
+      "title": "Mistral Discovery: frontier AI aimed at scientists",
+      "description": "Mistral's new frontier-class release, positioned for scientific work rather than chat. 1,429 points — the community is treating it as the model story of the week.",
+      "source": "https://mistral.ai/news/mistral-discovery/",
+      "hn": "https://news.ycombinator.com/item?id=51008586"
     },
     {
       "rank": 2,
-      "title": "\"I can't give you that tokenizer\"",
-      "description": "A shared Claude conversation in which the model declines to hand over its tokenizer became the front page's top item — 1,584 points, 477 comments.",
-      "source": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "hn": "https://news.ycombinator.com/item?id=50999227"
+      "title": "Claude Opus 5.6 turns on data retention by default",
+      "description": "Anthropic's changelog confirms Opus 5.6 requires data retention unless you opt out. 644 points and 272 comments — expect enterprise procurement to start asking questions.",
+      "source": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "hn": "https://news.ycombinator.com/item?id=51009951"
     },
     {
       "rank": 3,
-      "title": "DeepSeek's pricing is crushing Anthropic — and may be shaping its lobbying",
-      "description": "Mutable argues DeepSeek's aggressive pricing threatens Anthropic's economics, and that Anthropic's regulatory advocacy is the response. 380 points, 160 comments.",
-      "source": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "hn": "https://news.ycombinator.com/item?id=51000839"
+      "title": "Cloudflare's Responsible AI page drops its no-training pledge",
+      "description": "The page no longer says customer data is excluded from LLM training. A quiet wording change, spotted and archived by HN.",
+      "hn": "https://news.ycombinator.com/item?id=51016411",
+      "source": "https://news.ycombinator.com/item?id=51016411"
     },
     {
       "rank": 4,
-      "title": "Moonshot releases Kimi K3.2 Flash",
-      "description": "A speed-focused variant of Moonshot AI's flagship Kimi model. 398 points and 91 comments within hours of the announcement.",
-      "source": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "hn": "https://news.ycombinator.com/item?id=51000756"
+      "title": "New York governor vetoes the open-web threat",
+      "description": "Hochul vetoed the bill EFF had flagged as a danger to the open web. A rare win, and one that sets a precedent other statehouses will read.",
+      "source": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "hn": "https://news.ycombinator.com/item?id=50998293"
     },
     {
       "rank": 5,
-      "title": "4,000 malicious agent skills on skills.sh deliver a Windows infostealer",
-      "description": "JFrog documents a campaign seeding the agent-skill marketplace with malicious entries that distribute an infostealer — a live supply-chain risk for anyone installing community skills.",
-      "source": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "hn": "https://news.ycombinator.com/item?id=50992330"
-    },
-    {
-      "rank": 6,
-      "title": "Meta spies on Muse conversations",
-      "description": "Schneier's write-up on Meta monitoring user conversations on its Muse assistant. 352 points, 133 comments.",
-      "source": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "hn": "https://news.ycombinator.com/item?id=50989599"
+      "title": "Linux on Apple Silicon, M1 through M6",
+      "description": "Aurora Silicon documents native Linux support across Apple's entire Apple-silicon lineup. 816 points and 672 comments — the de facto status page for the effort.",
+      "source": "https://aurorasilicon.org/",
+      "hn": "https://news.ycombinator.com/item?id=51006486"
     }
   ],
-  "previous": "2026-12-21",
+  "previous": "2026-12-22",
   "index": {
     "all_reports": "https://luisgonzalezbernal.com/reports/sitemap.md",
     "manifest": "https://luisgonzalezbernal.com/reports/reports.json",
