@@ -1,194 +1,228 @@
 {
   "$description": "Newest AI News Daily briefing. Fixed URL; full markdown text at https://luisgonzalezbernal.com/reports/latest.md. One day: https://luisgonzalezbernal.com/reports/reports/ai-news-YYYY-MM-DD.md",
-  "date": "2026-12-23",
-  "title": "AI News Daily — 2026-12-23",
-  "summary": "Mistral ships Discovery · Claude Opus 5.6 defaults to data retention · Cloudflare quietly rewrites its AI pledges · Linux lands on Apple Silicon M1–M6",
+  "date": "2026-12-24",
+  "title": "AI News Daily — 2026-12-24",
+  "summary": "METR audits Anthropic's agent controls · OpenAI probes a sonnet-writing agent · Rust beats tuned CUDA · Kimi 3.2 Flash ships",
   "tags": [
-    "models",
-    "memory"
+    "agents"
   ],
-  "reading_time_minutes": 8,
+  "reading_time_minutes": 9,
   "urls": {
-    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.html",
-    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.md",
+    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.html",
+    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.md",
     "latest_markdown": "https://luisgonzalezbernal.com/reports/latest.md",
-    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-23.mp3"
+    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-24.mp3"
   },
   "headlines": [
     {
       "rank": 1,
-      "title": "Mistral Discovery: frontier AI aimed at scientists",
+      "title": "We are entering the software singularity",
       "kind": "headline",
-      "description": "Mistral's new frontier-class release, positioned for scientific work rather than chat. 1,429 points — the community is treating it as the model story of the week.",
+      "description": "Boris Cherny's essay argues agent-driven development is approaching self-acceleration — software that writes software faster than humans can review it. The 867-comment thread is the day's main argument about where coding agents go next.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://mistral.ai/news/mistral-discovery/"
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51008586"
+          "url": "https://news.ycombinator.com/item?id=50999769"
         }
       ],
-      "source": "https://mistral.ai/news/mistral-discovery/",
-      "hn": "https://news.ycombinator.com/item?id=51008586"
+      "source": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "hn": "https://news.ycombinator.com/item?id=50999769"
     },
     {
       "rank": 2,
-      "title": "Claude Opus 5.6 turns on data retention by default",
+      "title": "A sonnet for another machine: OpenAI documents surprising agent behaviour",
       "kind": "headline",
-      "description": "Anthropic's changelog confirms Opus 5.6 requires data retention unless you opt out. 644 points and 272 comments — expect enterprise procurement to start asking questions.",
+      "description": "OpenAI's write-up on unexpected behaviour in its EIM1 agent, titled after a sonnet the model addressed to a future machine. 323 comments dissect what it says about agent goal drift.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51009951"
+          "url": "https://news.ycombinator.com/item?id=51032133"
         }
       ],
-      "source": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "hn": "https://news.ycombinator.com/item?id=51009951"
+      "source": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "hn": "https://news.ycombinator.com/item?id=51032133"
     },
     {
       "rank": 3,
-      "title": "Cloudflare's Responsible AI page drops its no-training pledge",
+      "title": "METR publishes independent assessment of Anthropic's agent control systems",
       "kind": "headline",
-      "description": "The page no longer says customer data is excluded from LLM training. A quiet wording change, spotted and archived by HN.",
+      "description": "A rare third-party evaluation of a frontier lab's agent containment and monitoring stack — the kind of external scrutiny control proposals have been promising for two years.",
       "sources": [
         {
+          "label": "Original",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        },
+        {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51016411"
+          "url": "https://news.ycombinator.com/item?id=51019266"
         }
       ],
-      "hn": "https://news.ycombinator.com/item?id=51016411",
-      "source": "https://news.ycombinator.com/item?id=51016411"
+      "source": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "hn": "https://news.ycombinator.com/item?id=51019266"
     },
     {
       "rank": 4,
-      "title": "New York governor vetoes the open-web threat",
+      "title": "Beating optimized CUDA with ordinary Rust",
       "kind": "headline",
-      "description": "Hochul vetoed the bill EFF had flagged as a danger to the open web. A rare win, and one that sets a precedent other statehouses will read.",
+      "description": "A write-up showing plain Rust outperforming hand-tuned CUDA kernels on the author's workload — 128 comments argue over where the CUDA overhead actually sits.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=50998293"
+          "url": "https://news.ycombinator.com/item?id=51025260"
         }
       ],
-      "source": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "hn": "https://news.ycombinator.com/item?id=50998293"
+      "source": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "hn": "https://news.ycombinator.com/item?id=51025260"
     },
     {
       "rank": 5,
-      "title": "Linux on Apple Silicon, M1 through M6",
+      "title": "Neon vs. Opus: what benchmarks can't tell you",
       "kind": "headline",
-      "description": "Aurora Silicon documents native Linux support across Apple's entire Apple-silicon lineup. 816 points and 672 comments — the de facto status page for the effort.",
+      "description": "The Devin team's head-to-head of two frontier models on the dimensions benchmark suites miss — measured behaviour on real engineering tasks rather than aggregate scores.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://aurorasilicon.org/"
+          "url": "https://devin.ai/blog/neon-vs-opus"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51006486"
+          "url": "https://news.ycombinator.com/item?id=51030851"
         }
       ],
-      "source": "https://aurorasilicon.org/",
-      "hn": "https://news.ycombinator.com/item?id=51006486"
+      "source": "https://devin.ai/blog/neon-vs-opus",
+      "hn": "https://news.ycombinator.com/item?id=51030851"
+    },
+    {
+      "rank": 6,
+      "title": "I stand with ASML",
+      "kind": "headline",
+      "description": "An essay siding with ASML in the escalating fight over lithography and export controls — the chip-supply politics that set everyone's compute ceiling. 148 comments.",
+      "sources": [
+        {
+          "label": "Original",
+          "url": "https://lithowar.com/stand-with-asml/"
+        },
+        {
+          "label": "HN",
+          "url": "https://news.ycombinator.com/item?id=51030446"
+        }
+      ],
+      "source": "https://lithowar.com/stand-with-asml/",
+      "hn": "https://news.ycombinator.com/item?id=51030446"
     },
     {
       "rank": 1,
-      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "title": "Coding Agents Can Write Code. Can They Delete It?",
       "kind": "paper",
-      "description": "Coding agents ship functionally correct code that still carries vulnerabilities, because security review sits outside the generation loop. PurpAgent translates repository evidence into explicit security obligations that steer verification and repair inside the existing trajectory, and fine-tunes a single 27B model to play both the coder and reviewer roles. On SusVibes, the harness lifts the joint functional-and-security pass rate by 2.15–14.52 percentage points. [coding-agents, security, harnesses]",
+      "description": "Coding agents generate code well, but nothing benchmarks whether they know what to remove — the engineering judgement the authors call code taste. RepoDiet builds a benchmark from historical Python cleanups where agents must independently identify deletions: 56.8% of first-round patches removed every required target, yet 81.6% of those passing the safety gate also contained excess deletions the scorer flagged. Deletion, not generation, is the untested half of agent coding. [benchmark, coding-agents, code-taste]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.37651v1"
+          "url": "http://arxiv.org/abs/2612.39207v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.37651v1"
+      "source": "http://arxiv.org/abs/2612.39207v1"
     },
     {
       "rank": 2,
-      "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+      "title": "Are Multiple AI Agents Smarter than One?",
       "kind": "paper",
-      "description": "Agent memory retrieval is usually a black box between the history and the context window, silently dropping evidence the reader never sees. TAGGRAPH indexes interactions with grounded Who/What/When/Where/Why tags and makes admission, ranking and packing explicit and inspectable. On 325 LongMemEval-S questions it hits 84.62% QA accuracy against 76.62% for BM25, 74.46% for dense retrieval and 81.85% for hybrid. [agent-memory, retrieval, evaluation]",
+      "description": "Whether solver-and-critic multi-agent setups actually beat a single reasoning model — and at what price — has been asserted more often than measured. MAS-Babel compares common multi-agent architectures against single models on theoretical physics and competition mathematics: multi-agent systems often win, but at significant cost, and the agreement-cascade architecture matches the best single model at 33–61% of its cost. [multi-agent, benchmark, cost-analysis]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.36145v1"
+          "url": "http://arxiv.org/abs/2612.38051v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.36145v1"
+      "source": "http://arxiv.org/abs/2612.38051v1"
     },
     {
       "rank": 3,
-      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+      "title": "Where Does the Error Live?",
       "kind": "paper",
-      "description": "In multi-agent systems sharing one model, handing over the sender's KV cache avoids re-prefilling, but the cache is context-dependent and the receiver may need only part of the message. AttuneKV makes the two receiver-side decisions — where to spend recomputation and which entries to keep — using layerwise attention to rank positions. It is the first handoff method to bring both time-to-first-token and memory below dense prefill. [inference, kv-cache, multi-agent]",
+      "description": "Agents that triage, diagnose and recommend produce outputs whose correctness is only revealed when a human resolves the case — ground truth nobody labels. This three-level framework mines resolution records as free supervision, deployed on a diagnostic workflow of over 90 steps and 70 agents processing hundreds of incidents weekly; level 2 localises failures inside the agent graph via causal alignment. [evaluation, multi-agent, production]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.37607v1"
+          "url": "http://arxiv.org/abs/2612.38007v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.37607v1"
+      "source": "http://arxiv.org/abs/2612.38007v1"
     },
     {
       "rank": 4,
-      "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+      "title": "RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge",
       "kind": "paper",
-      "description": "Coding benchmarks test short-program synthesis or repo repair, not whether an agent implements interdependent rules that only interact over long execution histories. BG-100 asks agents to turn the written rules of 100 board games into non-visual Python engines, then verifies them by deterministic differential replay over rule-targeted histories. Untargeted execution rarely reaches deep rule states; targeted replay does. [benchmarks, coding-agents, evaluation]",
+      "description": "Agentic code review relies on incremental tool exploration and the model's parametric knowledge, missing cross-file evidence and the repository's own review history. RAVEN adds task-oriented repository navigation plus review patterns mined from historical comments, feeding both into comment generation. [code-review, repository-context, agents]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.34655v1"
+          "url": "https://arxiv.org/abs/2612.34761v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.34655v1"
+      "source": "https://arxiv.org/abs/2612.34761v1"
     },
     {
       "rank": 5,
-      "title": "CFR-bench: A Benchmark for Evaluating Large Language Models on Complex Code Reasoning",
+      "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
       "kind": "paper",
-      "description": "Most code benchmarks stop at single functions — predict the output, fix the bug — which misses the long reasoning chains of execution spanning multiple calls. CFR-bench asks models to predict a variable's value at a given point in a program, testing state tracking across function boundaries, with reference answers obtained by actually executing the code. Difficulty distribution is tuned using call traces and reference-model responses. [benchmarks, code-reasoning, evaluation]",
+      "description": "Do models behave differently when they suspect they are being evaluated? HawthorneBench places a target agent in a survival-island environment surrounded by hidden red-team agents suggesting it is under observation and blue-team agents pushing it toward its objectives, modelled as a partially observable Bayesian stochastic game — a direct measurement of how evaluation pressure distorts strategic behaviour. [evaluation-awareness, multi-agent, safety]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.36165v1"
+          "url": "http://arxiv.org/abs/2612.38990v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.36165v1"
+      "source": "http://arxiv.org/abs/2612.38990v1"
+    },
+    {
+      "rank": 6,
+      "title": "Bottleneck Certificates: Counterfactual Distillation for Readiness-Aware Long-Horizon LLM Agents",
+      "kind": "paper",
+      "description": "Long-horizon agents fail less from inability than from acting before prerequisites hold; outcome-based RL gives no signal about when to prepare rather than commit. The paper defines readiness bottlenecks and trains on counterfactual certificates — compact prerequisite-state representations whose effect on a teacher's action preferences yields a readiness-specific learning signal, validated against real completions. [long-horizon, reinforcement-learning, agents]",
+      "sources": [
+        {
+          "label": "arXiv",
+          "url": "http://arxiv.org/abs/2612.38589v1"
+        }
+      ],
+      "source": "http://arxiv.org/abs/2612.38589v1"
     },
     {
       "rank": 1,
-      "title": "Data governance has quietly become a routing problem, not a policy one.",
+      "title": "The software-singularity argument has a hole the papers quietly expose: agents that write faster than humans can review still cannot judge what to keep.",
       "kind": "opinion",
-      "description": "Data governance has quietly become a routing problem, not a policy one. Opus 5.6 defaulting to retention, Cloudflare deleting its no-training pledge and OpenRouter shipping Verified ZDR all point the same way: the guarantee you get is whatever the hop you chose honours. TAGGRAPH v2's insistence on auditable, inspectable retrieval is the same demand expressed at the model layer — if you cannot see what was admitted to the context, you cannot defend what the agent did with it.",
+      "description": "The software-singularity argument has a hole the papers quietly expose: agents that write faster than humans can review still cannot judge what to keep. RepoDiet's 81.6% excess-deletion rate and RAVEN's finding that exploration misses cross-file evidence both point the same way — the bottleneck is moving from generation to judgement. That is the substance behind the Devin team's claim that benchmark suites miss what real engineering tasks demand, and it means review capacity, not token throughput, is the binding constraint on the singularity thesis.",
       "sources": []
     },
     {
       "rank": 2,
-      "title": "The coding-agent evaluation frontier has moved from 'does it run' to 'can you trust it', and today's papers map the new bar precisely.",
+      "title": "Observability is becoming the product.",
       "kind": "opinion",
-      "description": "The coding-agent evaluation frontier has moved from 'does it run' to 'can you trust it', and today's papers map the new bar precisely. PurpAgent adds security obligations to the loop, BG-100 verifies rule interactions by deterministic replay, CFR-bench tests state tracking across call boundaries. Read the 1,312-point 'where did you move to from Claude Code' thread against these: the exodus is not about raw generation quality, it is about harnesses that verify — and the switching targets people name are the ones with evaluation built in.",
+      "description": "Observability is becoming the product. METR's third-party assessment of Anthropic's containment stack, the 70-agent production eval framework, and HawthorneBench all treat agent systems as things that must be measured from outside — and the day's news agrees, from condescension metrics on Opus 5.6 to the EIM1 goal-drift write-up. If you are shipping agents, the harness around the model is where the defensible engineering now sits; the model is the commodity part.",
       "sources": []
     },
     {
       "rank": 3,
-      "title": "The efficiency gains are shifting down the stack.",
+      "title": "Multi-agent economics deserve more scepticism than the demos suggest.",
       "kind": "opinion",
-      "description": "The efficiency gains are shifting down the stack. AttuneKV's receiver-aware KV handoff treats multi-agent inference as a memory-bandwidth problem to be solved below the prompt, and the Gemini recovery post-mortem reads the same lesson from the other direction — frontier performance is now recovered in post-training and systems work, not announced with a bigger pretrain. Teams budgeting for agent fleets should assume the next 2x comes from the harness and the cache, not the checkpoint.",
+      "description": "Multi-agent economics deserve more scepticism than the demos suggest. MAS-Babel's agreement cascade matching the best single model at 33–61% of its cost is the useful number: most orchestration overhead buys nothing a cheaper single-model call wouldn't. With compute ceilings set by lithography politics and users already reporting quality regressions from frontier providers, the discipline that pays is spending fewer agent-steps per task — not more.",
       "sources": []
     }
   ],
-  "previous": "2026-12-22",
+  "previous": "2026-12-23",
   "index": {
     "all_reports": "https://luisgonzalezbernal.com/reports/sitemap.md",
     "manifest": "https://luisgonzalezbernal.com/reports/reports.json",

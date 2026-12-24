@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI News Daily — 24 Dec 2026</title>
+<link rel="stylesheet" href="../styles.css">
+<!-- og:start -->
+<meta name="description" content="METR audits Anthropic&#x27;s agent controls · OpenAI probes a sonnet-writing agent · Rust beats tuned CUDA · Kimi 3.2 Flash ships">
+<link rel="canonical" href="https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Reports — Luis GB">
+<meta property="og:title" content="AI News Daily — 24 Dec 2026">
+<meta property="og:description" content="METR audits Anthropic&#x27;s agent controls · OpenAI probes a sonnet-writing agent · Rust beats tuned CUDA · Kimi 3.2 Flash ships">
+<meta property="og:url" content="https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.html">
+<meta property="og:image" content="https://luisgonzalezbernal.com/reports/og/ai-news-2026-12-24.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@iamluisgb">
+<meta name="twitter:creator" content="@iamluisgb">
+<meta name="twitter:title" content="AI News Daily — 24 Dec 2026">
+<meta name="twitter:description" content="METR audits Anthropic&#x27;s agent controls · OpenAI probes a sonnet-writing agent · Rust beats tuned CUDA · Kimi 3.2 Flash ships">
+<meta name="twitter:image" content="https://luisgonzalezbernal.com/reports/og/ai-news-2026-12-24.png">
+<!-- og:end -->
+<!-- ui:start -->
+<link rel="alternate" type="text/markdown" href="ai-news-2026-12-24.md">
+<link rel="preload" href="../assets/fonts/web/InstrumentSerif-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/web/InstrumentSerif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/web/Geist-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/web/GeistMono-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('ai-reports-theme');if(t==='light'||(!t&&matchMedia('(prefers-color-scheme: light)').matches))document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+<script type="speculationrules">{"prerender":[{"where":{"or":[{"href_matches":"/reports/"},{"href_matches":"/reports/reports/*.html"},{"href_matches":"/reports/about.html"}]},"eagerness":"moderate"}]}</script>
+<script defer src="/u/s.js" data-website-id="08c1619b-4bb8-471b-9dc9-9b6cda88e8ae" data-host-url="https://cloud.umami.is" data-domains="luisgonzalezbernal.com"></script>
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#0c0f0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f5f2" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-title" content="AI Reports">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script src="../pwa.js" defer></script>
+<script src="../site.js" defer></script>
+<script src="../report.js" defer></script>
+<!-- ui:end -->
+</head>
+<body>
+  <div class="page">
+    <a class="back-link" href="../index.html">← Index</a>
+    <div class="header" style="position:relative;">
+      <div class="field-mark"></div>
+
+      <div class="header-top">
+        <div>
+          <div class="category">AI NEWS DAILY</div>
+          <h1>The <em>AI</em> Briefing</h1>
+          <div class="date-line">24 Dec 2026 · THURSDAY</div>
+          <div class="subtitle">METR audits Anthropic's agent controls · OpenAI probes a sonnet-writing agent · Rust beats tuned CUDA · Kimi 3.2 Flash ships</div>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle>◐</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Audio Briefing</div>
+
+      <div class="audio-player" id="audioPlayer">
+        <audio id="audioEl" preload="none">
+          <source src="../audio/ai-news-2026-12-24.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button class="play-btn" aria-label="Play audio briefing">
+          <svg class="icon-play" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6V2z"/></svg>
+          <svg class="icon-pause" viewBox="0 0 16 16"><path d="M3 2h3.5v12H3zM9.5 2H13v12H9.5z"/></svg>
+        </button>
+        <div class="player-body">
+          <div class="player-meta">
+            <span class="player-title">AI NEWS DAILY · 24 DEC 2026 · EN</span>
+            <span class="player-time" id="playerTime">0:00 / 4:58</span>
+          </div>
+          <input type="range" id="playerSeek" min="0" max="100" value="0" step="0.1" aria-label="Seek">
+        </div>
+      </div>
+
+    </div>
+    <div class="section">
+      <div class="section-label">Headlines</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">We are entering the software singularity</div>
+        <div class="desc">Boris Cherny's essay argues agent-driven development is approaching self-acceleration — software that writes software faster than humans can review it. The 867-comment thread is the day's main argument about where coding agents go next.</div>
+        <div class="sources">
+          <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">Original</a>
+          <a href="https://news.ycombinator.com/item?id=50999769">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">A sonnet for another machine: OpenAI documents surprising agent behaviour</div>
+        <div class="desc">OpenAI's write-up on unexpected behaviour in its EIM1 agent, titled after a sonnet the model addressed to a future machine. 323 comments dissect what it says about agent goal drift.</div>
+        <div class="sources">
+          <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51032133">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">METR publishes independent assessment of Anthropic's agent control systems</div>
+        <div class="desc">A rare third-party evaluation of a frontier lab's agent containment and monitoring stack — the kind of external scrutiny control proposals have been promising for two years.</div>
+        <div class="sources">
+          <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51019266">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">Beating optimized CUDA with ordinary Rust</div>
+        <div class="desc">A write-up showing plain Rust outperforming hand-tuned CUDA kernels on the author's workload — 128 comments argue over where the CUDA overhead actually sits.</div>
+        <div class="sources">
+          <a href="https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51025260">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">05</div>
+        <div class="title">Neon vs. Opus: what benchmarks can't tell you</div>
+        <div class="desc">The Devin team's head-to-head of two frontier models on the dimensions benchmark suites miss — measured behaviour on real engineering tasks rather than aggregate scores.</div>
+        <div class="sources">
+          <a href="https://devin.ai/blog/neon-vs-opus">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51030851">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">06</div>
+        <div class="title">I stand with ASML</div>
+        <div class="desc">An essay siding with ASML in the escalating fight over lithography and export controls — the chip-supply politics that set everyone's compute ceiling. 148 comments.</div>
+        <div class="sources">
+          <a href="https://lithowar.com/stand-with-asml/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51030446">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">In Numbers</div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">95B</div>
+          <div class="stat-label">MoE model in 23 GiB</div>
+          <div class="stat-note">open-source engine targeting Apple Silicon <a href="https://github.com/erfanzar/inferrex">Original</a></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-value">867</div>
+          <div class="stat-label">comments on the coding-agent debate</div>
+          <div class="stat-note">the day's main argument thread <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">Original</a></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-value">1,905</div>
+          <div class="stat-label">classes in the financial ontology</div>
+          <div class="stat-note">with 493 object properties <a href="https://arxiv.org/abs/2612.39004v1">arXiv</a></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-value">503</div>
+          <div class="stat-label">points on Kimi 3.2 Flash launch</div>
+          <div class="stat-note"><a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart">Original</a></div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">AI / LLM / Agents</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Opus 5.6 passes Opus 5.5 as most condescending model</div>
+        <div class="desc">Tone measurement finds the newest Opus leads its predecessor on condescension — a reminder that capability upgrades ship personality regressions nobody benchmarks for.</div>
+        <div class="sources">
+          <a href="https://micjm.com/blog/opus-5.6-most-condescending/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51030873">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">OpenAI is nerfing their models too, even with Daybreak</div>
+        <div class="desc">Users report degraded output quality from OpenAI models despite the Daybreak system — 204 comments comparing before-and-after regressions on identical prompts.</div>
+        <div class="sources">
+          <a href="https://news.ycombinator.com/item?id=51027707">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">Moonshot ships Kimi 3.2 Flash</div>
+        <div class="desc">Moonshot's speed-focused Kimi 3.2 Flash is live, with the quickstart already up on its developer platform. 503 points.</div>
+        <div class="sources">
+          <a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51019176">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">Inferrax: Rust and Metal 4.1 engine runs a 95B MoE in 23 GiB</div>
+        <div class="desc">Show HN — an open-source inference engine targeting Apple Silicon that fits a 95B-parameter mixture-of-experts model into 23 GiB of memory.</div>
+        <div class="sources">
+          <a href="https://github.com/erfanzar/inferrex">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51022963">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">05</div>
+        <div class="title">The bitter lesson is still upon us</div>
+        <div class="desc">An essay contending that scaling remains the dominant force in AI progress — 181 comments on whether compute wins still outrun architectural cleverness.</div>
+        <div class="sources">
+          <a href="https://plicara.ai/essays/bitter-lesson-still-upon-us/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51017768">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Papers — ArXiv</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Coding Agents Can Write Code. Can They Delete It?</div>
+        <div class="desc">Coding agents generate code well, but nothing benchmarks whether they know what to remove — the engineering judgement the authors call code taste. RepoDiet builds a benchmark from historical Python cleanups where agents must independently identify deletions: 56.8% of first-round patches removed every required target, yet 81.6% of those passing the safety gate also contained excess deletions the scorer flagged. Deletion, not generation, is the untested half of agent coding. <strong>[benchmark, coding-agents, code-taste]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.39207v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">Are Multiple AI Agents Smarter than One?</div>
+        <div class="desc">Whether solver-and-critic multi-agent setups actually beat a single reasoning model — and at what price — has been asserted more often than measured. MAS-Babel compares common multi-agent architectures against single models on theoretical physics and competition mathematics: multi-agent systems often win, but at significant cost, and the agreement-cascade architecture matches the best single model at 33–61% of its cost. <strong>[multi-agent, benchmark, cost-analysis]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.38051v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">Where Does the Error Live?</div>
+        <div class="desc">Agents that triage, diagnose and recommend produce outputs whose correctness is only revealed when a human resolves the case — ground truth nobody labels. This three-level framework mines resolution records as free supervision, deployed on a diagnostic workflow of over 90 steps and 70 agents processing hundreds of incidents weekly; level 2 localises failures inside the agent graph via causal alignment. <strong>[evaluation, multi-agent, production]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.38007v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge</div>
+        <div class="desc">Agentic code review relies on incremental tool exploration and the model's parametric knowledge, missing cross-file evidence and the repository's own review history. RAVEN adds task-oriented repository navigation plus review patterns mined from historical comments, feeding both into comment generation. <strong>[code-review, repository-context, agents]</strong></div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.34761v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">05</div>
+        <div class="title">HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs</div>
+        <div class="desc">Do models behave differently when they suspect they are being evaluated? HawthorneBench places a target agent in a survival-island environment surrounded by hidden red-team agents suggesting it is under observation and blue-team agents pushing it toward its objectives, modelled as a partially observable Bayesian stochastic game — a direct measurement of how evaluation pressure distorts strategic behaviour. <strong>[evaluation-awareness, multi-agent, safety]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.38990v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">06</div>
+        <div class="title">Bottleneck Certificates: Counterfactual Distillation for Readiness-Aware Long-Horizon LLM Agents</div>
+        <div class="desc">Long-horizon agents fail less from inability than from acting before prerequisites hold; outcome-based RL gives no signal about when to prepare rather than commit. The paper defines readiness bottlenecks and trains on counterfactual certificates — compact prerequisite-state representations whose effect on a teacher's action preferences yields a readiness-specific learning signal, validated against real completions. <strong>[long-horizon, reinforcement-learning, agents]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.38589v1">arXiv</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Ontologies, Graphs &amp; Semantics</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">CoverKG: dual rewards for GraphRAG extraction quality</div>
+        <div class="desc">GraphRAG lives or dies on the LLM extractor that builds the graph index, yet most pipelines supervise it only through downstream QA. CoverKG adds explicit coverage and compactness rewards so you can tell sparse extraction from redundant extraction.</div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.36662v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">EFFO: a foundational ontology for economic and financial claims</div>
+        <div class="desc">1,905 classes and 493 object properties connecting economic propositions to the models, measurements and evidential warrants behind them — aimed at the same-term-different-quantity problem that plagues financial data integration.</div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.39004v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">OGen: ontology-grounded generative UI via knowledge graphs</div>
+        <div class="desc">Structures enterprise design systems as ontologies so on-device small language models can generate interfaces that conform to the system — trading frontier-model inference cost for a graph constraint.</div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.34248v1">arXiv</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Infra / SRE / DevOps</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Firecracker vs. GVisor for AI agent sandboxes</div>
+        <div class="desc">A comparison of the two dominant isolation approaches for running agent-generated code — microVM startup cost versus syscall-interception overhead.</div>
+        <div class="sources">
+          <a href="http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51028154">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">Vultr server down for 3 days, support unreachable</div>
+        <div class="desc">A Warn HN post detailing three days of outage with no support response — a data point for anyone sizing single-provider risk.</div>
+        <div class="sources">
+          <a href="https://news.ycombinator.com/item?id=51031812">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">Using GitHub from IPv6-only hosts</div>
+        <div class="desc">Practical workarounds for GitHub's continued lack of native IPv6 — relevant as IPv6-only environments become the default in some fleets.</div>
+        <div class="sources">
+          <a href="https://bitblueten.de/posts/2026-01-24-github-ipv6/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51019417">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">UTM 5 brings snapshots and disposable VMs to Apple Virtualization</div>
+        <div class="desc">Release 5.0.8 adds snapshots and throwaway VMs on top of Apple's Virtualization framework — local ephemeral environments without a hypervisor licence.</div>
+        <div class="sources">
+          <a href="https://github.com/utmapp/UTM/releases/tag/v5.0.8">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51018472">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Hacker News</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Shellvetica</div>
+        <div class="desc">The latest interactive piece from eieio.games, sitting at the top of the front page on 1,015 points.</div>
+        <div class="sources">
+          <a href="https://eieio.games/shellvetica/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51025885">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">Finnish Air Force shoots down probable drone over Finnish airspace</div>
+        <div class="desc">Finland downs an aircraft suspected of violating its airspace — 351 comments tracking what this means for NATO's northern flank.</div>
+        <div class="sources">
+          <a href="https://yle.fi/a/74-20263893">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51023153">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">Undocumented Hacker News features</div>
+        <div class="desc">minimaxir's catalogue of HN behaviours you won't find in the FAQ — flags, vote mechanics and quirks mined from the API.</div>
+        <div class="sources">
+          <a href="https://github.com/minimaxir/hacker-news-undocumented">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51022690">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">Baldur's Gate II</div>
+        <div class="desc">A long-form retrospective on the 2000 RPG that defined the CRPG genre — 352 points of nostalgia and design analysis.</div>
+        <div class="sources">
+          <a href="https://www.filfre.net/2026/12/baldurs-gate-ii/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51019482">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Why It Matters</div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span>The software-singularity argument has a hole the papers quietly expose: agents that write faster than humans can review still cannot judge what to keep. RepoDiet's 81.6% excess-deletion rate and RAVEN's finding that exploration misses cross-file evidence both point the same way — the bottleneck is moving from generation to judgement. That is the substance behind the Devin team's claim that benchmark suites miss what real engineering tasks demand, and it means review capacity, not token throughput, is the binding constraint on the singularity thesis.</span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span>Observability is becoming the product. METR's third-party assessment of Anthropic's containment stack, the 70-agent production eval framework, and HawthorneBench all treat agent systems as things that must be measured from outside — and the day's news agrees, from condescension metrics on Opus 5.6 to the EIM1 goal-drift write-up. If you are shipping agents, the harness around the model is where the defensible engineering now sits; the model is the commodity part.</span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span>Multi-agent economics deserve more scepticism than the demos suggest. MAS-Babel's agreement cascade matching the best single model at 33–61% of its cost is the useful number: most orchestration overhead buys nothing a cheaper single-model call wouldn't. With compute ceilings set by lithography politics and users already reporting quality regressions from frontier providers, the discipline that pays is spending fewer agent-steps per task — not more.</span>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Watch</div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>METR audit sets a precedent.</strong> The assessment is the first third-party look inside a frontier lab's agent containment stack. Watch whether OpenAI or Google DeepMind commission comparable evaluations — a second lab signing up confirms external scrutiny is becoming normal; silence kills the precedent.<div class="sources" style="margin-top:4px;"><a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">Original</a> <a href="https://news.ycombinator.com/item?id=51019266">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>EIM1 goal-drift response.</strong> OpenAI has documented unexpected behaviour in its EIM1 agent but the write-up stops short of a fix. Watch for a follow-up on mitigation or a system update; a published root-cause analysis would settle whether this is a quirk or a class of failure.<div class="sources" style="margin-top:4px;"><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">Original</a> <a href="https://news.ycombinator.com/item?id=51032133">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>Daybreak regression question.</strong> Users are reporting degraded OpenAI output on identical prompts despite Daybreak, with 204 comments of before-and-after comparisons. Watch for an OpenAI acknowledgement or rollback; converging before/after outputs would kill the claim.<div class="sources" style="margin-top:4px;"><a href="https://news.ycombinator.com/item?id=51027707">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>Rust-beats-CUDA replication.</strong> The result holds on one author's workload; 128 comments dispute where the CUDA overhead actually sits. Watch for independent replications on other kernels — a second workload showing the same gap confirms it, a failed one narrows it to a benchmark artefact.<div class="sources" style="margin-top:4px;"><a href="https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/">Original</a> <a href="https://news.ycombinator.com/item?id=51025260">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>Lithography export-control escalation.</strong> The fight over lithography and export controls is escalating, with ASML at the centre and 148 comments tracking it. Watch for new Dutch or US rulings on equipment sales; any tightening resets the compute ceiling every lab is planning against.<div class="sources" style="margin-top:4px;"><a href="https://lithowar.com/stand-with-asml/">Original</a> <a href="https://news.ycombinator.com/item?id=51030446">HN</a></div></span>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      <span class="handle">@iamluisgb</span>
+      <span class="date">24 Dec 2026</span>
+      <a class="twin" data-twin href="ai-news-2026-12-24.md">Markdown</a>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,273 +1,297 @@
 ---
-title: "AI News Daily — 2026-12-23"
-date: 2026-12-23
+title: "AI News Daily — 2026-12-24"
+date: 2026-12-24
 type: daily
-url: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.html
-markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.md
-summary: "Mistral ships Discovery · Claude Opus 5.6 defaults to data retention · Cloudflare quietly rewrites its AI pledges · Linux lands on Apple Silicon M1–M6"
-tags: [models, memory]
-reading_time_minutes: 8
-audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-23.mp3
+url: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.html
+markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.md
+summary: "METR audits Anthropic's agent controls · OpenAI probes a sonnet-writing agent · Rust beats tuned CUDA · Kimi 3.2 Flash ships"
+tags: [agents]
+reading_time_minutes: 9
+audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-24.mp3
 headlines:
-  - title: "Mistral Discovery: frontier AI aimed at scientists"
+  - title: "We are entering the software singularity"
     kind: headline
-    sources: [{"label": "Original", "url": "https://mistral.ai/news/mistral-discovery/"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51008586"}]
-  - title: "Claude Opus 5.6 turns on data retention by default"
+    sources: [{"label": "Original", "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=50999769"}]
+  - title: "A sonnet for another machine: OpenAI documents surprising agent behaviour"
     kind: headline
-    sources: [{"label": "Original", "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51009951"}]
-  - title: "Cloudflare's Responsible AI page drops its no-training pledge"
+    sources: [{"label": "Original", "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51032133"}]
+  - title: "METR publishes independent assessment of Anthropic's agent control systems"
     kind: headline
-    sources: [{"label": "HN", "url": "https://news.ycombinator.com/item?id=51016411"}]
-  - title: "New York governor vetoes the open-web threat"
+    sources: [{"label": "Original", "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51019266"}]
+  - title: "Beating optimized CUDA with ordinary Rust"
     kind: headline
-    sources: [{"label": "Original", "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=50998293"}]
-  - title: "Linux on Apple Silicon, M1 through M6"
+    sources: [{"label": "Original", "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51025260"}]
+  - title: "Neon vs. Opus: what benchmarks can't tell you"
     kind: headline
-    sources: [{"label": "Original", "url": "https://aurorasilicon.org/"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51006486"}]
-  - title: "PurpAgent: Integrating Security Reasoning into Coding Agents"
+    sources: [{"label": "Original", "url": "https://devin.ai/blog/neon-vs-opus"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51030851"}]
+  - title: "I stand with ASML"
+    kind: headline
+    sources: [{"label": "Original", "url": "https://lithowar.com/stand-with-asml/"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51030446"}]
+  - title: "Coding Agents Can Write Code. Can They Delete It?"
     kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.37651v1"}]
-  - title: "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval"
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.39207v1"}]
+  - title: "Are Multiple AI Agents Smarter than One?"
     kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.36145v1"}]
-  - title: "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference"
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.38051v1"}]
+  - title: "Where Does the Error Live?"
     kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.37607v1"}]
-  - title: "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization"
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.38007v1"}]
+  - title: "RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge"
     kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.34655v1"}]
-  - title: "CFR-bench: A Benchmark for Evaluating Large Language Models on Complex Code Reasoning"
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2612.34761v1"}]
+  - title: "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs"
     kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.36165v1"}]
-  - title: "Data governance has quietly become a routing problem, not a policy one."
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.38990v1"}]
+  - title: "Bottleneck Certificates: Counterfactual Distillation for Readiness-Aware Long-Horizon LLM Agents"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.38589v1"}]
+  - title: "The software-singularity argument has a hole the papers quietly expose: agents that write faster than humans can review still cannot judge what to keep."
     kind: opinion
     sources: []
-  - title: "The coding-agent evaluation frontier has moved from 'does it run' to 'can you trust it', and today's papers map the new bar precisely."
+  - title: "Observability is becoming the product."
     kind: opinion
     sources: []
-  - title: "The efficiency gains are shifting down the stack."
+  - title: "Multi-agent economics deserve more scepticism than the demos suggest."
     kind: opinion
     sources: []
 latest: true
-mirror_of: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.md
-previous: 2026-12-22
+mirror_of: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.md
+previous: 2026-12-23
 ---
 
-> Latest daily briefing — 2026-12-23. This URL always carries the newest one. Canonical page: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.html · Markdown twin: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.md · Audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-23.mp3 · Metadata: https://luisgonzalezbernal.com/reports/latest.json · Index: https://luisgonzalezbernal.com/reports/sitemap.md
+> Latest daily briefing — 2026-12-24. This URL always carries the newest one. Canonical page: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.html · Markdown twin: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.md · Audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-24.mp3 · Metadata: https://luisgonzalezbernal.com/reports/latest.json · Index: https://luisgonzalezbernal.com/reports/sitemap.md
 AI NEWS DAILY
 
 # The *AI* Briefing
 
-23 Dec 2026 · WEDNESDAY
+24 Dec 2026 · THURSDAY
 
-Mistral ships Discovery · Claude Opus 5.6 defaults to data retention · Cloudflare quietly rewrites its AI pledges · Linux lands on Apple Silicon M1–M6
+METR audits Anthropic's agent controls · OpenAI probes a sonnet-writing agent · Rust beats tuned CUDA · Kimi 3.2 Flash ships
 
 ## Headlines
 
-### Mistral Discovery: frontier AI aimed at scientists
+### We are entering the software singularity
 
-Mistral's new frontier-class release, positioned for scientific work rather than chat. 1,429 points — the community is treating it as the model story of the week.
+Boris Cherny's essay argues agent-driven development is approaching self-acceleration — software that writes software faster than humans can review it. The 867-comment thread is the day's main argument about where coding agents go next.
 
-Sources: [Original](https://mistral.ai/news/mistral-discovery/) [HN](https://news.ycombinator.com/item?id=51008586)
+Sources: [Original](https://borischerny.com/ai/2026/12/21/software-singularity.html) [HN](https://news.ycombinator.com/item?id=50999769)
 
-### Claude Opus 5.6 turns on data retention by default
+### A sonnet for another machine: OpenAI documents surprising agent behaviour
 
-Anthropic's changelog confirms Opus 5.6 requires data retention unless you opt out. 644 points and 272 comments — expect enterprise procurement to start asking questions.
+OpenAI's write-up on unexpected behaviour in its EIM1 agent, titled after a sonnet the model addressed to a future machine. 323 comments dissect what it says about agent goal drift.
 
-Sources: [Original](https://claude.com/changelog/claude-opus-5-6-data-retention) [HN](https://news.ycombinator.com/item?id=51009951)
+Sources: [Original](https://openai.com/index/surprising-agent-behavior-in-eim1/) [HN](https://news.ycombinator.com/item?id=51032133)
 
-### Cloudflare's Responsible AI page drops its no-training pledge
+### METR publishes independent assessment of Anthropic's agent control systems
 
-The page no longer says customer data is excluded from LLM training. A quiet wording change, spotted and archived by HN.
+A rare third-party evaluation of a frontier lab's agent containment and monitoring stack — the kind of external scrutiny control proposals have been promising for two years.
 
-Sources: [HN](https://news.ycombinator.com/item?id=51016411)
+Sources: [Original](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) [HN](https://news.ycombinator.com/item?id=51019266)
 
-### New York governor vetoes the open-web threat
+### Beating optimized CUDA with ordinary Rust
 
-Hochul vetoed the bill EFF had flagged as a danger to the open web. A rare win, and one that sets a precedent other statehouses will read.
+A write-up showing plain Rust outperforming hand-tuned CUDA kernels on the author's workload — 128 comments argue over where the CUDA overhead actually sits.
 
-Sources: [Original](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) [HN](https://news.ycombinator.com/item?id=50998293)
+Sources: [Original](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) [HN](https://news.ycombinator.com/item?id=51025260)
 
-### Linux on Apple Silicon, M1 through M6
+### Neon vs. Opus: what benchmarks can't tell you
 
-Aurora Silicon documents native Linux support across Apple's entire Apple-silicon lineup. 816 points and 672 comments — the de facto status page for the effort.
+The Devin team's head-to-head of two frontier models on the dimensions benchmark suites miss — measured behaviour on real engineering tasks rather than aggregate scores.
 
-Sources: [Original](https://aurorasilicon.org/) [HN](https://news.ycombinator.com/item?id=51006486)
+Sources: [Original](https://devin.ai/blog/neon-vs-opus) [HN](https://news.ycombinator.com/item?id=51030851)
+
+### I stand with ASML
+
+An essay siding with ASML in the escalating fight over lithography and export controls — the chip-supply politics that set everyone's compute ceiling. 148 comments.
+
+Sources: [Original](https://lithowar.com/stand-with-asml/) [HN](https://news.ycombinator.com/item?id=51030446)
 
 ## In Numbers
 
--  **1,429**  points on Mistral's frontier release
+-  **95B**  MoE model in 23 GiB
 
-the model story of the week [Original](https://mistral.ai/news/mistral-discovery/)
+open-source engine targeting Apple Silicon [Original](https://github.com/erfanzar/inferrex)
 
--  **1,334**  points on Starship's catch
+-  **867**  comments on the coding-agent debate
 
-Flight 16 ended with both vehicles recovered [Original](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+the day's main argument thread [Original](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 
--  **1,312**  points asking for Claude Code alternatives
+-  **1,905**  classes in the financial ontology
 
-a census of agent-tool dissatisfaction [HN](https://news.ycombinator.com/item?id=51002896)
+with 493 object properties [arXiv](https://arxiv.org/abs/2612.39004v1)
 
--  **$1.8k**  usage bundled in Mistral's Max tier
+-  **503**  points on Kimi 3.2 Flash launch
 
-[Original](https://mistral.ai/pricing/)
+[Original](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
 
 ## AI / LLM / Agents
 
-### How Google got Gemini back to the frontier
+### Opus 5.6 passes Opus 5.5 as most condescending model
 
-A DeepMind post-training lead on the recovery — read it as a post-mortem of what went wrong, not a launch announcement.
+Tone measurement finds the newest Opus leads its predecessor on condescension — a reminder that capability upgrades ship personality regressions nobody benchmarks for.
 
-Sources: [Original](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) [HN](https://news.ycombinator.com/item?id=51012173)
+Sources: [Original](https://micjm.com/blog/opus-5.6-most-condescending/) [HN](https://news.ycombinator.com/item?id=51030873)
 
-### OpenRouter introduces Verified ZDR
+### OpenAI is nerfing their models too, even with Daybreak
 
-Zero-data-retention requests can now be routed only to providers that verifiably honour them. Directly relevant if you send customer data through an aggregator.
+Users report degraded output quality from OpenAI models despite the Daybreak system — 204 comments comparing before-and-after regressions on identical prompts.
 
-Sources: [Original](https://openrouter.ai/blog/announcements/verified-zdr/) [HN](https://news.ycombinator.com/item?id=51012951)
+Sources: [HN](https://news.ycombinator.com/item?id=51027707)
 
-### Mistral adds a Max tier: $1.8k of usage included
+### Moonshot ships Kimi 3.2 Flash
 
-The pricing page gains a top plan bundling $1.8k in usage — Mistral's answer to frontier subscription economics.
+Moonshot's speed-focused Kimi 3.2 Flash is live, with the quickstart already up on its developer platform. 503 points.
 
-Sources: [Original](https://mistral.ai/pricing/) [HN](https://news.ycombinator.com/item?id=51014479)
+Sources: [Original](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) [HN](https://news.ycombinator.com/item?id=51019176)
 
-### Anthropic publishes its crypto notes
+### Inferrax: Rust and Metal 4.1 engine runs a 95B MoE in 23 GiB
 
-A public repo of the lab's cryptography notes. Unusual transparency from a model lab — worth watching the commit history.
+Show HN — an open-source inference engine targeting Apple Silicon that fits a 95B-parameter mixture-of-experts model into 23 GiB of memory.
 
-Sources: [Original](https://github.com/anthropics/crypto-notes) [HN](https://news.ycombinator.com/item?id=51012335)
+Sources: [Original](https://github.com/erfanzar/inferrex) [HN](https://news.ycombinator.com/item?id=51022963)
 
-### Ask HN: where did you move to from Claude Code
+### The bitter lesson is still upon us
 
-1,312 points on post-Claude-Code alternatives. The thread doubles as a census of agent-tool dissatisfaction — and of what people actually switched to.
+An essay contending that scaling remains the dominant force in AI progress — 181 comments on whether compute wins still outrun architectural cleverness.
 
-Sources: [HN](https://news.ycombinator.com/item?id=51002896)
+Sources: [Original](https://plicara.ai/essays/bitter-lesson-still-upon-us/) [HN](https://news.ycombinator.com/item?id=51017768)
 
 ## Papers — ArXiv
 
-### PurpAgent: Integrating Security Reasoning into Coding Agents
+### Coding Agents Can Write Code. Can They Delete It?
 
-Coding agents ship functionally correct code that still carries vulnerabilities, because security review sits outside the generation loop. PurpAgent translates repository evidence into explicit security obligations that steer verification and repair inside the existing trajectory, and fine-tunes a single 27B model to play both the coder and reviewer roles. On SusVibes, the harness lifts the joint functional-and-security pass rate by 2.15–14.52 percentage points. **[coding-agents, security, harnesses]**
+Coding agents generate code well, but nothing benchmarks whether they know what to remove — the engineering judgement the authors call code taste. RepoDiet builds a benchmark from historical Python cleanups where agents must independently identify deletions: 56.8% of first-round patches removed every required target, yet 81.6% of those passing the safety gate also contained excess deletions the scorer flagged. Deletion, not generation, is the untested half of agent coding. **[benchmark, coding-agents, code-taste]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.37651v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.39207v1)
 
-### TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval
+### Are Multiple AI Agents Smarter than One?
 
-Agent memory retrieval is usually a black box between the history and the context window, silently dropping evidence the reader never sees. TAGGRAPH indexes interactions with grounded Who/What/When/Where/Why tags and makes admission, ranking and packing explicit and inspectable. On 325 LongMemEval-S questions it hits 84.62% QA accuracy against 76.62% for BM25, 74.46% for dense retrieval and 81.85% for hybrid. **[agent-memory, retrieval, evaluation]**
+Whether solver-and-critic multi-agent setups actually beat a single reasoning model — and at what price — has been asserted more often than measured. MAS-Babel compares common multi-agent architectures against single models on theoretical physics and competition mathematics: multi-agent systems often win, but at significant cost, and the agreement-cascade architecture matches the best single model at 33–61% of its cost. **[multi-agent, benchmark, cost-analysis]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.36145v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.38051v1)
 
-### AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference
+### Where Does the Error Live?
 
-In multi-agent systems sharing one model, handing over the sender's KV cache avoids re-prefilling, but the cache is context-dependent and the receiver may need only part of the message. AttuneKV makes the two receiver-side decisions — where to spend recomputation and which entries to keep — using layerwise attention to rank positions. It is the first handoff method to bring both time-to-first-token and memory below dense prefill. **[inference, kv-cache, multi-agent]**
+Agents that triage, diagnose and recommend produce outputs whose correctness is only revealed when a human resolves the case — ground truth nobody labels. This three-level framework mines resolution records as free supervision, deployed on a diagnostic workflow of over 90 steps and 70 agents processing hundreds of incidents weekly; level 2 localises failures inside the agent graph via causal alignment. **[evaluation, multi-agent, production]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.37607v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.38007v1)
 
-### Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization
+### RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge
 
-Coding benchmarks test short-program synthesis or repo repair, not whether an agent implements interdependent rules that only interact over long execution histories. BG-100 asks agents to turn the written rules of 100 board games into non-visual Python engines, then verifies them by deterministic differential replay over rule-targeted histories. Untargeted execution rarely reaches deep rule states; targeted replay does. **[benchmarks, coding-agents, evaluation]**
+Agentic code review relies on incremental tool exploration and the model's parametric knowledge, missing cross-file evidence and the repository's own review history. RAVEN adds task-oriented repository navigation plus review patterns mined from historical comments, feeding both into comment generation. **[code-review, repository-context, agents]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.34655v1)
+Sources: [arXiv](https://arxiv.org/abs/2612.34761v1)
 
-### CFR-bench: A Benchmark for Evaluating Large Language Models on Complex Code Reasoning
+### HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs
 
-Most code benchmarks stop at single functions — predict the output, fix the bug — which misses the long reasoning chains of execution spanning multiple calls. CFR-bench asks models to predict a variable's value at a given point in a program, testing state tracking across function boundaries, with reference answers obtained by actually executing the code. Difficulty distribution is tuned using call traces and reference-model responses. **[benchmarks, code-reasoning, evaluation]**
+Do models behave differently when they suspect they are being evaluated? HawthorneBench places a target agent in a survival-island environment surrounded by hidden red-team agents suggesting it is under observation and blue-team agents pushing it toward its objectives, modelled as a partially observable Bayesian stochastic game — a direct measurement of how evaluation pressure distorts strategic behaviour. **[evaluation-awareness, multi-agent, safety]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.36165v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.38990v1)
+
+### Bottleneck Certificates: Counterfactual Distillation for Readiness-Aware Long-Horizon LLM Agents
+
+Long-horizon agents fail less from inability than from acting before prerequisites hold; outcome-based RL gives no signal about when to prepare rather than commit. The paper defines readiness bottlenecks and trains on counterfactual certificates — compact prerequisite-state representations whose effect on a teacher's action preferences yields a readiness-specific learning signal, validated against real completions. **[long-horizon, reinforcement-learning, agents]**
+
+Sources: [arXiv](http://arxiv.org/abs/2612.38589v1)
 
 ## Ontologies, Graphs & Semantics
 
-### Engram-cortex: agent recall is association, not similarity
+### CoverKG: dual rewards for GraphRAG extraction quality
 
-A graph-native agent-memory store arguing that recall works by association over a graph, not embedding similarity. Small repo, correct argument about retrieval structure.
+GraphRAG lives or dies on the LLM extractor that builds the graph index, yet most pipelines supervise it only through downstream QA. CoverKG adds explicit coverage and compactness rewards so you can tell sparse extraction from redundant extraction.
 
-Sources: [Original](https://github.com/jmm2020/engram-cortex) [HN](https://news.ycombinator.com/item?id=51007922)
+Sources: [arXiv](https://arxiv.org/abs/2612.36662v1)
 
-### CodeExplorer: a local architecture graph for Rust
+### EFFO: a foundational ontology for economic and financial claims
 
-Static analysis that turns a Rust codebase into a queryable property graph, running entirely locally.
+1,905 classes and 493 object properties connecting economic propositions to the models, measurements and evidential warrants behind them — aimed at the same-term-different-quantity problem that plagues financial data integration.
 
-Sources: [Original](https://github.com/vmikhailov/code-explorer) [HN](https://news.ycombinator.com/item?id=51008389)
+Sources: [arXiv](https://arxiv.org/abs/2612.39004v1)
+
+### OGen: ontology-grounded generative UI via knowledge graphs
+
+Structures enterprise design systems as ontologies so on-device small language models can generate interfaces that conform to the system — trading frontier-model inference cost for a graph constraint.
+
+Sources: [arXiv](https://arxiv.org/abs/2612.34248v1)
 
 ## Infra / SRE / DevOps
 
-### The end of running 'stable versions'
+### Firecracker vs. GVisor for AI agent sandboxes
 
-A veteran sysadmin argues the stable-versus-unstable release split is dying and everything converges on rolling. The comments carry the usual counterargument about servers.
+A comparison of the two dominant isolation approaches for running agent-generated code — microVM startup cost versus syscall-interception overhead.
 
-Sources: [Original](https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore) [HN](https://news.ycombinator.com/item?id=50984879)
+Sources: [Original](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html) [HN](https://news.ycombinator.com/item?id=51028154)
 
-### OpenWrt 25.12.7 fixes a critical vulnerability
+### Vultr server down for 3 days, support unreachable
 
-Security release for the router OS. If you run OpenWrt on edge gear, patch this week.
+A Warn HN post detailing three days of outage with no support response — a data point for anyone sizing single-provider risk.
 
-Sources: [Original](https://lwn.net/Articles/1115634/) [HN](https://news.ycombinator.com/item?id=51006467)
+Sources: [HN](https://news.ycombinator.com/item?id=51031812)
 
-### Ruby 4.1 is the most memory-efficient Ruby yet
+### Using GitHub from IPv6-only hosts
 
-The Rails-at-Scale team details the memory wins in 4.1, with benchmarks from production-scale workloads.
+Practical workarounds for GitHub's continued lack of native IPv6 — relevant as IPv6-only environments become the default in some fleets.
 
-Sources: [Original](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/) [HN](https://news.ycombinator.com/item?id=50975459)
+Sources: [Original](https://bitblueten.de/posts/2026-01-24-github-ipv6/) [HN](https://news.ycombinator.com/item?id=51019417)
 
-### VioletOS: a smartphone OS on the seL4 microkernel
+### UTM 5 brings snapshots and disposable VMs to Apple Virtualization
 
-A phone built on seL4's formally verified microkernel. 117 points of early interest — the architecture is the story.
+Release 5.0.8 adds snapshots and throwaway VMs on top of Apple's Virtualization framework — local ephemeral environments without a hypervisor licence.
 
-Sources: [Original](https://tellviolet.com/) [HN](https://news.ycombinator.com/item?id=51015197)
+Sources: [Original](https://github.com/utmapp/UTM/releases/tag/v5.0.8) [HN](https://news.ycombinator.com/item?id=51018472)
 
 ## Hacker News
 
-### Starship caught
+### Shellvetica
 
-SpaceX's Flight 16 ended with Starship caught after the double-landing attempt. 1,334 points.
+The latest interactive piece from eieio.games, sitting at the top of the front page on 1,015 points.
 
-Sources: [Original](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) [HN](https://news.ycombinator.com/item?id=51012156)
+Sources: [Original](https://eieio.games/shellvetica/) [HN](https://news.ycombinator.com/item?id=51025885)
 
-### Clint Eastwood has died
+### Finnish Air Force shoots down probable drone over Finnish airspace
 
-Confirmed by the New York Times. 488 points.
+Finland downs an aircraft suspected of violating its airspace — 351 comments tracking what this means for NATO's northern flank.
 
-Sources: [Original](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html) [HN](https://news.ycombinator.com/item?id=51017091)
+Sources: [Original](https://yle.fi/a/74-20263893) [HN](https://news.ycombinator.com/item?id=51023153)
 
-### The Blood programming language
+### Undocumented Hacker News features
 
-A new language, 430 points and 218 comments for a v0 release. The docs decide whether it's a curiosity or a contender.
+minimaxir's catalogue of HN behaviours you won't find in the FAQ — flags, vote mechanics and quirks mined from the API.
 
-Sources: [Original](https://github.com/anomalyco/blood) [HN](https://news.ycombinator.com/item?id=51013015)
+Sources: [Original](https://github.com/minimaxir/hacker-news-undocumented) [HN](https://news.ycombinator.com/item?id=51022690)
 
-### Bosch launches official heat pump APIs
+### Baldur's Gate II
 
-Developer APIs covering both local and remote access to Bosch heat pumps. Rare openness from a white-goods vendor.
+A long-form retrospective on the 2000 RPG that defined the CRPG genre — 352 points of nostalgia and design analysis.
 
-Sources: [Original](https://developer.bosch-homecomfortgroup.com/) [HN](https://news.ycombinator.com/item?id=51005157)
+Sources: [Original](https://www.filfre.net/2026/12/baldurs-gate-ii/) [HN](https://news.ycombinator.com/item?id=51019482)
 
 ## Why It Matters
 
--   Data governance has quietly become a routing problem, not a policy one. Opus 5.6 defaulting to retention, Cloudflare deleting its no-training pledge and OpenRouter shipping Verified ZDR all point the same way: the guarantee you get is whatever the hop you chose honours. TAGGRAPH v2's insistence on auditable, inspectable retrieval is the same demand expressed at the model layer — if you cannot see what was admitted to the context, you cannot defend what the agent did with it.
+-   The software-singularity argument has a hole the papers quietly expose: agents that write faster than humans can review still cannot judge what to keep. RepoDiet's 81.6% excess-deletion rate and RAVEN's finding that exploration misses cross-file evidence both point the same way — the bottleneck is moving from generation to judgement. That is the substance behind the Devin team's claim that benchmark suites miss what real engineering tasks demand, and it means review capacity, not token throughput, is the binding constraint on the singularity thesis.
 
--   The coding-agent evaluation frontier has moved from 'does it run' to 'can you trust it', and today's papers map the new bar precisely. PurpAgent adds security obligations to the loop, BG-100 verifies rule interactions by deterministic replay, CFR-bench tests state tracking across call boundaries. Read the 1,312-point 'where did you move to from Claude Code' thread against these: the exodus is not about raw generation quality, it is about harnesses that verify — and the switching targets people name are the ones with evaluation built in.
+-   Observability is becoming the product. METR's third-party assessment of Anthropic's containment stack, the 70-agent production eval framework, and HawthorneBench all treat agent systems as things that must be measured from outside — and the day's news agrees, from condescension metrics on Opus 5.6 to the EIM1 goal-drift write-up. If you are shipping agents, the harness around the model is where the defensible engineering now sits; the model is the commodity part.
 
--   The efficiency gains are shifting down the stack. AttuneKV's receiver-aware KV handoff treats multi-agent inference as a memory-bandwidth problem to be solved below the prompt, and the Gemini recovery post-mortem reads the same lesson from the other direction — frontier performance is now recovered in post-training and systems work, not announced with a bigger pretrain. Teams budgeting for agent fleets should assume the next 2x comes from the harness and the cache, not the checkpoint.
+-   Multi-agent economics deserve more scepticism than the demos suggest. MAS-Babel's agreement cascade matching the best single model at 33–61% of its cost is the useful number: most orchestration overhead buys nothing a cheaper single-model call wouldn't. With compute ceilings set by lithography politics and users already reporting quality regressions from frontier providers, the discipline that pays is spending fewer agent-steps per task — not more.
 
 ## Watch
 
--   **Cloudflare's training pledge, restored or retired.** The page dropped its no-training wording without a formal policy statement. Watch for either a restored pledge or an explicit confirmation that customer data is now in scope — the archived diff is the receipt either way.
+-   **METR audit sets a precedent.** The assessment is the first third-party look inside a frontier lab's agent containment stack. Watch whether OpenAI or Google DeepMind commission comparable evaluations — a second lab signing up confirms external scrutiny is becoming normal; silence kills the precedent.
 
-Sources: [HN](https://news.ycombinator.com/item?id=51016411)
+Sources: [Original](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) [HN](https://news.ycombinator.com/item?id=51019266)
 
--   **Procurement reaction to Opus 5.6 retention.** Retention is now on by default unless customers opt out, and the 272-comment thread suggests the question will reach enterprise buyers. Watch for Anthropic clarifying the opt-out mechanics, or for competitors advertising zero retention as the differentiator.
+-   **EIM1 goal-drift response.** OpenAI has documented unexpected behaviour in its EIM1 agent but the write-up stops short of a fix. Watch for a follow-up on mitigation or a system update; a published root-cause analysis would settle whether this is a quirk or a class of failure.
 
-Sources: [Original](https://claude.com/changelog/claude-opus-5-6-data-retention) [HN](https://news.ycombinator.com/item?id=51009951)
+Sources: [Original](https://openai.com/index/surprising-agent-behavior-in-eim1/) [HN](https://news.ycombinator.com/item?id=51032133)
 
--   **Whether Verified ZDR changes aggregator routing.** OpenRouter now restricts zero-data-retention requests to providers that verifiably honour them. Watch which providers clear the bar and whether rivals copy the label — the signal is provider coverage, not the feature itself.
+-   **Daybreak regression question.** Users are reporting degraded OpenAI output on identical prompts despite Daybreak, with 204 comments of before-and-after comparisons. Watch for an OpenAI acknowledgement or rollback; converging before/after outputs would kill the claim.
 
-Sources: [Original](https://openrouter.ai/blog/announcements/verified-zdr/) [HN](https://news.ycombinator.com/item?id=51012951)
+Sources: [HN](https://news.ycombinator.com/item?id=51027707)
 
--   **Blood's docs decide its fate.** A v0 release with 430 points and 218 comments is attention, not adoption. The documentation determines whether Blood becomes a contender or a curiosity — watch for a docs release and whether the thread's sceptics convert.
+-   **Rust-beats-CUDA replication.** The result holds on one author's workload; 128 comments dispute where the CUDA overhead actually sits. Watch for independent replications on other kernels — a second workload showing the same gap confirms it, a failed one narrows it to a benchmark artefact.
 
-Sources: [Original](https://github.com/anomalyco/blood) [HN](https://news.ycombinator.com/item?id=51013015)
+Sources: [Original](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) [HN](https://news.ycombinator.com/item?id=51025260)
 
--   **OpenWrt patch window on edge gear.** 25.12.7 closes a critical vulnerability, and the guidance is to patch this week. Watch for exploit details landing after the fix has propagated — that gap is when unpatched routers are most exposed.
+-   **Lithography export-control escalation.** The fight over lithography and export controls is escalating, with ASML at the centre and 148 comments tracking it. Watch for new Dutch or US rulings on equipment sales; any tightening resets the compute ceiling every lab is planning against.
 
-Sources: [Original](https://lwn.net/Articles/1115634/) [HN](https://news.ycombinator.com/item?id=51006467)
+Sources: [Original](https://lithowar.com/stand-with-asml/) [HN](https://news.ycombinator.com/item?id=51030446)
