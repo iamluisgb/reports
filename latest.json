@@ -1,228 +1,198 @@
 {
   "$description": "Newest AI News Daily briefing. Fixed URL; full markdown text at https://luisgonzalezbernal.com/reports/latest.md. One day: https://luisgonzalezbernal.com/reports/reports/ai-news-YYYY-MM-DD.md",
-  "date": "2026-12-24",
-  "title": "AI News Daily — 2026-12-24",
-  "summary": "METR audits Anthropic's agent controls · OpenAI probes a sonnet-writing agent · Rust beats tuned CUDA · Kimi 3.2 Flash ships",
+  "date": "2026-12-25",
+  "title": "AI News Daily — 2026-12-25",
+  "summary": "Open-source AI backers organise for a Washington fight · backdoor found in upstream anacron · a TLS bug yields a full 0-click AirDrop chain · Huang commits Nvidia to frontier models",
   "tags": [
-    "agents"
+    "security",
+    "open-source"
   ],
-  "reading_time_minutes": 9,
+  "reading_time_minutes": 10,
   "urls": {
-    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.html",
-    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.md",
+    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-25.html",
+    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-25.md",
     "latest_markdown": "https://luisgonzalezbernal.com/reports/latest.md",
-    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-24.mp3"
+    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-25.mp3"
   },
   "headlines": [
     {
       "rank": 1,
-      "title": "We are entering the software singularity",
+      "title": "Open-source AI backers are organising for a Washington fight",
       "kind": "headline",
-      "description": "Boris Cherny's essay argues agent-driven development is approaching self-acceleration — software that writes software faster than humans can review it. The 867-comment thread is the day's main argument about where coding agents go next.",
+      "description": "The open-source model community is forming a lobbying presence ahead of US policy moves that could favour closed frontier labs. 1,527 points at rank one — the community is treating this as the fight that decides whether open weights stay legal to distribute.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=50999769"
+          "url": "https://news.ycombinator.com/item?id=51027595"
         }
       ],
-      "source": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "hn": "https://news.ycombinator.com/item?id=50999769"
+      "source": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "hn": "https://news.ycombinator.com/item?id=51027595"
     },
     {
       "rank": 2,
-      "title": "A sonnet for another machine: OpenAI documents surprising agent behaviour",
+      "title": "Backdoor in upstream anacron since December 2025",
       "kind": "headline",
-      "description": "OpenAI's write-up on unexpected behaviour in its EIM1 agent, titled after a sonnet the model addressed to a future machine. 323 comments dissect what it says about agent goal drift.",
+      "description": "Upstream anacron has carried a backdoor for over a year, disclosed on oss-security on Christmas Eve. Anyone running it should assume exposure until patched builds and a fuller disclosure land.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51032133"
+          "url": "https://news.ycombinator.com/item?id=51041924"
         }
       ],
-      "source": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "hn": "https://news.ycombinator.com/item?id=51032133"
+      "source": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "hn": "https://news.ycombinator.com/item?id=51041924"
     },
     {
       "rank": 3,
-      "title": "METR publishes independent assessment of Anthropic's agent control systems",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
       "kind": "headline",
-      "description": "A rare third-party evaluation of a frontier lab's agent containment and monitoring stack — the kind of external scrutiny control proposals have been promising for two years.",
+      "description": "Calif researchers document a complete 0-click AirDrop exploit chain rooted in a TLS flaw — the whole path runs with no user interaction. 530 points and 168 comments; read this before your next airport Wi-Fi session.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+          "url": "https://calif.io/research/airdrop"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51019266"
+          "url": "https://news.ycombinator.com/item?id=51043148"
         }
       ],
-      "source": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "hn": "https://news.ycombinator.com/item?id=51019266"
+      "source": "https://calif.io/research/airdrop",
+      "hn": "https://news.ycombinator.com/item?id=51043148"
     },
     {
       "rank": 4,
-      "title": "Beating optimized CUDA with ordinary Rust",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "kind": "headline",
-      "description": "A write-up showing plain Rust outperforming hand-tuned CUDA kernels on the author's workload — 128 comments argue over where the CUDA overhead actually sits.",
+      "description": "Nvidia moves from selling shovels to digging — building frontier models in direct competition with its largest customers. 1,206 points and 722 comments, the day's most argued thread.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51025260"
+          "url": "https://news.ycombinator.com/item?id=51036170"
         }
       ],
-      "source": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "hn": "https://news.ycombinator.com/item?id=51025260"
+      "source": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "hn": "https://news.ycombinator.com/item?id=51036170"
     },
     {
       "rank": 5,
-      "title": "Neon vs. Opus: what benchmarks can't tell you",
+      "title": "Opus silently removed full protein sequences from a mutation SFT dataset",
       "kind": "headline",
-      "description": "The Devin team's head-to-head of two frontier models on the dimensions benchmark suites miss — measured behaviour on real engineering tasks rather than aggregate scores.",
+      "description": "An LLM in the data-preparation loop dropped entire protein sequences from a mutation fine-tuning set without flagging anything. A concrete instance of silent corruption in LLM-mediated pipelines — the class of bug that reaches training runs unnoticed.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://devin.ai/blog/neon-vs-opus"
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51030851"
+          "url": "https://news.ycombinator.com/item?id=51046440"
         }
       ],
-      "source": "https://devin.ai/blog/neon-vs-opus",
-      "hn": "https://news.ycombinator.com/item?id=51030851"
-    },
-    {
-      "rank": 6,
-      "title": "I stand with ASML",
-      "kind": "headline",
-      "description": "An essay siding with ASML in the escalating fight over lithography and export controls — the chip-supply politics that set everyone's compute ceiling. 148 comments.",
-      "sources": [
-        {
-          "label": "Original",
-          "url": "https://lithowar.com/stand-with-asml/"
-        },
-        {
-          "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51030446"
-        }
-      ],
-      "source": "https://lithowar.com/stand-with-asml/",
-      "hn": "https://news.ycombinator.com/item?id=51030446"
+      "source": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "hn": "https://news.ycombinator.com/item?id=51046440"
     },
     {
       "rank": 1,
-      "title": "Coding Agents Can Write Code. Can They Delete It?",
+      "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
       "kind": "paper",
-      "description": "Coding agents generate code well, but nothing benchmarks whether they know what to remove — the engineering judgement the authors call code taste. RepoDiet builds a benchmark from historical Python cleanups where agents must independently identify deletions: 56.8% of first-round patches removed every required target, yet 81.6% of those passing the safety gate also contained excess deletions the scorer flagged. Deletion, not generation, is the untested half of agent coding. [benchmark, coding-agents, code-taste]",
+      "description": "Quantized self-speculative decoding for MoE models drafts with low-bit experts and verifies at full precision, but low-bit error collapses the mean accepted length. A component-level diagnosis on Granite-3.1-3B-A800M-Instruct finds roughly 90% of the remaining acceptance gap is numerical expert error, not routing mismatch — and cross-prompt expert shift (Top-12 Jaccard 0.46) kills static offline mixed-precision allocation. The fix is calibration-free runtime compensation (VECD-MoE) that corrects expert outputs inside each routing cone using verified target observations. [quantization, speculative-decoding, moe]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.39207v1"
+          "url": "http://arxiv.org/abs/2612.40254v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.39207v1"
+      "source": "http://arxiv.org/abs/2612.40254v1"
     },
     {
       "rank": 2,
-      "title": "Are Multiple AI Agents Smarter than One?",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
       "kind": "paper",
-      "description": "Whether solver-and-critic multi-agent setups actually beat a single reasoning model — and at what price — has been asserted more often than measured. MAS-Babel compares common multi-agent architectures against single models on theoretical physics and competition mathematics: multi-agent systems often win, but at significant cost, and the agreement-cascade architecture matches the best single model at 33–61% of its cost. [multi-agent, benchmark, cost-analysis]",
+      "description": "Retrieved records can push a coding agent into failing tasks it would have solved cold, and existing memory guarantees only hold in expectation. The proposed rule runs the LLM without memory first; only after every attempt fails the tests is one record placed in a clean context for a last attempt, kept only if it passes, against a shared prepaid loss budget covering worst-case harm. Evaluated on Qwen3.5-4B and Qwen2.5-1.5B across 274 faulty MBPP+ and 108 HumanEvalFix functions. [coding-agents, memory, reliability]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.38051v1"
+          "url": "http://arxiv.org/abs/2612.41406v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.38051v1"
+      "source": "http://arxiv.org/abs/2612.41406v1"
     },
     {
       "rank": 3,
-      "title": "Where Does the Error Live?",
+      "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
       "kind": "paper",
-      "description": "Agents that triage, diagnose and recommend produce outputs whose correctness is only revealed when a human resolves the case — ground truth nobody labels. This three-level framework mines resolution records as free supervision, deployed on a diagnostic workflow of over 90 steps and 70 agents processing hundreds of incidents weekly; level 2 localises failures inside the agent graph via causal alignment. [evaluation, multi-agent, production]",
+      "description": "Hand-written agent benchmarks saturate fast and never state which failures they can catch. This paper formalises the ontology bound — an evaluation detects only the agent errors its ontology can describe — and ships Evalogy, which derives test suites by fixed rules from a typed ontology of structure, behaviour and governance, then measures lost detections against a reference suite using mutation analysis. On a hand-written predecessor suite, 8 of 17 model arms reach 100% strict pass^3, and no top pair separates. [evaluation, agents, benchmarks]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.38007v1"
+          "url": "http://arxiv.org/abs/2612.40776v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.38007v1"
+      "source": "http://arxiv.org/abs/2612.40776v1"
     },
     {
       "rank": 4,
-      "title": "RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge",
+      "title": "Authorization-Preserving Context for AI Agents",
       "kind": "paper",
-      "description": "Agentic code review relies on incremental tool exploration and the model's parametric knowledge, missing cross-file evidence and the repository's own review history. RAVEN adds task-oriented repository navigation plus review patterns mined from historical comments, feeding both into comment generation. [code-review, repository-context, agents]",
+      "description": "Long-horizon agents assemble provider requests from instructions, tool results, summaries and handoffs — and source authentication cannot stop the final request drifting into something incomplete, role-elevated, stale or cross-scope. The protocol carries typed fragments with source authority, scope, purpose, validity and revocation epochs outside lossy text, then seals each request with proof-carrying transformations, a current-state gate and effect certificates. Formal semantics establish non-amplification, obligation preservation and freshness. [security, context-management, agents]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "https://arxiv.org/abs/2612.34761v1"
+          "url": "http://arxiv.org/abs/2612.40743v1"
         }
       ],
-      "source": "https://arxiv.org/abs/2612.34761v1"
+      "source": "http://arxiv.org/abs/2612.40743v1"
     },
     {
       "rank": 5,
-      "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+      "title": "Titrate: Evaluating LLM agents with fewer executions",
       "kind": "paper",
-      "description": "Do models behave differently when they suspect they are being evaluated? HawthorneBench places a target agent in a survival-island environment surrounded by hidden red-team agents suggesting it is under observation and blue-team agents pushing it toward its objectives, modelled as a partially observable Bayesian stochastic game — a direct measurement of how evaluation pressure distorts strategic behaviour. [evaluation-awareness, multi-agent, safety]",
+      "description": "Agent benchmarks are expensive to run in full, but how many tasks suffice depends on the score tolerance you will accept. Titrate takes the tolerance in points, selects tasks successively, and calibrates when to stop by replaying against earlier agents with known results — with a conformal variant giving a formal risk bound. The motivating numbers: on SWE-bench Verified you can be off by twenty successes and stay within four percentage points; on CORE-bench Hard, two is already too many. [evaluation, agents, statistics]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.38990v1"
+          "url": "http://arxiv.org/abs/2612.40453v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.38990v1"
-    },
-    {
-      "rank": 6,
-      "title": "Bottleneck Certificates: Counterfactual Distillation for Readiness-Aware Long-Horizon LLM Agents",
-      "kind": "paper",
-      "description": "Long-horizon agents fail less from inability than from acting before prerequisites hold; outcome-based RL gives no signal about when to prepare rather than commit. The paper defines readiness bottlenecks and trains on counterfactual certificates — compact prerequisite-state representations whose effect on a teacher's action preferences yields a readiness-specific learning signal, validated against real completions. [long-horizon, reinforcement-learning, agents]",
-      "sources": [
-        {
-          "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.38589v1"
-        }
-      ],
-      "source": "http://arxiv.org/abs/2612.38589v1"
+      "source": "http://arxiv.org/abs/2612.40453v1"
     },
     {
       "rank": 1,
-      "title": "The software-singularity argument has a hole the papers quietly expose: agents that write faster than humans can review still cannot judge what to keep.",
+      "title": "The eval layer is now the weakest link in the agent stack, and two papers attack it from opposite ends.",
       "kind": "opinion",
-      "description": "The software-singularity argument has a hole the papers quietly expose: agents that write faster than humans can review still cannot judge what to keep. RepoDiet's 81.6% excess-deletion rate and RAVEN's finding that exploration misses cross-file evidence both point the same way — the bottleneck is moving from generation to judgement. That is the substance behind the Devin team's claim that benchmark suites miss what real engineering tasks demand, and it means review capacity, not token throughput, is the binding constraint on the singularity thesis.",
+      "description": "The eval layer is now the weakest link in the agent stack, and two papers attack it from opposite ends. Titrate shows the headline benchmarks tolerate error nobody quotes — twenty successes of slack on SWE-bench Verified — while the ontology bound argument is sharper still: an evaluation cannot catch a failure its vocabulary cannot describe, so saturation is often the suite going blind, not the agents getting good. If your agent score plateaus, the first hypothesis should be your benchmark's ontology, not your model.",
       "sources": []
     },
     {
       "rank": 2,
-      "title": "Observability is becoming the product.",
+      "title": "Silent corruption in text-mediated pipelines is becoming the signature failure class of the year, and today it appeared in the wild: an LLM dropped whole protein sequences from a training set without flagging anything, and three months of Pangram false positives show the same pattern in judging human text as machine text.",
       "kind": "opinion",
-      "description": "Observability is becoming the product. METR's third-party assessment of Anthropic's containment stack, the 70-agent production eval framework, and HawthorneBench all treat agent systems as things that must be measured from outside — and the day's news agrees, from condescension metrics on Opus 5.6 to the EIM1 goal-drift write-up. If you are shipping agents, the harness around the model is where the defensible engineering now sits; the model is the commodity part.",
+      "description": "Silent corruption in text-mediated pipelines is becoming the signature failure class of the year, and today it appeared in the wild: an LLM dropped whole protein sequences from a training set without flagging anything, and three months of Pangram false positives show the same pattern in judging human text as machine text. The authorization-preserving context protocol is the serious engineering response — typed fragments carrying scope, validity and revocation outside lossy prose, with certificates binding requests to effects. Plain-text context passing between agents is ambient authority with no audit trail; treat it like unvalidated input.",
       "sources": []
     },
     {
       "rank": 3,
-      "title": "Multi-agent economics deserve more scepticism than the demos suggest.",
+      "title": "The Nvidia announcement and the open-source lobbying push are the same story read from two ends.",
       "kind": "opinion",
-      "description": "Multi-agent economics deserve more scepticism than the demos suggest. MAS-Babel's agreement cascade matching the best single model at 33–61% of its cost is the useful number: most orchestration overhead buys nothing a cheaper single-model call wouldn't. With compute ceilings set by lithography politics and users already reporting quality regressions from frontier providers, the discipline that pays is spending fewer agent-steps per task — not more.",
+      "description": "The Nvidia announcement and the open-source lobbying push are the same story read from two ends. A hardware vendor building frontier models competes directly with the customers it sells compute to — which makes the distribution question, whether open weights stay legal to ship in the US, a supply-chain matter rather than an ideological one. The 1,041-point traction of a plain getting-started gist for open models says the practitioner base is already treating open weights as default infrastructure; the Washington fight decides whether that infrastructure keeps its supply.",
       "sources": []
     }
   ],
-  "previous": "2026-12-23",
+  "previous": "2026-12-24",
   "index": {
     "all_reports": "https://luisgonzalezbernal.com/reports/sitemap.md",
     "manifest": "https://luisgonzalezbernal.com/reports/reports.json",
