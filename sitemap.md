@@ -9,7 +9,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ## Latest briefing
 
-- [Open-source AI backers organise for a Washington fight](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-25.md) — 2026-12-25 · 10 min
+- [Backdoors in NixOS and anacron](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-26.md) — 2026-12-26 · 9 min
 
 ## Special reports
 
@@ -51,6 +51,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ### December 2026
 
+- [Backdoors in NixOS and anacron](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-26.md) — 2026-12-26 · 9 min
 - [Open-source AI backers organise for a Washington fight](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-25.md) — 2026-12-25 · 10 min
 - [METR audits Anthropic's agent controls](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-24.md) — 2026-12-24 · 9 min
 - [Mistral ships Discovery](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-23.md) — 2026-12-23 · 8 min
