@@ -1,7 +1,7 @@
 {
   "slug": "ai-chasm",
-  "title": "The AI Chasm: from pilots to production",
-  "thesis": "Companies do not cross the AI chasm with more pilots but by choosing one task, measuring one business number and putting it into production with an owner; this is easier in a mid-sized company than in a large one because the obstacle there is capability, not politics.",
+  "title": "The AI Chasm: from using AI to getting value from it",
+  "thesis": "The gap between using AI and getting value from it in daily operation is crossed by organisations that follow a small set of principles that studies and documented cases support.",
   "audience": "Executives and owners of mid-sized companies deciding where to put AI",
   "since": "2015-01-01",
   "per_question": 20,
@@ -11,9 +11,8 @@
   "questions": [
     {
       "id": "q1",
-      "question": "What is the 'AI chasm', and where does the concept come from (Geoffrey Moore's chasm, AIHR, J. G. Recuenco)?",
+      "question": "What is the AI chasm, the gap between using or trying AI and getting value from it in operation, and where does the term come from?",
       "queries": [
-        "AIHR Crossing the AI Chasm",
         "Geoffrey Moore crossing the chasm definition"
       ],
       "providers": [
@@ -22,7 +21,7 @@
     },
     {
       "id": "q2",
-      "question": "Which studies measure the gap, what exactly did they measure (method, sample, date), and which widely quoted figures do not hold?",
+      "question": "What do studies say about how much AI is used, how much is deployed and how much value it gives, by company size?",
       "queries": [
         "MIT NANDA GenAI Divide report",
         "McKinsey State of AI 2026",
@@ -51,7 +50,7 @@
     },
     {
       "id": "q4",
-      "question": "What do the companies that get a return do differently, and what do documented cases with before/after measurements show?",
+      "question": "Which organisations get value from AI, and how did they do it?",
       "queries": [
         "measured AI productivity field evidence",
         "C.H. Robinson AI agents results",
@@ -69,7 +68,6 @@
         "Eurostat AI use by size class 2026",
         "INE ONTSI Spain AI use by size",
         "OECD SME AI adoption",
-        "middle market AI survey",
         "Census AI diffusion by firm size"
       ],
       "providers": [

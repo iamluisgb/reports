@@ -1,0 +1,36 @@
+{
+  "relevant": true,
+  "source_type": "academic",
+  "published": null,
+  "author_or_org": "Dell'Acqua et al. / Organization Science",
+  "claims": [
+    {
+      "question": "q3",
+      "claim": "AI capabilities have an uneven 'jagged technology frontier': AI assistance improves performance on some tasks but worsens it on others, even within the same knowledge workflow and with similar difficulty.",
+      "quote": "We introduce and study the concept of a “jagged technology frontier” to describe the uneven impact of artificial intelligence (AI) capabilities, where AI assistance improves performance for some tasks but worsens it for others, even within the same knowledge workflow and with a seemingly similar level of difficulty.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "In a preregistered experiment with 758 knowledge workers, subjects using AI outperformed those not using AI on 18 realistic knowledge tasks within the AI frontier, completing 12.2% more tasks and 25.1% more quickly while delivering improved quality.",
+      "quote": "The preregistered experiment involved 758 knowledge workers. After establishing a performance baseline on similar tasks, subjects were randomly assigned to one of three conditions: no AI access, GPT-4 AI access, or GPT-4 AI access with a prompt engineering overview. For each one of a set of 18 realistic knowledge tasks within the frontier of AI capabilities ranging from creative to analytical tasks, subjects using AI outperformed those not using AI, completing 12.2% more tasks and completing them 25.1% more quickly on average while also delivering solutions of significantly improved quality.",
+      "numbers": [
+        "758",
+        "18",
+        "12.2%",
+        "25.1%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "For a complex managerial task outside the AI frontier, subjects using AI were 19% less likely to produce correct solutions than those without AI.",
+      "quote": "However, for a complex managerial task selected to be outside the frontier, subjects using AI were 19% less likely to produce correct solutions compared with those without AI, pointing to potential limitations of AI supporting knowledge workers.",
+      "numbers": [
+        "19%"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838"
+}

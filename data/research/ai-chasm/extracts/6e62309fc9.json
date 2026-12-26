@@ -1,0 +1,63 @@
+{
+  "relevant": true,
+  "source_type": "academic",
+  "published": "2026-01-23",
+  "author_or_org": "Iñaki Aldasoro, Leonardo Gambacorta, Rozalia Pal, Debora Revoltella, Christoph Weiss and Marcin Wolski — Bank for International Settlements (BIS Working Paper 1325)",
+  "claims": [
+    {
+      "question": "q2",
+      "claim": "The study finds that AI adoption raises labour productivity in the short run by 4% on average, driven by capital deepening rather than job displacement.",
+      "quote": "AI adoption increases labour productivity in the short run by 4% on average, driven by capital deepening rather than job displacement.",
+      "numbers": [
+        "4%"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The productivity benefits of AI adoption are unevenly distributed and are largest in medium and large firms, not small ones.",
+      "quote": "However, benefits are unevenly distributed, with medium and large firms experiencing the largest gains.",
+      "numbers": []
+    },
+    {
+      "question": "q2",
+      "claim": "Workers in AI-adopting firms receive higher wages while firm-level employment levels are unchanged in the short term.",
+      "quote": "Workers in AI-adopting firms benefit from higher wages, while employment levels remain unchanged in the short term.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "Complementary investments in software, data and workforce training are described as supporting the productivity gains from AI adoption.",
+      "quote": "Complementarity with investments in software, data and workforce training can support the productivity-enhancing benefits of AI.",
+      "numbers": []
+    },
+    {
+      "question": "q5",
+      "claim": "The authors conclude that smaller firms need targeted policy support so that AI growth is inclusive.",
+      "quote": "These findings highlight the need for targeted policies to support smaller firms and ensure inclusive growth.",
+      "numbers": []
+    },
+    {
+      "question": "q2",
+      "claim": "The evidence is based on matched EIBIS-ORBIS data covering more than 12,000 non-financial firms in the EU and US, using US peers' AI adoption rates as an instrument for EU firms.",
+      "quote": "Using matched EIBIS-ORBIS data on more than 12,000 non-financial firms in the European Union (EU) and United States (US), we instrument the adoption of AI by EU firms by assigning the adoption rates of US peers to isolate exogenous technological exposure.",
+      "numbers": [
+        "12,000"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "Productivity gains arise from capital deepening, and the study finds no adverse effect on firm-level employment.",
+      "quote": "Productivity gains are due to capital deepening, as we find no adverse effects on firm-level employment.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "The paper explicitly analyses how AI adoption interacts with firm size, financial conditions and complementary investments to explain why productivity gains are unevenly distributed across firms.",
+      "quote": "By leveraging this approach, our research identifies how AI adoption interacts with firm size, financial conditions and complementary investments, offering new insights into the mechanisms driving productivity gains and their uneven distribution across firms.",
+      "numbers": []
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://www.bis.org/publ/work1325.pdf"
+}

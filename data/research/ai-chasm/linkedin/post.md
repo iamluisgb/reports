@@ -3,60 +3,101 @@
 ## Slide 1 — Special report · December 2026
 **Crossing the AI Chasm**
 
-Why AI pilots stall before daily operation, and which statistics to stop quoting. 37 sources.
+What studies say about the gap between using AI and getting value from it. 35 sources.
 
 __
 
-## Slide 2 — Finding 1
-**“95% of AI pilots fail”?**
+## Slide 2 — What it is
+**Using AI is not gaining from it**
 
-The MIT NANDA exhibit for custom tools: 20% piloted, 5% implemented. Read as shares of organisations, that is 1 pilot in 4. Weak, but not 1 in 20.
+On one side, people try tools, run pilots and save some time.
 
-_MIT Project NANDA, preliminary report, 2025_
+On the other, AI is part of how the operation runs, and a business number moves.
 
-## Slide 3 — Finding 2
-**Use is wide. Profit impact is not.**
+_The term comes from Geoffrey Moore_
 
-Nearly 9 in 10 use AI regularly. 37% attribute any EBIT impact to it. About 6% attribute 5% of EBIT or more, and call the value significant.
+## Slide 3 — How much it is used
+**Size still matters**
 
-_McKinsey, The state of AI 2026 · 1,719 respondents_
+Enterprises using AI in 2026, by persons employed:
 
-## Slide 4 — Finding 3
-**The work has to change**
+European Union
+10–49: 28.8%
+50–249: 46.4%
+250 or more: 70.8%
 
-Nearly three-quarters of high performers redesign workflows. One-quarter of the rest do. A correlation, from a group of 92.
+Spain
+10–49: 28.6%
+50–249: 48.9%
+250 or more: 74.4%
 
-_McKinsey, The state of AI 2026_
+_Eurostat, isoc_e_aits, 2026_
 
-## Slide 5 — Finding 4
-**Knowing where to start matters**
+## Slide 4 — How much value
+**Wide use, uneven results**
 
-515 startups. Those shown how others reorganised found 44% more use cases and earned 1.9x more revenue.
+Nearly nine in ten report regular AI use. 37% attribute at least some EBIT impact to it.
 
-_Kim, Kim and Koning, field experiment, 2026_
+A study of more than 12,000 EU and US firms: AI adoption raised labour productivity by 4% on average.
 
-## Slide 6 — Finding 5
-**Mid-sized firms are behind**
+_McKinsey, May–June 2026 · BIS and EIB, 2026_
 
-EU enterprises using AI in 2026: 46.4% with 50 to 249 people, 70.8% with 250 or more. Spain: 48.9% and 74.4%.
+## Slide 5 — Why it is hard
+**Where the work stalls**
 
-_Eurostat, isoc_e_aits_
+Finding where AI fits.
+Uneven capability from task to task.
+Adding a tool without changing the process.
+Unclear problem, value and owner.
+Data that is not ready.
+Oversight and trust.
 
-## Slide 7 — What I would do
-**One task, in production**
+_Evidence and samples in the report_
 
-1. Explore widely, ship one task.
-2. Record value and quality before changing anything.
-3. Name an owner in the business.
-4. A person approves, and it is recorded.
-5. Set the stop rule before you start.
+## Slide 6 — Who has crossed
+**Value in operation**
+
+DBS: about SGD 1 billion of value from data analytics and AI in 2025.
+
+C.H. Robinson: shipments per person per day up more than 65% since the end of 2022.
+
+5,172 support agents: 15% more issues resolved per hour.
+
+_Company figures are self-reported · third is a study_
+
+## Slide 7 — Principles · 1 to 4
+**Find, choose, measure**
+
+1. Search widely before you build.
+2. Then focus, and test each task.
+3. Redesign the process.
+4. Measure value, and decide when to stop.
+
+_Each one is backed by studies or cases_
+
+## Slide 8 — Principles · 5 to 7
+**Own it, and keep people in**
+
+5. Give it an owner with authority.
+6. Invest in data and people with the tool.
+7. Keep a person responsible, and make adoption worth it.
+
+_Mostly correlations and single cases_
+
+## Slide 9 — What I would do
+**Start with one task**
+
+Search for a week. Choose one task with volume and an owner.
+Record value and quality before any change.
+Redesign the step, not just the screen.
+Set the stop rule before you start.
 
 _Luis González_
 
-## Slide 8 — Read the report
-**Figures, sources and limits**
+## Slide 10 — Read the report
+**Sources and limits**
 
-Every cited figure was checked against its source. The evidence pack is public.
+Figures with their sample and date, cases, and seven principles.
 
 Link in the first comment.
 
@@ -64,7 +105,13 @@ _@iamluisgb_
 
 ## Post
 
-Most AI failure statistics do not say what people quote them for. I read 37 sources on the gap between AI pilots and daily operation. What holds, what does not, and what I would do.
+Many organisations use AI. Far fewer get a clear business result from it. That gap is the AI chasm.
+
+I put together an introduction to what is known today: how much AI is used by company size (with EU and Spain data), why crossing is hard, who has done it, and seven principles that come out of the studies and cases.
+
+35 sources, each figure with its origin.
+
+Which of the seven is hardest where you work?
 
 ## First comment
 
