@@ -1,8 +1,8 @@
 {
   "plan": {
     "slug": "ai-chasm",
-    "title": "The AI Chasm: from pilots to production",
-    "thesis": "Companies do not cross the AI chasm with more pilots but by choosing one task, measuring one business number and putting it into production with an owner; this is easier in a mid-sized company than in a large one because the obstacle there is capability, not politics.",
+    "title": "The AI Chasm: from using AI to getting value from it",
+    "thesis": "The gap between using AI and getting value from it in daily operation is crossed by organisations that follow a small set of principles that studies and documented cases support.",
     "audience": "Executives and owners of mid-sized companies deciding where to put AI",
     "since": "2015-01-01",
     "per_question": 20,
@@ -12,9 +12,8 @@
     "questions": [
       {
         "id": "q1",
-        "question": "What is the 'AI chasm', and where does the concept come from (Geoffrey Moore's chasm, AIHR, J. G. Recuenco)?",
+        "question": "What is the AI chasm, the gap between using or trying AI and getting value from it in operation, and where does the term come from?",
         "queries": [
-          "AIHR Crossing the AI Chasm",
           "Geoffrey Moore crossing the chasm definition"
         ],
         "providers": [
@@ -23,7 +22,7 @@
       },
       {
         "id": "q2",
-        "question": "Which studies measure the gap, what exactly did they measure (method, sample, date), and which widely quoted figures do not hold?",
+        "question": "What do studies say about how much AI is used, how much is deployed and how much value it gives, by company size?",
         "queries": [
           "MIT NANDA GenAI Divide report",
           "McKinsey State of AI 2026",
@@ -52,7 +51,7 @@
       },
       {
         "id": "q4",
-        "question": "What do the companies that get a return do differently, and what do documented cases with before/after measurements show?",
+        "question": "Which organisations get value from AI, and how did they do it?",
         "queries": [
           "measured AI productivity field evidence",
           "C.H. Robinson AI agents results",
@@ -70,7 +69,6 @@
           "Eurostat AI use by size class 2026",
           "INE ONTSI Spain AI use by size",
           "OECD SME AI adoption",
-          "middle market AI survey",
           "Census AI diffusion by firm size"
         ],
         "providers": [
@@ -84,10 +82,10 @@
     "searched": 38,
     "candidates": 38,
     "web_search": true,
-    "read": 39,
-    "sources_with_evidence": 37,
-    "claims": 244,
-    "quotes_dropped_as_unverified": 10
+    "read": 35,
+    "sources_with_evidence": 35,
+    "claims": 230,
+    "quotes_dropped_as_unverified": 5
   },
   "sources": [
     {
@@ -143,7 +141,7 @@
             "Eighty-four percent"
           ],
           "corroborated_by": [
-            5
+            7
           ],
           "id": "S1.4"
         },
@@ -167,7 +165,7 @@
             "50"
           ],
           "corroborated_by": [
-            5
+            7
           ],
           "id": "S1.6"
         },
@@ -190,7 +188,7 @@
             "$499 million"
           ],
           "corroborated_by": [
-            5
+            7
           ],
           "id": "S1.8"
         }
@@ -390,6 +388,89 @@
       "n": 3
     },
     {
+      "id": "6e62309fc9",
+      "url": "https://www.bis.org/publ/work1325.pdf",
+      "title": "AI adoption, productivity and employment: evidence from European firms — BIS Working Paper 1325",
+      "provider": "tinyfish",
+      "discussion": null,
+      "type": "academic",
+      "published": "2026-01-23",
+      "org": "Iñaki Aldasoro, Leonardo Gambacorta, Rozalia Pal, Debora Revoltella, Christoph Weiss and Marcin Wolski — Bank for International Settlements (BIS Working Paper 1325)",
+      "quality": 1.0,
+      "claims": [
+        {
+          "question": "q2",
+          "claim": "The study finds that AI adoption raises labour productivity in the short run by 4% on average, driven by capital deepening rather than job displacement.",
+          "quote": "AI adoption increases labour productivity in the short run by 4% on average, driven by capital deepening rather than job displacement.",
+          "numbers": [
+            "4%"
+          ],
+          "corroborated_by": [],
+          "id": "S4.1"
+        },
+        {
+          "question": "q2",
+          "claim": "The productivity benefits of AI adoption are unevenly distributed and are largest in medium and large firms, not small ones.",
+          "quote": "However, benefits are unevenly distributed, with medium and large firms experiencing the largest gains.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S4.2"
+        },
+        {
+          "question": "q2",
+          "claim": "Workers in AI-adopting firms receive higher wages while firm-level employment levels are unchanged in the short term.",
+          "quote": "Workers in AI-adopting firms benefit from higher wages, while employment levels remain unchanged in the short term.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S4.3"
+        },
+        {
+          "question": "q3",
+          "claim": "Complementary investments in software, data and workforce training are described as supporting the productivity gains from AI adoption.",
+          "quote": "Complementarity with investments in software, data and workforce training can support the productivity-enhancing benefits of AI.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S4.4"
+        },
+        {
+          "question": "q5",
+          "claim": "The authors conclude that smaller firms need targeted policy support so that AI growth is inclusive.",
+          "quote": "These findings highlight the need for targeted policies to support smaller firms and ensure inclusive growth.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S4.5"
+        },
+        {
+          "question": "q2",
+          "claim": "The evidence is based on matched EIBIS-ORBIS data covering more than 12,000 non-financial firms in the EU and US, using US peers' AI adoption rates as an instrument for EU firms.",
+          "quote": "Using matched EIBIS-ORBIS data on more than 12,000 non-financial firms in the European Union (EU) and United States (US), we instrument the adoption of AI by EU firms by assigning the adoption rates of US peers to isolate exogenous technological exposure.",
+          "numbers": [
+            "12,000"
+          ],
+          "corroborated_by": [],
+          "id": "S4.6"
+        },
+        {
+          "question": "q2",
+          "claim": "Productivity gains arise from capital deepening, and the study finds no adverse effect on firm-level employment.",
+          "quote": "Productivity gains are due to capital deepening, as we find no adverse effects on firm-level employment.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S4.7"
+        },
+        {
+          "question": "q3",
+          "claim": "The paper explicitly analyses how AI adoption interacts with firm size, financial conditions and complementary investments to explain why productivity gains are unevenly distributed across firms.",
+          "quote": "By leveraging this approach, our research identifies how AI adoption interacts with firm size, financial conditions and complementary investments, offering new insights into the mechanisms driving productivity gains and their uneven distribution across firms.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S4.8"
+        }
+      ],
+      "dropped": 0,
+      "n": 4
+    },
+    {
       "id": "e21f2d8bb8",
       "url": "https://cdn.publicsectornetwork.com/insight/pdfs/MIT_The_GenAI_Divide_-_The_State_of_AI_in_Business_2025_bb97ee.pdf",
       "title": "The GenAI Divide: State of AI in Business 2025 — MIT Project NANDA (preliminary; public copy)",
@@ -410,7 +491,7 @@
             "5%"
           ],
           "corroborated_by": [],
-          "id": "S4.1"
+          "id": "S5.1"
         },
         {
           "question": "q2",
@@ -424,7 +505,7 @@
             "four"
           ],
           "corroborated_by": [],
-          "id": "S4.2"
+          "id": "S5.2"
         },
         {
           "question": "q2",
@@ -432,7 +513,7 @@
           "quote": "Research Limitations: These figures are directionally accurate based on individual interviews rather than official company reporting. Sample sizes vary by category, and success definitions may differ across organizations.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S4.3"
+          "id": "S5.3"
         },
         {
           "question": "q3",
@@ -440,7 +521,7 @@
           "quote": "The core barrier to scaling is not infrastructure, regulation, or talent. It is learning. Most GenAI systems do not retain feedback, adapt to context, or improve over time.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S4.4"
+          "id": "S5.4"
         },
         {
           "question": "q4",
@@ -451,7 +532,7 @@
             "~33%"
           ],
           "corroborated_by": [],
-          "id": "S4.5"
+          "id": "S5.5"
         },
         {
           "question": "q4",
@@ -459,7 +540,7 @@
           "quote": "Organizations that successfully cross the GenAI Divide do three things differently: they buy rather than build, empower line managers rather than central labs, and select tools that integrate deeply while adapting over time.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S4.6"
+          "id": "S5.6"
         },
         {
           "question": "q4",
@@ -469,7 +550,7 @@
             "$2-10M"
           ],
           "corroborated_by": [],
-          "id": "S4.7"
+          "id": "S5.7"
         },
         {
           "question": "q5",
@@ -481,11 +562,108 @@
             "nine months"
           ],
           "corroborated_by": [],
-          "id": "S4.8"
+          "id": "S5.8"
         }
       ],
       "dropped": 0,
-      "n": 4
+      "n": 5
+    },
+    {
+      "id": "f6cb1644df",
+      "url": "https://www.dbs.com/annualreports/2025/cio-statement.html",
+      "title": "DBS Annual Report 2025: CIO statement",
+      "provider": "tinyfish",
+      "discussion": null,
+      "type": "primary",
+      "published": "2026-03",
+      "org": "Eugene Huang, Chief Information Officer, DBS Group Holdings (DBS Annual Report 2025)",
+      "quality": 1.0,
+      "claims": [
+        {
+          "question": "q4",
+          "claim": "DBS implemented over 2,000 AI models across more than 430 use cases, and its data analytics and AI/ML initiatives delivered economic value of about SGD 1 billion in 2025.",
+          "quote": "We enabled the implementation of over 2,000 AI models across more than 430 use cases. In 2025, our data analytics and AI/ ML initiatives delivered economic value of approximately SGD 1 billion.",
+          "numbers": [
+            "2,000",
+            "430",
+            "2025",
+            "1 billion"
+          ],
+          "corroborated_by": [
+            22
+          ],
+          "id": "S6.1"
+        },
+        {
+          "question": "q4",
+          "claim": "DBS's enterprise data and analytics platform ADA cut code deployment time by 25% and reduced model deployment cycles to seven to 10 weeks.",
+          "quote": "Our enterprise data and analytics platform, ADA, continued to deliver secure, governed and scalable data utility, with code deployment time cut by 25% and model deployment cycles reduced to between seven and 10 weeks.",
+          "numbers": [
+            "25%",
+            "seven and 10 weeks"
+          ],
+          "corroborated_by": [],
+          "id": "S6.2"
+        },
+        {
+          "question": "q4",
+          "claim": "DBS introduced a Gen AI framework setting standards for reusable components, governance guardrails, workflow capabilities and prompt engineering so teams could design, deploy and scale Gen AI applications responsibly.",
+          "quote": "We also introduced a Gen AI framework which provided standards for reusable components, governance guardrails, workflow capabilities and prompt engineering. This enabled teams to design, deploy and scale Gen AI applications responsibly, unlocking tangible business outcomes.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S6.3"
+        },
+        {
+          "question": "q4",
+          "claim": "DBS launched an AI upskilling curriculum in 2025 for developers and project managers, covering technical skills, AI, change management and soft skills, including role-based prompt engineering and workflow automation training.",
+          "quote": "To prepare our workforce for the AI era, we launched an AI upskilling curriculum for developers and project managers in 2025.",
+          "numbers": [
+            "2025"
+          ],
+          "corroborated_by": [],
+          "id": "S6.4"
+        },
+        {
+          "question": "q4",
+          "claim": "Most of DBS's production deployments through its CI/CD pipeline and over 85% of regression testing are automated.",
+          "quote": "Today, most production deployments put through our Continuous Integration and Continuous Delivery/ Deployment pipeline, as well as over 85% of regression testing are automated.",
+          "numbers": [
+            "85%"
+          ],
+          "corroborated_by": [],
+          "id": "S6.5"
+        },
+        {
+          "question": "q4",
+          "claim": "Over 90% of DBS employees were confident that the automation toolset alleviates workload and allows focus on higher-value tasks such as customer solutioning.",
+          "quote": "This led to strong adoption of our automation toolset, with over 90% of employees confident that these tools alleviate workload and enable focus on higher-value tasks such as customer solutioning.",
+          "numbers": [
+            "90%"
+          ],
+          "corroborated_by": [],
+          "id": "S6.6"
+        },
+        {
+          "question": "q3",
+          "claim": "DBS addressed staff adoption of automation during the delivery-lifecycle rollout through targeted change communications such as e-newsletters and technology talks.",
+          "quote": "As we embedded automation across the delivery lifecycle, we engaged our workforce through targeted change communications, including e-newsletters and technology talks.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S6.7"
+        },
+        {
+          "question": "q4",
+          "claim": "DBS anchored its three-year Tech Future Town technology plan on a R.I.S.E. framework of Resiliency, Innovation, Security and Efficiency, with architecture principles at its core.",
+          "quote": "At the beginning of the year, we launched our Tech Future Town blueprint, a three-year plan to build future-ready technology capabilities to drive faster recovery, fortify security and optimise resource allocation. Our approach is anchored on our R.I.S.E. framework – Resiliency, Innovation, Security and Efficiency – with architecture principles at its core.",
+          "numbers": [
+            "three-year"
+          ],
+          "corroborated_by": [],
+          "id": "S6.8"
+        }
+      ],
+      "dropped": 0,
+      "n": 6
     },
     {
       "id": "6772195053",
@@ -507,7 +685,7 @@
             "50"
           ],
           "corroborated_by": [],
-          "id": "S5.1"
+          "id": "S7.1"
         },
         {
           "question": "q2",
@@ -518,7 +696,7 @@
             "twice"
           ],
           "corroborated_by": [],
-          "id": "S5.2"
+          "id": "S7.2"
         },
         {
           "question": "q2",
@@ -528,7 +706,7 @@
             "14 percent"
           ],
           "corroborated_by": [],
-          "id": "S5.3"
+          "id": "S7.3"
         },
         {
           "question": "q5",
@@ -538,11 +716,11 @@
             "58 percent"
           ],
           "corroborated_by": [],
-          "id": "S5.4"
+          "id": "S7.4"
         }
       ],
       "dropped": 1,
-      "n": 5
+      "n": 7
     },
     {
       "id": "68df652e36",
@@ -561,7 +739,7 @@
           "quote": "Concerns about how workers are perceived can deter effective collaboration with artificial intelligence (AI).",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S6.1"
+          "id": "S8.1"
         },
         {
           "question": "q3",
@@ -571,7 +749,7 @@
             "450"
           ],
           "corroborated_by": [],
-          "id": "S6.2"
+          "id": "S8.2"
         },
         {
           "question": "q3",
@@ -579,7 +757,7 @@
           "quote": "Workers were incentivized by the prospect of a contract extension based on an HR evaluator's feedback.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S6.3"
+          "id": "S8.3"
         },
         {
           "question": "q3",
@@ -587,7 +765,7 @@
           "quote": "I find that workers adopt AI recommendations at lower rates when their reliance on AI is visible to the evaluator, resulting in a measurable decline in task performance.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S6.4"
+          "id": "S8.4"
         },
         {
           "question": "q3",
@@ -595,7 +773,7 @@
           "quote": "The effects are present despite a conservative design in which workers know that the evaluator is explicitly instructed to assess expected accuracy on the same AI-assisted task.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S6.5"
+          "id": "S8.5"
         },
         {
           "question": "q3",
@@ -603,7 +781,7 @@
           "quote": "This reduction in AI reliance persists even when the evaluator is reassured about workers' strong performance history on the platform, underscoring how difficult these concerns are to alleviate.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S6.6"
+          "id": "S8.6"
         },
         {
           "question": "q3",
@@ -611,11 +789,11 @@
           "quote": "Leveraging the platform's public feedback feature, I introduce a novel incentive-compatible elicitation method showing that workers fear heavy reliance on AI signals a lack of confidence in their own judgment, a trait they view as essential when collaborating with AI.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S6.7"
+          "id": "S8.7"
         }
       ],
       "dropped": 0,
-      "n": 6
+      "n": 8
     },
     {
       "id": "af82f054f5",
@@ -639,7 +817,7 @@
             "97"
           ],
           "corroborated_by": [],
-          "id": "S7.1"
+          "id": "S9.1"
         },
         {
           "question": "q2",
@@ -651,7 +829,7 @@
             "6 percent"
           ],
           "corroborated_by": [],
-          "id": "S7.2"
+          "id": "S9.2"
         },
         {
           "question": "q2",
@@ -662,7 +840,7 @@
             "50 percent"
           ],
           "corroborated_by": [],
-          "id": "S7.3"
+          "id": "S9.3"
         },
         {
           "question": "q5",
@@ -674,7 +852,7 @@
             "22 percent"
           ],
           "corroborated_by": [],
-          "id": "S7.4"
+          "id": "S9.4"
         },
         {
           "question": "q4",
@@ -686,7 +864,7 @@
             "one-quarter"
           ],
           "corroborated_by": [],
-          "id": "S7.5"
+          "id": "S9.5"
         },
         {
           "question": "q4",
@@ -696,7 +874,7 @@
             "twice"
           ],
           "corroborated_by": [],
-          "id": "S7.6"
+          "id": "S9.6"
         },
         {
           "question": "q3",
@@ -704,11 +882,11 @@
           "quote": "The ongoing challenge—for all organizations, not just high performers—is to avoid simply accumulating tools or pilots and instead to build a repeatable capability to transform these efforts into new ways of working.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S7.7"
+          "id": "S9.7"
         }
       ],
       "dropped": 1,
-      "n": 7
+      "n": 9
     },
     {
       "id": "01fbd2394d",
@@ -730,7 +908,7 @@
             "2026"
           ],
           "corroborated_by": [],
-          "id": "S8.1"
+          "id": "S10.1"
         },
         {
           "question": "q2",
@@ -743,7 +921,7 @@
             "$300 billion"
           ],
           "corroborated_by": [],
-          "id": "S8.2"
+          "id": "S10.2"
         },
         {
           "question": "q2",
@@ -754,7 +932,7 @@
             "50%"
           ],
           "corroborated_by": [],
-          "id": "S8.3"
+          "id": "S10.3"
         },
         {
           "question": "q3",
@@ -767,7 +945,7 @@
             "2026"
           ],
           "corroborated_by": [],
-          "id": "S8.4"
+          "id": "S10.4"
         },
         {
           "question": "q4",
@@ -779,7 +957,7 @@
             "40%"
           ],
           "corroborated_by": [],
-          "id": "S8.5"
+          "id": "S10.5"
         },
         {
           "question": "q4",
@@ -792,11 +970,11 @@
             "3"
           ],
           "corroborated_by": [],
-          "id": "S8.6"
+          "id": "S10.6"
         }
       ],
       "dropped": 0,
-      "n": 8
+      "n": 10
     },
     {
       "id": "4dd2ab6c54",
@@ -815,7 +993,7 @@
           "quote": "AI can deliver productivity gains on individual tasks, yet evidence on whether these gains aggregate to firm performance remains limited. We study a central friction in AI adoption, which we call the mapping problem: discovering where and how AI creates value within a firm's production process.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S9.1"
+          "id": "S11.1"
         },
         {
           "question": "q2",
@@ -825,7 +1003,7 @@
             "515"
           ],
           "corroborated_by": [],
-          "id": "S9.2"
+          "id": "S11.2"
         },
         {
           "question": "q4",
@@ -835,7 +1013,7 @@
             "44%"
           ],
           "corroborated_by": [],
-          "id": "S9.3"
+          "id": "S11.3"
         },
         {
           "question": "q4",
@@ -847,7 +1025,7 @@
             "1.9x"
           ],
           "corroborated_by": [],
-          "id": "S9.4"
+          "id": "S11.4"
         },
         {
           "question": "q4",
@@ -857,7 +1035,7 @@
             "90th percentile"
           ],
           "corroborated_by": [],
-          "id": "S9.5"
+          "id": "S11.5"
         },
         {
           "question": "q4",
@@ -867,11 +1045,11 @@
             "39.5%"
           ],
           "corroborated_by": [],
-          "id": "S9.6"
+          "id": "S11.6"
         }
       ],
       "dropped": 0,
-      "n": 9
+      "n": 11
     },
     {
       "id": "3fc81c6256",
@@ -890,7 +1068,7 @@
           "quote": "After surveying employers and employees, they strongly suspected that a misalignment of payment incentives was at play, particularly among rexine cutters and printers, who traditionally were paid by the number of pieces they produce and who feared the slightly more time-consuming new technology might reduce their earnings.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S10.1"
+          "id": "S12.1"
         },
         {
           "question": "q3",
@@ -898,7 +1076,7 @@
           "quote": "In follow-up surveys, the researchers found evidence suggesting that technology diffusion was slowed not only by workers' resistance, but also by employers' concerns about disrupting the explicit or implicit payment contracts already in place. Lack of knowledge about alternative payment systems also appears to have played a role in managers being hesitant to make changes.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S10.2"
+          "id": "S12.2"
         },
         {
           "question": "q4",
@@ -911,7 +1089,7 @@
             "only one"
           ],
           "corroborated_by": [],
-          "id": "S10.3"
+          "id": "S12.3"
         },
         {
           "question": "q4",
@@ -919,7 +1097,7 @@
           "quote": "It seems likely that in order for technology adoption to be successful, employees need to have an expectation that they will share in the gains from adoption,",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S10.4"
+          "id": "S12.4"
         },
         {
           "question": "q4",
@@ -927,11 +1105,11 @@
           "quote": "Though the sample size was small, the researchers were able to conclude that modest pay changes–small in comparison to the cost savings generated by the technology–had a significant impact on adoption and produced significant production benefits.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S10.5"
+          "id": "S12.5"
         }
       ],
       "dropped": 1,
-      "n": 10
+      "n": 12
     },
     {
       "id": "aa45379979",
@@ -953,7 +1131,7 @@
             "15\\%"
           ],
           "corroborated_by": [],
-          "id": "S11.1"
+          "id": "S13.1"
         },
         {
           "question": "q4",
@@ -961,7 +1139,7 @@
           "quote": "Less experienced and lower-skilled workers improve both the speed and quality of their output while the most experienced and highest-skilled workers see small gains in speed and small declines in quality.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S11.2"
+          "id": "S13.2"
         },
         {
           "question": "q4",
@@ -969,7 +1147,7 @@
           "quote": "We also find evidence that AI assistance facilitates worker learning and improves English fluency, particularly among international agents.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S11.3"
+          "id": "S13.3"
         },
         {
           "question": "q4",
@@ -977,7 +1155,7 @@
           "quote": "While AI systems improve with more training data, we find that the gains from AI adoption are largest for relatively rare problems, where human agents have less baseline training and experience.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S11.4"
+          "id": "S13.4"
         },
         {
           "question": "q4",
@@ -985,11 +1163,11 @@
           "quote": "Finally, we provide evidence that AI assistance improves the experience of work along two key dimensions: customers are more polite and less likely to ask to speak to a manager.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S11.5"
+          "id": "S13.5"
         }
       ],
       "dropped": 0,
-      "n": 11
+      "n": 13
     },
     {
       "id": "e33857aa59",
@@ -1008,7 +1186,7 @@
           "quote": "Crossing the Chasm addresses the market development challenges start-ups selling disruptive innovations face as they transition from early adopters to pragmatist mainstream customers.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S12.1"
+          "id": "S14.1"
         },
         {
           "question": "q1",
@@ -1016,7 +1194,7 @@
           "quote": "Whereas early adopters buy into the vision of the entrepreneur and are willing to lean in to make it a reality, pragmatists want to see it proven out first, specifically in use cases that they themselves have and with customers they know and can reference.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S12.2"
+          "id": "S14.2"
         },
         {
           "question": "q1",
@@ -1024,7 +1202,7 @@
           "quote": "This calls for a whole new market development playbook, shifting from evangelistic marketing aimed at the technology-savvy to a segment-focused go-to-market approach that targets a single, highly challenging use case in a single industry and just nails it.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S12.3"
+          "id": "S14.3"
         },
         {
           "question": "q1",
@@ -1032,11 +1210,57 @@
           "quote": "CTC teaches practical proven methods for selecting the target market segment, identifying the compelling reason to buy, building out the whole product, recruiting the right partners and allies, aligning marketing and sales, and positioning the company versus the incumbent competition to be the clear leader in its chosen niche.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S12.4"
+          "id": "S14.4"
         }
       ],
       "dropped": 0,
-      "n": 12
+      "n": 14
+    },
+    {
+      "id": "11d06da3fe",
+      "url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838",
+      "title": "Navigating the Jagged Technological Frontier — Dell'Acqua et al., Organization Science",
+      "provider": "tinyfish",
+      "discussion": null,
+      "type": "academic",
+      "published": "2023-09",
+      "org": "Dell'Acqua et al. / Organization Science",
+      "quality": 1.0,
+      "claims": [
+        {
+          "question": "q3",
+          "claim": "AI capabilities have an uneven 'jagged technology frontier': AI assistance improves performance on some tasks but worsens it on others, even within the same knowledge workflow and with similar difficulty.",
+          "quote": "We introduce and study the concept of a “jagged technology frontier” to describe the uneven impact of artificial intelligence (AI) capabilities, where AI assistance improves performance for some tasks but worsens it for others, even within the same knowledge workflow and with a seemingly similar level of difficulty.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S15.1"
+        },
+        {
+          "question": "q4",
+          "claim": "In a preregistered experiment with 758 knowledge workers, subjects using AI outperformed those not using AI on 18 realistic knowledge tasks within the AI frontier, completing 12.2% more tasks and 25.1% more quickly while delivering improved quality.",
+          "quote": "The preregistered experiment involved 758 knowledge workers. After establishing a performance baseline on similar tasks, subjects were randomly assigned to one of three conditions: no AI access, GPT-4 AI access, or GPT-4 AI access with a prompt engineering overview. For each one of a set of 18 realistic knowledge tasks within the frontier of AI capabilities ranging from creative to analytical tasks, subjects using AI outperformed those not using AI, completing 12.2% more tasks and completing them 25.1% more quickly on average while also delivering solutions of significantly improved quality.",
+          "numbers": [
+            "758",
+            "18",
+            "12.2%",
+            "25.1%"
+          ],
+          "corroborated_by": [],
+          "id": "S15.2"
+        },
+        {
+          "question": "q3",
+          "claim": "For a complex managerial task outside the AI frontier, subjects using AI were 19% less likely to produce correct solutions than those without AI.",
+          "quote": "However, for a complex managerial task selected to be outside the frontier, subjects using AI were 19% less likely to produce correct solutions compared with those without AI, pointing to potential limitations of AI supporting knowledge workers.",
+          "numbers": [
+            "19%"
+          ],
+          "corroborated_by": [],
+          "id": "S15.3"
+        }
+      ],
+      "dropped": 0,
+      "n": 15
     },
     {
       "id": "14bebe68e3",
@@ -1063,7 +1287,7 @@
             "11.9%"
           ],
           "corroborated_by": [],
-          "id": "S13.1"
+          "id": "S16.1"
         },
         {
           "question": "q2",
@@ -1077,7 +1301,7 @@
             "14%"
           ],
           "corroborated_by": [],
-          "id": "S13.2"
+          "id": "S16.2"
         },
         {
           "question": "q2",
@@ -1088,7 +1312,7 @@
             "2024"
           ],
           "corroborated_by": [],
-          "id": "S13.3"
+          "id": "S16.3"
         },
         {
           "question": "q3",
@@ -1098,7 +1322,7 @@
             "29%"
           ],
           "corroborated_by": [],
-          "id": "S13.4"
+          "id": "S16.4"
         },
         {
           "question": "q3",
@@ -1108,7 +1332,7 @@
             "50%"
           ],
           "corroborated_by": [],
-          "id": "S13.5"
+          "id": "S16.5"
         },
         {
           "question": "q3",
@@ -1116,7 +1340,7 @@
           "quote": "For small firms – especially those in the manufacturing sector – adoption obstacles include difficulty finding vendors of AI solutions tailored to their needs, lack of quality data and digital readiness, and the challenges of creating new business models (OECD/BCG/INSEAD, 2025 [25] ).",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S13.6"
+          "id": "S16.6"
         },
         {
           "question": "q4",
@@ -1127,7 +1351,7 @@
             "15%"
           ],
           "corroborated_by": [],
-          "id": "S13.7"
+          "id": "S16.7"
         },
         {
           "question": "q4",
@@ -1135,11 +1359,11 @@
           "quote": "Once accounting for these factors, the productivity advantages of AI users tend to relevantly shrink (see for instance Acemoglu et al. (2022) for evidence focusing on the United States, and OECD work by Calvino and Fontanelli (2023 [10] ) or Calvino, Costa and Haerle (forthcoming [17] ) for cross-country evidence).",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S13.8"
+          "id": "S16.8"
         }
       ],
       "dropped": 0,
-      "n": 13
+      "n": 16
     },
     {
       "id": "15c33e451f",
@@ -1158,7 +1382,7 @@
           "quote": "1.High-risk AI systems shall be designed and developed in such a way, including with appropriate human-machine interface tools, that they can be effectively overseen by natural persons during the period in which they are in use.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S14.1"
+          "id": "S17.1"
         },
         {
           "question": "q3",
@@ -1166,7 +1390,7 @@
           "quote": "2.Human oversight shall aim to prevent or minimise the risks to health, safety or fundamental rights",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S14.2"
+          "id": "S17.2"
         },
         {
           "question": "q3",
@@ -1174,7 +1398,7 @@
           "quote": "3.The oversight measures shall be commensurate with the risks, level of autonomy and context of use of the high-risk AI system",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S14.3"
+          "id": "S17.3"
         },
         {
           "question": "q3",
@@ -1182,7 +1406,7 @@
           "quote": "(a)to properly understand the relevant capacities and limitations of the high-risk AI system",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S14.4"
+          "id": "S17.4"
         },
         {
           "question": "q3",
@@ -1190,7 +1414,7 @@
           "quote": "to remain aware of the possible tendency of automatically relying or over-relying on the output produced by a high-risk AI system",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S14.5"
+          "id": "S17.5"
         },
         {
           "question": "q3",
@@ -1198,7 +1422,7 @@
           "quote": "or interrupt the system through a ‘stop’ button or a similar procedure that allows the system to come to a halt in a safe state.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S14.6"
+          "id": "S17.6"
         },
         {
           "question": "q3",
@@ -1208,7 +1432,7 @@
             "at least two natural persons"
           ],
           "corroborated_by": [],
-          "id": "S14.7"
+          "id": "S17.7"
         },
         {
           "question": "q5",
@@ -1219,11 +1443,107 @@
             "2 August 2028"
           ],
           "corroborated_by": [],
-          "id": "S14.8"
+          "id": "S17.8"
         }
       ],
       "dropped": 0,
-      "n": 14
+      "n": 17
+    },
+    {
+      "id": "48bce73256",
+      "url": "https://mitsloan.mit.edu/press/new-mit-cisr-research-finds-companies-advanced-enterprise-ai-outpace-industry-peers-financial-performance",
+      "title": "MIT CISR: companies with advanced enterprise AI outpace industry peers",
+      "provider": "tinyfish",
+      "discussion": null,
+      "type": "official",
+      "published": "2024-12-19",
+      "org": "MIT Sloan School of Management / MIT CISR",
+      "quality": 0.9,
+      "claims": [
+        {
+          "question": "q2",
+          "claim": "The MIT CISR findings are based on a survey of 721 companies and 16 executive interviews at nine enterprises covering traditional, generative, agentic, and robotic AI.",
+          "quote": "The findings are based on an MIT CISR survey of 721 companies and 16 interviews with executives at nine enterprises about traditional and generative AI and their early thoughts on agentic and robotic AI.",
+          "numbers": [
+            "721",
+            "16",
+            "nine"
+          ],
+          "corroborated_by": [],
+          "id": "S18.1"
+        },
+        {
+          "question": "q2",
+          "claim": "Most researched enterprises were in the first two AI maturity stages and had below-industry-average financial performance, while enterprises in stages three and four had well-above-industry-average financial performance.",
+          "quote": "Most enterprises researched were in the first two stages of AI maturity and had financial performance below industry average, while enterprises in stages three and four had financial performance well above industry average.",
+          "numbers": [
+            "first two",
+            "three",
+            "four"
+          ],
+          "corroborated_by": [],
+          "id": "S18.2"
+        },
+        {
+          "question": "q2",
+          "claim": "Stage 1, Experiment and Prepare, accounted for 28% of enterprises in the research.",
+          "quote": "**Stage 1: Experiment and Prepare (28% of enterprises in the research)**",
+          "numbers": [
+            "1",
+            "28%"
+          ],
+          "corroborated_by": [],
+          "id": "S18.3"
+        },
+        {
+          "question": "q2",
+          "claim": "Stage 2, Build Pilots and Capabilities, accounted for 34% of enterprises in the research.",
+          "quote": "**Stage 2: Build Pilots and Capabilities (34% of enterprises in the research)**",
+          "numbers": [
+            "2",
+            "34%"
+          ],
+          "corroborated_by": [],
+          "id": "S18.4"
+        },
+        {
+          "question": "q2",
+          "claim": "Stage 3, Develop AI Ways of Working, accounted for 31% of enterprises in the research.",
+          "quote": "**Stage 3: Develop AI Ways of Working (31% of enterprises in the research)**",
+          "numbers": [
+            "3",
+            "31%"
+          ],
+          "corroborated_by": [],
+          "id": "S18.5"
+        },
+        {
+          "question": "q3",
+          "claim": "A fundamental Stage 2 task is consolidating organizational data silos and securely serving data for AI, which typically requires significant investment in or refinement of APIs linking data and technologies.",
+          "quote": "Fundamental to stage 2 is determining how to consolidate organizational data silos and safely and securely serve the data for use with AI; this typically requires a significant investment in, or refinement of, APIs that link the data and the technologies.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S18.6"
+        },
+        {
+          "question": "q4",
+          "claim": "Stage 3 enterprises industrialize AI by building a scalable enterprise architecture for scaling and reusing models, making data and outcomes transparent through dashboards, developing a test-and-learn culture, and expanding business process automation.",
+          "quote": "Enterprises focus on industrializing AI throughout the organization. This includes building a scalable enterprise architecture (a platform for AI that allows for scaling and reusing models), making data and outcomes transparent via business dashboards, developing a pervasive test-and-learn culture, and expanding business process automation efforts.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S18.7"
+        },
+        {
+          "question": "q4",
+          "claim": "In Stage 4, AI is embedded in all enterprise decision-making, and enterprises leverage proprietary AI internally and many sell new AI-based business services or AI capability as a service to other enterprises.",
+          "quote": "AI is embedded in all decision-making throughout the enterprise. They leverage proprietary AI internally, and many sell new business services based on this capability, the AI capability as a service, or both to other enterprises.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S18.8"
+        }
+      ],
+      "dropped": 0,
+      "n": 18
     },
     {
       "id": "6e42ee2f0e",
@@ -1247,7 +1567,7 @@
             "2026"
           ],
           "corroborated_by": [],
-          "id": "S15.1"
+          "id": "S19.1"
         },
         {
           "question": "q2",
@@ -1262,7 +1582,7 @@
             "2026"
           ],
           "corroborated_by": [],
-          "id": "S15.2"
+          "id": "S19.2"
         },
         {
           "question": "q2",
@@ -1272,7 +1592,7 @@
             "117,000"
           ],
           "corroborated_by": [],
-          "id": "S15.3"
+          "id": "S19.3"
         },
         {
           "question": "q2",
@@ -1280,7 +1600,7 @@
           "quote": "While these estimates are not directly comparable due to diferences in concepts, sampling frames, respondents, and reference periods, the gap suggests that worker-based measures capture a broader range of AI interactions than those refected in formal frm-level adoption.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S15.4"
+          "id": "S19.4"
         },
         {
           "question": "q3",
@@ -1291,7 +1611,7 @@
             "15%"
           ],
           "corroborated_by": [],
-          "id": "S15.5"
+          "id": "S19.5"
         },
         {
           "question": "q3",
@@ -1302,7 +1622,7 @@
             "20%"
           ],
           "corroborated_by": [],
-          "id": "S15.6"
+          "id": "S19.6"
         },
         {
           "question": "q3",
@@ -1316,7 +1636,7 @@
             "three"
           ],
           "corroborated_by": [],
-          "id": "S15.7"
+          "id": "S19.7"
         },
         {
           "question": "q5",
@@ -1332,11 +1652,11 @@
             "31%"
           ],
           "corroborated_by": [],
-          "id": "S15.8"
+          "id": "S19.8"
         }
       ],
       "dropped": 0,
-      "n": 15
+      "n": 19
     },
     {
       "id": "cbcf38efb2",
@@ -1355,7 +1675,7 @@
           "quote": "Beyond limited guidance on appropriate use, Copilot was intentionally introduced as a bottom up tool, with no prescriptive direction on how it should be embedded into day to day work.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S16.1"
+          "id": "S20.1"
         },
         {
           "question": "q3",
@@ -1367,7 +1687,7 @@
             "20%"
           ],
           "corroborated_by": [],
-          "id": "S16.2"
+          "id": "S20.2"
         },
         {
           "question": "q3",
@@ -1377,7 +1697,7 @@
             "51%"
           ],
           "corroborated_by": [],
-          "id": "S16.3"
+          "id": "S20.3"
         },
         {
           "question": "q4",
@@ -1390,7 +1710,7 @@
             "19"
           ],
           "corroborated_by": [],
-          "id": "S16.4"
+          "id": "S20.4"
         },
         {
           "question": "q4",
@@ -1401,7 +1721,7 @@
             "59%"
           ],
           "corroborated_by": [],
-          "id": "S16.5"
+          "id": "S20.5"
         },
         {
           "question": "q4",
@@ -1411,7 +1731,7 @@
             "1 hour 42 minutes"
           ],
           "corroborated_by": [],
-          "id": "S16.6"
+          "id": "S20.6"
         },
         {
           "question": "q2",
@@ -1422,7 +1742,7 @@
             "10%"
           ],
           "corroborated_by": [],
-          "id": "S16.7"
+          "id": "S20.7"
         },
         {
           "question": "q4",
@@ -1436,11 +1756,11 @@
             "18"
           ],
           "corroborated_by": [],
-          "id": "S16.8"
+          "id": "S20.8"
         }
       ],
       "dropped": 0,
-      "n": 16
+      "n": 20
     },
     {
       "id": "f209571604",
@@ -1463,7 +1783,7 @@
             "10.32%"
           ],
           "corroborated_by": [],
-          "id": "S17.1"
+          "id": "S21.1"
         },
         {
           "question": "q5",
@@ -1475,7 +1795,7 @@
             "9.83%"
           ],
           "corroborated_by": [],
-          "id": "S17.2"
+          "id": "S21.2"
         },
         {
           "question": "q5",
@@ -1487,7 +1807,7 @@
             "9.31%"
           ],
           "corroborated_by": [],
-          "id": "S17.3"
+          "id": "S21.3"
         },
         {
           "question": "q5",
@@ -1499,7 +1819,7 @@
             "7.62%"
           ],
           "corroborated_by": [],
-          "id": "S17.4"
+          "id": "S21.4"
         },
         {
           "question": "q5",
@@ -1511,7 +1831,7 @@
             "8.12%"
           ],
           "corroborated_by": [],
-          "id": "S17.5"
+          "id": "S21.5"
         },
         {
           "question": "q5",
@@ -1523,7 +1843,7 @@
             "6.94%"
           ],
           "corroborated_by": [],
-          "id": "S17.6"
+          "id": "S21.6"
         },
         {
           "question": "q5",
@@ -1535,7 +1855,7 @@
             "55.03%"
           ],
           "corroborated_by": [],
-          "id": "S17.7"
+          "id": "S21.7"
         },
         {
           "question": "q3",
@@ -1543,11 +1863,73 @@
           "quote": "The answer options are: costs, lack of relevant expertise, incompatibility, data availability or quality, data protection and privacy, legal clarity, ethics, and not useful. No option refers to internal politics or employee resistance.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S17.8"
+          "id": "S21.8"
         }
       ],
       "dropped": 0,
-      "n": 17
+      "n": 21
+    },
+    {
+      "id": "bf5ab553fd",
+      "url": "https://www.dbs.com/annualreports/2025/letter-from-chairman-ceo.html",
+      "title": "DBS Annual Report 2025: Letter from Chairman and CEO",
+      "provider": "tinyfish",
+      "discussion": null,
+      "type": "official",
+      "published": "2026-03",
+      "org": "DBS Group Holdings Ltd (Letter from Chairman Peter Seah and CEO Tan Su Shan, DBS Annual Report 2025)",
+      "quality": 0.9,
+      "claims": [
+        {
+          "question": "q4",
+          "claim": "DBS made its internal personal AI assistant, DBS-GPT, available across the whole organisation and it now aids two-thirds of employees with brainstorming, research, writing, translation and summarisation.",
+          "quote": "To accelerate widespread AI adoption, we made DBS-GPT – our personal AI assistant – available across the organisation.",
+          "numbers": [],
+          "corroborated_by": [
+            22
+          ],
+          "id": "S22.1"
+        },
+        {
+          "question": "q4",
+          "claim": "Since July 2025, more than 20,000 unique corporate and SME customers have used DBS Joy, a Gen AI-powered chatbot, which DBS links to improved customer satisfaction scores.",
+          "quote": "As an example, since July 2025, over 20,000 unique corporate and SME customers have used DBS Joy, a Gen AI-powered chatbot, contributing to improved customer satisfaction scores.",
+          "numbers": [
+            "July 2025",
+            "20,000"
+          ],
+          "corroborated_by": [],
+          "id": "S22.2"
+        },
+        {
+          "question": "q4",
+          "claim": "DBS data scientists use an Agentic AI Gen AI coding assistant that cuts coding time by up to 20% on certain coding tasks.",
+          "quote": "In addition, with Agentic AI in play, our data scientists leverage a Gen AI coding assistant to assist with their work, reducing their coding time by up to 20% on certain coding tasks.",
+          "numbers": [
+            "20%"
+          ],
+          "corroborated_by": [],
+          "id": "S22.3"
+        },
+        {
+          "question": "q4",
+          "claim": "DBS attributes its ability to absorb AI shifts to having organised its data, technology, people and processes years earlier, creating a 'digital and data moat'.",
+          "quote": "Having organised our data, technology, people and processes years ago, we have a strong digital and data moat to be able to embrace the major AI and tech shifts that are upon us.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S22.4"
+        },
+        {
+          "question": "q4",
+          "claim": "DBS sharpened its strategic focus to become an 'AI-enabled bank with a heart', pairing AI deployment with human empathy and trust, and was named 'World's Best AI Bank' by Global Finance in its inaugural AI in Finance Awards.",
+          "quote": "It was therefore heartening that we were not only named ‘World’s Best AI Bank’ by Global Finance in its inaugural AI in Finance Awards, but also ‘World’s Best Bank for Customer Experience’ by Euromoney.",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S22.5"
+        }
+      ],
+      "dropped": 0,
+      "n": 22
     },
     {
       "id": "f2804b1501",
@@ -1566,7 +1948,7 @@
           "quote": "La no adopción de la IA entre las empresas responde, entre otros motivos, a la falta de conocimiento especializado",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S18.1"
+          "id": "S23.1"
         },
         {
           "question": "q3",
@@ -1576,7 +1958,7 @@
             "2,7%"
           ],
           "corroborated_by": [],
-          "id": "S18.2"
+          "id": "S23.2"
         },
         {
           "question": "q3",
@@ -1590,7 +1972,7 @@
             "47,4"
           ],
           "corroborated_by": [],
-          "id": "S18.3"
+          "id": "S23.3"
         },
         {
           "question": "q5",
@@ -1598,7 +1980,7 @@
           "quote": "Las empresas en España se posicionan por encima de la media de la UE en la adopción de IA en, entre otros, innovación y logística",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S18.4"
+          "id": "S23.4"
         },
         {
           "question": "q5",
@@ -1606,7 +1988,7 @@
           "quote": "La IA se usa sobre todo en marketing, gestión empresarial y finanzas; en las grandes empresas destaca su aplicación en seguridad TIC",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S18.5"
+          "id": "S23.5"
         },
         {
           "question": "q5",
@@ -1619,11 +2001,11 @@
             "33,1"
           ],
           "corroborated_by": [],
-          "id": "S18.6"
+          "id": "S23.6"
         }
       ],
       "dropped": 1,
-      "n": 18
+      "n": 23
     },
     {
       "id": "f2ebebd2c8",
@@ -1650,9 +2032,9 @@
             "250"
           ],
           "corroborated_by": [
-            19
+            24
           ],
-          "id": "S19.1"
+          "id": "S24.1"
         },
         {
           "question": "q5",
@@ -1668,7 +2050,7 @@
             "250"
           ],
           "corroborated_by": [],
-          "id": "S19.2"
+          "id": "S24.2"
         },
         {
           "question": "q5",
@@ -1684,13 +2066,13 @@
             "250"
           ],
           "corroborated_by": [
-            19
+            24
           ],
-          "id": "S19.3"
+          "id": "S24.3"
         }
       ],
       "dropped": 0,
-      "n": 19
+      "n": 24
     },
     {
       "id": "7cd6fe83a4",
@@ -1713,7 +2095,7 @@
             "700"
           ],
           "corroborated_by": [],
-          "id": "S20.1"
+          "id": "S25.1"
         },
         {
           "question": "q4",
@@ -1721,7 +2103,7 @@
           "quote": "It is on par with human agents in regard to customer satisfaction score.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S20.2"
+          "id": "S25.2"
         },
         {
           "question": "q4",
@@ -1731,7 +2113,7 @@
             "25%"
           ],
           "corroborated_by": [],
-          "id": "S20.3"
+          "id": "S25.3"
         },
         {
           "question": "q4",
@@ -1742,7 +2124,7 @@
             "11 mins"
           ],
           "corroborated_by": [],
-          "id": "S20.4"
+          "id": "S25.4"
         },
         {
           "question": "q4",
@@ -1753,11 +2135,11 @@
             "2024"
           ],
           "corroborated_by": [],
-          "id": "S20.5"
+          "id": "S25.5"
         }
       ],
       "dropped": 0,
-      "n": 20
+      "n": 25
     },
     {
       "id": "d4f5402966",
@@ -1784,7 +2166,7 @@
             "2024"
           ],
           "corroborated_by": [],
-          "id": "S21.1"
+          "id": "S26.1"
         },
         {
           "question": "q5",
@@ -1801,7 +2183,7 @@
             "17.5%"
           ],
           "corroborated_by": [],
-          "id": "S21.2"
+          "id": "S26.2"
         },
         {
           "question": "q5",
@@ -1815,7 +2197,7 @@
             "12.1%"
           ],
           "corroborated_by": [],
-          "id": "S21.3"
+          "id": "S26.3"
         },
         {
           "question": "q5",
@@ -1828,7 +2210,7 @@
             "+9.0 percentage points"
           ],
           "corroborated_by": [],
-          "id": "S21.4"
+          "id": "S26.4"
         },
         {
           "question": "q2",
@@ -1841,11 +2223,11 @@
             "NACE Rev. 2"
           ],
           "corroborated_by": [],
-          "id": "S21.5"
+          "id": "S26.5"
         }
       ],
       "dropped": 1,
-      "n": 21
+      "n": 26
     },
     {
       "id": "231123c6b1",
@@ -1867,9 +2249,9 @@
             "end of 2022"
           ],
           "corroborated_by": [
-            26
+            30
           ],
-          "id": "S22.1"
+          "id": "S27.1"
         },
         {
           "question": "q4",
@@ -1882,7 +2264,7 @@
             "end of 2022"
           ],
           "corroborated_by": [],
-          "id": "S22.2"
+          "id": "S27.2"
         },
         {
           "question": "q4",
@@ -1890,7 +2272,7 @@
           "quote": "“We have automated only a fraction of the hundreds of processes across the quote-to-cash lifecycle, with substantial runway remaining across NAST and Global Forwarding.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S22.3"
+          "id": "S27.3"
         },
         {
           "question": "q4",
@@ -1898,7 +2280,7 @@
           "quote": "Our logistics expertise, proprietary data and context, custom-built technology, and Lean operating model work together to deliver measurable outcomes and create advantages that are difficult to replicate.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S22.4"
+          "id": "S27.4"
         },
         {
           "question": "q4",
@@ -1909,7 +2291,7 @@
             "0.3%"
           ],
           "corroborated_by": [],
-          "id": "S22.5"
+          "id": "S27.5"
         },
         {
           "question": "q4",
@@ -1917,7 +2299,7 @@
           "quote": "CEO Dave Bozeman credits his team’s ability to quickly adapt to the environment with disciplined revenue management, like repricing a large amount of their contractual truckload portfolio and capturing spot volumes at higher margins, alongside agentic workflows and Robinson’s Lean AI strategy for the company’s consistent performance again this quarter.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S22.6"
+          "id": "S27.6"
         },
         {
           "question": "q4",
@@ -1929,7 +2311,7 @@
             "14.5%"
           ],
           "corroborated_by": [],
-          "id": "S22.7"
+          "id": "S27.7"
         },
         {
           "question": "q4",
@@ -1939,111 +2321,11 @@
             "over a dozen"
           ],
           "corroborated_by": [],
-          "id": "S22.8"
+          "id": "S27.8"
         }
       ],
       "dropped": 0,
-      "n": 22
-    },
-    {
-      "id": "856fc7ba0a",
-      "url": "https://www.futuriom.com/articles/news/why-we-dont-believe-mit-nandas-werid-ai-study/2025/08",
-      "title": "Why We Don't Believe MIT NANDA's Weird AI Study — Futuriom",
-      "provider": "tinyfish",
-      "discussion": null,
-      "type": "news",
-      "published": "2025-08-26",
-      "org": "R. Scott Raynovich, Futuriom",
-      "quality": 0.7,
-      "claims": [
-        {
-          "question": "q2",
-          "claim": "Futuriom argues the MIT NANDA 'State of AI in Business 2025' report does not present data supporting the viral 95% failure figure; the figure appears in one sentence without explanation, while sample data is incomplete.",
-          "quote": "Nowhere in the report does it present data to this effect. The 95% figure is presented in one sentence, but the authors offer no detail on where they came up with that number. Most of data and sample sizes present a different picture, but it leaves out basic information.",
-          "numbers": [
-            "95%"
-          ],
-          "corroborated_by": [],
-          "id": "S23.1"
-        },
-        {
-          "question": "q2",
-          "claim": "The report references 52 interviews and hundreds of data points but discloses little about sample demographics or data collection, and quoted interviews are anonymous.",
-          "quote": "The report alludes to 52 interviews and hundreds of data points, but very little of the demographics of the pool or how the data was collected were disclosed. The few interviews that are quoted are done so anonymously.",
-          "numbers": [
-            "52"
-          ],
-          "corroborated_by": [],
-          "id": "S23.2"
-        },
-        {
-          "question": "q2",
-          "claim": "Kevin Werbach notes the report's 5% figure in Section 3.2 applies only to custom enterprise AI tools being successfully implemented, where success is defined as marked sustained productivity/P&L impact; unsuccessful does not mean zero returns.",
-          "quote": "There is a 5% number in Section 3.2, for \"custom enterprise AI tools\" being \"successfully implemented.\" But that's much narrower. And successful deployment is defined as \"causing a marked and sustained productivity and/or P&L impact.\" In other words, \"unsuccessful\" explicitly does not mean \"zero returns.\"",
-          "numbers": [
-            "5%",
-            "3.2"
-          ],
-          "corroborated_by": [],
-          "id": "S23.3"
-        },
-        {
-          "question": "q2",
-          "claim": "Futuriom reads NANDA's exhibit as showing 80% of companies investigated LLMs, 60% of those investigated task-specific GenAI, and 40% successfully implemented general-purpose LLMs from pilots.",
-          "quote": "On the face of it, 80% of companies investigated LLMs and 60% of those investigated task-specific GenAI (what does that even mean?). Of those, 40% successfully implemented general purpose LLMs out of pilot projects.",
-          "numbers": [
-            "80%",
-            "60%",
-            "40%"
-          ],
-          "corroborated_by": [],
-          "id": "S23.4"
-        },
-        {
-          "question": "q2",
-          "claim": "Futuriom criticizes NANDA's vertical-industry chart for using unexplained 0–4 labels and reporting Energy & Materials as 0, interpreted as no gains in the entire sector.",
-          "quote": "What is the mysterious number at the bottom? The data appears to pertain to random vertical industries ranging from Energy & Materials to Financial Services that are labeled with numbers ranging from 0 to 4, but we are not told what those numbers are or how they are derived. With this unlabeled data, we are told that Energy & Materials ranks “0,” meaning the authors could find no gains in the entire energy and materials industry.",
-          "numbers": [
-            "0 to 4",
-            "0"
-          ],
-          "corroborated_by": [],
-          "id": "S23.5"
-        },
-        {
-          "question": "q4",
-          "claim": "Futuriom says its proprietary database contains more than 130 enterprise AI case studies in which enterprises cited explicit gains, benefits, and direct ROI.",
-          "quote": "In fact, in our database of more than 130 enterprise case studies, the enterprises cited explicit gains, benefits, and direct ROI.",
-          "numbers": [
-            "130"
-          ],
-          "corroborated_by": [],
-          "id": "S23.6"
-        },
-        {
-          "question": "q4",
-          "claim": "Novo Nordisk's NovoScribe automated documentation tool is cited as reducing resource needs by 80% and cutting documentation time from weeks to minutes.",
-          "quote": "**Novo Nordisk**created its NovoScribe automated documentation tool, reducing resource needs by 80% and speeding up documentation time from weeks to minutes.",
-          "numbers": [
-            "80%"
-          ],
-          "corroborated_by": [],
-          "id": "S23.7"
-        },
-        {
-          "question": "q4",
-          "claim": "Nestle's internal ChatGPT, NesGPT, is cited as letting employees across functions experiment with and integrate generative AI; Nestle believes it accelerates ideation from six months to six weeks.",
-          "quote": "**Nestle'**s own internal version of ChatGPT (NesGPT) allowed employees across diverse functions (sales, innovation, marketing, legal) to quickly experiment with and integrate generative AI into their daily workflows. The company believes it significantly accelerates ideation from six months to six weeks.",
-          "numbers": [
-            "six months",
-            "six weeks"
-          ],
-          "corroborated_by": [],
-          "id": "S23.8"
-        }
-      ],
-      "dropped": 0,
-      "n": 23
+      "n": 27
     },
     {
       "id": "aef99886ed",
@@ -2064,7 +2346,7 @@
             "700"
           ],
           "corroborated_by": [],
-          "id": "S24.1"
+          "id": "S28.1"
         },
         {
           "question": "q4",
@@ -2072,7 +2354,7 @@
           "quote": "The buy now, pay later firm now wants customers to always have the option to speak with a human, Klarna spokesperson Clare Nordstrom told CX Dive.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S24.2"
+          "id": "S28.2"
         },
         {
           "question": "q4",
@@ -2082,7 +2364,7 @@
             "two-thirds"
           ],
           "corroborated_by": [],
-          "id": "S24.3"
+          "id": "S28.3"
         },
         {
           "question": "q4",
@@ -2093,7 +2375,7 @@
             "25%"
           ],
           "corroborated_by": [],
-          "id": "S24.4"
+          "id": "S28.4"
         },
         {
           "question": "q3",
@@ -2101,11 +2383,11 @@
           "quote": "“As cost unfortunately seems to have been a too predominant evaluation factor when organizing this, what you end up having is lower quality,” Siemiatkowski told Bloomberg. “Really investing in the quality of the human support is the way of the future for us.”",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S24.5"
+          "id": "S28.5"
         }
       ],
       "dropped": 0,
-      "n": 24
+      "n": 28
     },
     {
       "id": "030e1dd1c1",
@@ -2128,7 +2410,7 @@
             "41"
           ],
           "corroborated_by": [],
-          "id": "S25.1"
+          "id": "S29.1"
         },
         {
           "question": "q3",
@@ -2136,7 +2418,7 @@
           "quote": "Their problem is that they have too many AI workflows in production and too few that are visible in the P&L.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S25.2"
+          "id": "S29.2"
         },
         {
           "question": "q3",
@@ -2146,7 +2428,7 @@
             "47%"
           ],
           "corroborated_by": [],
-          "id": "S25.3"
+          "id": "S29.3"
         },
         {
           "question": "q3",
@@ -2157,7 +2439,7 @@
             "2027"
           ],
           "corroborated_by": [],
-          "id": "S25.4"
+          "id": "S29.4"
         },
         {
           "question": "q4",
@@ -2167,7 +2449,7 @@
             "95%"
           ],
           "corroborated_by": [],
-          "id": "S25.5"
+          "id": "S29.5"
         },
         {
           "question": "q4",
@@ -2179,7 +2461,7 @@
             "17 months"
           ],
           "corroborated_by": [],
-          "id": "S25.6"
+          "id": "S29.6"
         },
         {
           "question": "q4",
@@ -2192,7 +2474,7 @@
             "$200 million"
           ],
           "corroborated_by": [],
-          "id": "S25.7"
+          "id": "S29.7"
         },
         {
           "question": "q5",
@@ -2203,11 +2485,11 @@
             "$5 billion"
           ],
           "corroborated_by": [],
-          "id": "S25.8"
+          "id": "S29.8"
         }
       ],
       "dropped": 0,
-      "n": 25
+      "n": 29
     },
     {
       "id": "040c8165c1",
@@ -2228,7 +2510,7 @@
             "Three-quarters"
           ],
           "corroborated_by": [],
-          "id": "S26.1"
+          "id": "S30.1"
         },
         {
           "question": "q4",
@@ -2238,7 +2520,7 @@
             "seven consecutive quarters"
           ],
           "corroborated_by": [],
-          "id": "S26.2"
+          "id": "S30.2"
         },
         {
           "question": "q3",
@@ -2246,7 +2528,7 @@
           "quote": "C.H. Robinson mapped its quote-to-cash workflow — the process from customer inquiry to payment — identified bottlenecks and waste, then deployed AI agents that worked with precision to automate routine tasks.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S26.3"
+          "id": "S30.3"
         },
         {
           "question": "q3",
@@ -2254,7 +2536,7 @@
           "quote": "Many organizations also chase multiple use cases simultaneously — diluting focus and obscuring impact. C.H. Robinson succeeded by concentrating resources on high-impact processes.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S26.4"
+          "id": "S30.4"
         },
         {
           "question": "q3",
@@ -2262,7 +2544,7 @@
           "quote": "Bozeman is passionate about not just delegating AI transformation to technology teams. Business leaders should be directly involved in the process. “You need to become hands-on,” he says. “That means going deep and understanding your workflows, understanding your data.”",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S26.5"
+          "id": "S30.5"
         },
         {
           "question": "q4",
@@ -2273,7 +2555,7 @@
             "two-year"
           ],
           "corroborated_by": [],
-          "id": "S26.6"
+          "id": "S30.6"
         },
         {
           "question": "q4",
@@ -2283,323 +2565,11 @@
             "318,000"
           ],
           "corroborated_by": [],
-          "id": "S26.7"
+          "id": "S30.7"
         }
       ],
       "dropped": 0,
-      "n": 26
-    },
-    {
-      "id": "05bdfcfff2",
-      "url": "https://klarus.com/news/the-state-of-ai-in-the-mid-market",
-      "title": "Mid-market AI adoption hindered by lack of expertise — Klarus",
-      "provider": "tinyfish",
-      "discussion": null,
-      "type": "vendor",
-      "published": "2026-07-08",
-      "org": "Klarus (research conducted by Vitreous World)",
-      "quality": 0.6,
-      "claims": [
-        {
-          "question": "q2",
-          "claim": "In Klarus's 2026 survey of 500 UK and Ireland mid-market senior decision makers, only 10% of those who had explored AI had scaled all their initiatives beyond pilot, while 90% still had initiatives in early stages or had experienced stalled pilots.",
-          "quote": "However, the Klarus research reveals that only 10% of respondents who have explored AI have successfully scaled all of their initiatives beyond the pilot stage. The remaining 90% still have some AI initiatives in the early stages or have experienced stalled pilots.",
-          "numbers": [
-            "10%",
-            "90%"
-          ],
-          "corroborated_by": [],
-          "id": "S27.1"
-        },
-        {
-          "question": "q3",
-          "claim": "On average 91% of mid-market companies said they were confident in their internal AI expertise, yet lack of AI expertise was the joint top reason cited (48% of those who had explored AI) for pilots failing to progress.",
-          "quote": "On average, 91% of mid-market companies are confident in their internal expertise across all areas of AI deployment, yet lack of AI expertise was the joint top reason projects failed to move beyond pilot stage, cited by 48% of respondents that had explored AI.",
-          "numbers": [
-            "91%",
-            "48%"
-          ],
-          "corroborated_by": [],
-          "id": "S27.2"
-        },
-        {
-          "question": "q3",
-          "claim": "Concerns around guardrails (governance, ethics, security, privacy) were also cited by 48% as a primary reason for stalled pilots, and 59% of companies had no comprehensive AI governance framework.",
-          "quote": "Alongside lack of expertise, concerns around guardrails, including governance, ethics, security and privacy, were also cited by 48% as a primary reason for stalled pilots. More than half (59%) have yet to establish a comprehensive AI governance framework, with companies lacking either formal policies, controls, or both.",
-          "numbers": [
-            "48%",
-            "59%"
-          ],
-          "corroborated_by": [],
-          "id": "S27.3"
-        },
-        {
-          "question": "q3",
-          "claim": "Among companies that had piloted or deployed AI, 83% experienced poor data quality and 69% said data quality was delaying or preventing AI activity.",
-          "quote": "Among those that have piloted or deployed AI, 83% experience poor data quality and 69% say it is preventing or delaying their AI activities.",
-          "numbers": [
-            "83%",
-            "69%"
-          ],
-          "corroborated_by": [],
-          "id": "S27.4"
-        },
-        {
-          "question": "q3",
-          "claim": "Improving data quality was the joint top AI priority for the next 12 months (43% of respondents), and 35% planned to strengthen AI guardrails.",
-          "quote": "Improving data quality is the joint top priority for the next 12 months, cited by 43% of respondents, while 35% plan to strengthen their AI guardrails.",
-          "numbers": [
-            "43%",
-            "35%"
-          ],
-          "corroborated_by": [],
-          "id": "S27.5"
-        },
-        {
-          "question": "q4",
-          "claim": "Where AI projects delivered against expectations, strong data quality was the most commonly cited critical success factor (59%), followed by effective governance, security, privacy and ethical controls (54%).",
-          "quote": "Where AI projects delivered against expectations, strong data quality was the most common critical success factor, cited by 59%, followed by effective governance, security, privacy and ethical controls at 54%.",
-          "numbers": [
-            "59%",
-            "54%"
-          ],
-          "corroborated_by": [],
-          "id": "S27.6"
-        },
-        {
-          "question": "q5",
-          "claim": "The survey's 'mid-market' definition is much larger than the 50-250 person mid-sized company in the thesis: it covers companies with £200m-£2bn revenue and 300-3,000 employees in the UK and Ireland, surveyed in May-June 2026.",
-          "quote": "The research was conducted by Vitreous World among 500 respondents at mid-market companies in the UK and Ireland in May and June 2026. For the purposes of this survey, mid-market companies were defined by both revenue and organisational size, with participating businesses having annual revenues between £200 million and £2 billion and employing between 300 and 3,000 people.",
-          "numbers": [
-            "500",
-            "200 million",
-            "2 billion",
-            "300",
-            "3,000",
-            "2026"
-          ],
-          "corroborated_by": [],
-          "id": "S27.7"
-        },
-        {
-          "question": "q2",
-          "claim": "73% of surveyed companies reported having partially or fully deployed AI, yet the survey found a gap between perceived expertise and ability to deliver.",
-          "quote": "found that almost three quarters (73%) of companies have partially or fully deployed AI but there is a clear gap between perceived expertise and ability to deliver.",
-          "numbers": [
-            "73%"
-          ],
-          "corroborated_by": [],
-          "id": "S27.8"
-        }
-      ],
-      "dropped": 0,
-      "n": 27
-    },
-    {
-      "id": "2d1aed1574",
-      "url": "https://writer.com/blog/enterprise-ai-adoption-survey-results-press-release",
-      "title": "WRITER Survey on enterprise AI adoption",
-      "provider": "tinyfish",
-      "discussion": null,
-      "type": "vendor",
-      "published": "2026-04-07",
-      "org": "Writer Team (WRITER)",
-      "quality": 0.6,
-      "claims": [
-        {
-          "question": "q2",
-          "claim": "A survey run from 17 December 2025 to 25 January 2026 covered 2,400 knowledge workers in the US, UK, Ireland, Benelux, France and Germany, split between 1,200 C-suite executives and 1,200 employees who use generative AI at work.",
-          "quote": "Research findings are based on a survey conducted between December 17, 2025, and January 25, 2026. The survey included 2,400 knowledge workers across the US, UK, Ireland, Benelux, France, and Germany, including 1,200 C-suite executives and 1,200 employees. Employees were required to be using generative AI tools at work, and executives were required to be working at a company that permits the use of these tools.",
-          "numbers": [
-            "December 17, 2025",
-            "January 25, 2026",
-            "2,400",
-            "1,200",
-            "1,200"
-          ],
-          "corroborated_by": [],
-          "id": "S28.1"
-        },
-        {
-          "question": "q3",
-          "claim": "Only 29% of leaders say they have seen significant ROI from generative AI and 23% from AI agents, while 48% feel that AI adoption at their company has been a massive disappointment.",
-          "quote": "Still, few leaders say they’ve seen significant ROI from generative AI (29%) or AI agents (23%), and nearly half (48%) feel that AI adoption at their company has been a massive disappointment.",
-          "numbers": [
-            "29%",
-            "23%",
-            "48%"
-          ],
-          "corroborated_by": [],
-          "id": "S28.2"
-        },
-        {
-          "question": "q3",
-          "claim": "69% of the C-suite report layoffs due to AI, but 39% admit they lack a formal strategy to drive revenue from AI tools; 75% say their company’s AI strategy is more for show than for actual internal guidance.",
-          "quote": "69% of the C-suite report that their company is doing layoffs due to AI, but 39% admit they don’t have a formal strategy in place to drive revenue from AI tools. Even where strategies do exist, quality is lacking — 75% of executives say their company’s AI strategy is more for show than for actual internal guidance.",
-          "numbers": [
-            "69%",
-            "39%",
-            "75%"
-          ],
-          "corroborated_by": [],
-          "id": "S28.3"
-        },
-        {
-          "question": "q3",
-          "claim": "54% of the C-suite say AI adoption is tearing their company apart and 56% say it has created power struggles and disruption, double-digit increases from 2025; 78% say AI created tension between IT and other lines of business and 55% report AI use is a chaotic free-for-all.",
-          "quote": "54% of the C-suite say adopting AI is tearing their company apart, and 56% say this has created power struggles and disruption at their organization — double digit increases from 2025. 78% of executives say AI has created tension between IT and other lines of business, with 55% reporting that AI use is a chaotic free-for-all at their company.",
-          "numbers": [
-            "54%",
-            "56%",
-            "2025",
-            "78%",
-            "55%"
-          ],
-          "corroborated_by": [],
-          "id": "S28.4"
-        },
-        {
-          "question": "q3",
-          "claim": "67% of executives believe their company has suffered a data leak or security breach because an employee used an unapproved AI tool, and 35% are not very confident they could pull the plug on a rogue AI agent.",
-          "quote": "67% of executives believe their company has suffered a data leak or security breach because of an employee using an unapproved AI tool. More than one-third (35%) concede they aren’t very confident they could “pull the plug” on a rogue AI agent if it started causing financial or reputational damage to their company.",
-          "numbers": [
-            "67%",
-            "35%"
-          ],
-          "corroborated_by": [],
-          "id": "S28.5"
-        },
-        {
-          "question": "q4",
-          "claim": "Super-users surveyed were around 3X more likely to have received both a promotion and pay raise in the past year; top AI users save nearly 9 hours per week using AI, 4.5X more than the 2 hours per week reported by laggards.",
-          "quote": "We’re already seeing this play out — the super-users we surveyed were around 3X more likely to have received both a promotion and pay raise in the past year, compared to employees who have been slow to adopt these tools. Top AI users are also saving nearly 9 hours per week using AI — 4.5X more than the 2 hours a week reported by AI laggards.",
-          "numbers": [
-            "3X",
-            "nearly 9 hours per week",
-            "4.5X",
-            "2 hours a week"
-          ],
-          "corroborated_by": [],
-          "id": "S28.6"
-        },
-        {
-          "question": "q4",
-          "claim": "The report’s prescribed remedy is to tie AI initiatives to measurable business outcomes, empower employees without IT bottlenecks, focus investment on opportunity and growth, and add documented roadmaps, enterprise-grade governance for AI agents and top-down/bottom-up change leadership.",
-          "quote": "That means tying AI initiatives to measurable business outcomes, empowering employees to innovate without creating IT bottlenecks, and focusing investment on opportunity and growth — not just efficiency and cost-cutting. It also requires documented roadmaps, enterprise-grade governance for AI agents, and change leadership that works both top-down and bottom-up.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S28.7"
-        },
-        {
-          "question": "q5",
-          "claim": "The survey covered organizations with 100 to over 10,000 employees across nearly 30 industries.",
-          "quote": "The companies involved in the survey were organizations with between 100 to over 10,000 employees, spanning nearly 30 industries.",
-          "numbers": [
-            "100",
-            "10,000",
-            "nearly 30"
-          ],
-          "corroborated_by": [],
-          "id": "S28.8"
-        }
-      ],
-      "dropped": 0,
-      "n": 28
-    },
-    {
-      "id": "33d246971d",
-      "url": "https://www.aihr.com/leading-hr/ai-in-hr-chasm/",
-      "title": "Crossing the AI Chasm: How HR Leaders Turn AI Into Business Results — AIHR",
-      "provider": "tinyfish",
-      "discussion": null,
-      "type": "vendor",
-      "published": "2026-04-17",
-      "org": "Erik van Vulpen and Dr Marna van der Merwe / AIHR",
-      "quality": 0.6,
-      "claims": [
-        {
-          "question": "q1",
-          "claim": "AIHR defines the AI chasm as the structural gap between experimentation and organizational commitment, an inflection point where pilots must become deliberate enterprise priorities.",
-          "quote": "The AI chasm is the structural gap between experimentation and organizational commitment. It is the inflection point at which early pilots must move beyond isolated wins and become deliberate enterprise priorities.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S29.1"
-        },
-        {
-          "question": "q2",
-          "claim": "AIHR says its research across 300+ organizations defines four AI maturity phases and that most organizations remain in phases 1 and 2.",
-          "quote": "Our research across 300+ organizations confirms that. We define four phases of AI maturity: Resistance, Experimentation, Commitment, and Integration. The majority of organizations today remain in Phases 1 and 2, with only a small minority having crossed into Phase 3 or beyond.",
-          "numbers": [
-            "300+",
-            "four",
-            "1",
-            "2",
-            "3"
-          ],
-          "corroborated_by": [],
-          "id": "S29.2"
-        },
-        {
-          "question": "q2",
-          "claim": "The source cites McKinsey that 78% of organizations use AI in at least one business function but only 6% generate meaningful returns.",
-          "quote": "According to [McKinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-how-organizations-are-rewiring-to-capture-value), 78% of organizations use AI in at least one business function, yet only 6% generate meaningful returns.",
-          "numbers": [
-            "78%",
-            "6%"
-          ],
-          "corroborated_by": [],
-          "id": "S29.3"
-        },
-        {
-          "question": "q2",
-          "claim": "The source cites that 95% of generative AI pilots fail to deliver measurable impact and over 80% of AI projects fail.",
-          "quote": "Businesses face major gaps in AI adoption. [95% of generative AI pilots fail](https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf) to deliver measurable impact despite unprecedented investments, with over 80% of AI projects failing.",
-          "numbers": [
-            "95%",
-            "80%"
-          ],
-          "corroborated_by": [],
-          "id": "S29.4"
-        },
-        {
-          "question": "q3",
-          "claim": "AIHR lists bottlenecks including unclear value definition, lack of prioritization, capability gap, skills not scaled, and lack of strategic alignment; it reports only 30% have prioritized use cases, close to 70% lack data/tools/infrastructure, and only 35% have skills and exposure.",
-          "quote": "1.   **Unclear value definition:** Organizations lack clear AI success metrics, signaling limited clarity on how AI impact is measured.\n2.   **Lack of prioritization:**Only 30% of organizations report a clearly defined purpose and prioritized AI use cases.\n3.   **Capability gap:** Close to 70% of organizations do not feel they have the right data, tools, or infrastructure in place to leverage AI.\n4.   **Skills not scaled:** Only 35% report having the skills and exposure needed to integrate AI into daily workflows.\n5.   **Lack of strategic alignment:**Teams and departments are not aligned on what success looks like or where to focus, resulting in limited prioritization, failure to scale what works, and failure to eliminate what doesn’t.",
-          "numbers": [
-            "30%",
-            "70%",
-            "35%"
-          ],
-          "corroborated_by": [],
-          "id": "S29.5"
-        },
-        {
-          "question": "q4",
-          "claim": "High-performing organizations treat AI use cases as business cases, define success in CFO/CEO terms such as cost reduction, revenue, risk, or speed, and avoid measuring AI by adoption or tool usage.",
-          "quote": "High-performing organizations treat AI use cases as business cases first. They define success in terms that the CFO and CEO recognize: cost reduction, revenue generation, risk mitigation, or speed to decision. They resist the temptation to measure AI by adoption rates or tool usage, and instead hold teams accountable for outcomes.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S29.6"
-        },
-        {
-          "question": "q4",
-          "claim": "Organizations that cross the chasm redesign work and job responsibilities, decision rights, and performance expectations, not just workflows or tools.",
-          "quote": "They also redesign work, not just workflows. Where most organizations layer AI onto existing processes, organizations that cross the chasm ask a harder question: what does this role, team, or function look like when AI is a core input to how work gets done? The answer usually requires redesigning job responsibilities, decision rights, and performance expectations, not just providing access to new tools.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S29.7"
-        },
-        {
-          "question": "q4",
-          "claim": "Organizations that cross the chasm formalize AI ownership at the business-unit level, making AI part of how each function plans, operates, and reports.",
-          "quote": "Finally, they formalize AI ownership at the business unit level. AI stops being an IT or innovation team initiative and becomes part of how each function plans, operates, and reports.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S29.8"
-        }
-      ],
-      "dropped": 0,
-      "n": 29
+      "n": 30
     },
     {
       "id": "4b6eeb8982",
@@ -2622,7 +2592,7 @@
             "2026"
           ],
           "corroborated_by": [],
-          "id": "S30.1"
+          "id": "S31.1"
         },
         {
           "question": "q2",
@@ -2633,7 +2603,7 @@
             "2026"
           ],
           "corroborated_by": [],
-          "id": "S30.2"
+          "id": "S31.2"
         },
         {
           "question": "q2",
@@ -2649,7 +2619,7 @@
             "nearly half"
           ],
           "corroborated_by": [],
-          "id": "S30.3"
+          "id": "S31.3"
         },
         {
           "question": "q2",
@@ -2662,7 +2632,7 @@
             "80%"
           ],
           "corroborated_by": [],
-          "id": "S30.4"
+          "id": "S31.4"
         },
         {
           "question": "q3",
@@ -2670,7 +2640,7 @@
           "quote": "The Real Gap is Control, Not Capability",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S30.5"
+          "id": "S31.5"
         },
         {
           "question": "q3",
@@ -2682,7 +2652,7 @@
             "5%"
           ],
           "corroborated_by": [],
-          "id": "S30.6"
+          "id": "S31.6"
         },
         {
           "question": "q4",
@@ -2690,7 +2660,7 @@
           "quote": "What sets the leading companies apart is that they run AI as an enterprise-wide program: they start with strategic clarity on where AI creates value, apply it in high-value areas by reshaping workflows end to end, invest in governance and the workforce alongside the technology, and measure the transformative impact directly in their P&L.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S30.7"
+          "id": "S31.7"
         },
         {
           "question": "q4",
@@ -2700,11 +2670,11 @@
             "seven in ten"
           ],
           "corroborated_by": [],
-          "id": "S30.8"
+          "id": "S31.8"
         }
       ],
       "dropped": 0,
-      "n": 30
+      "n": 31
     },
     {
       "id": "608d4bc8ee",
@@ -2726,7 +2696,7 @@
             "one-in-five"
           ],
           "corroborated_by": [],
-          "id": "S31.1"
+          "id": "S32.1"
         },
         {
           "question": "q2",
@@ -2738,7 +2708,7 @@
             "two points"
           ],
           "corroborated_by": [],
-          "id": "S31.2"
+          "id": "S32.2"
         },
         {
           "question": "q3",
@@ -2746,7 +2716,7 @@
           "quote": "Volume is not value. AI is creating a reckoning for organizations that lack fundamental disciplines, such as defining use-case value ahead of time and establishing criteria for when to walk away.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S31.3"
+          "id": "S32.3"
         },
         {
           "question": "q3",
@@ -2759,7 +2729,7 @@
             "17%"
           ],
           "corroborated_by": [],
-          "id": "S31.4"
+          "id": "S32.4"
         },
         {
           "question": "q3",
@@ -2770,7 +2740,7 @@
             "51%"
           ],
           "corroborated_by": [],
-          "id": "S31.5"
+          "id": "S32.5"
         },
         {
           "question": "q3",
@@ -2778,7 +2748,7 @@
           "quote": "Many organizations continue to apply funding and governance models designed for traditional technology investments such as cloud and SaaS,” said Mullery. “Unlike traditional technology costs, which are largely predictable, AI costs are probabilistic and determined at run time.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S31.6"
+          "id": "S32.6"
         },
         {
           "question": "q4",
@@ -2789,7 +2759,7 @@
             "4%"
           ],
           "corroborated_by": [],
-          "id": "S31.7"
+          "id": "S32.7"
         },
         {
           "question": "q4",
@@ -2800,94 +2770,118 @@
             "2027"
           ],
           "corroborated_by": [],
-          "id": "S31.8"
-        }
-      ],
-      "dropped": 0,
-      "n": 31
-    },
-    {
-      "id": "69cd9e742e",
-      "url": "https://www.gartner.com/en/articles/genai-project-failure",
-      "title": "Why Half of GenAI Projects Fail — Gartner",
-      "provider": "tinyfish",
-      "discussion": null,
-      "type": "vendor",
-      "published": "2026-01-26",
-      "org": "Arun Chandrasekaran / Gartner",
-      "quality": 0.6,
-      "claims": [
-        {
-          "question": "q2",
-          "claim": "Gartner reported that by the end of the previous year at least 50% of generative AI projects had been abandoned after proof of concept.",
-          "quote": "Gartner finds that by the end of last year, at least 50% of generative AI projects were abandoned after proof of concept due to poor data quality, inadequate risk controls, escalating costs or unclear business value.",
-          "numbers": [
-            "50%"
-          ],
-          "corroborated_by": [],
-          "id": "S32.1"
-        },
-        {
-          "question": "q2",
-          "claim": "Gartner's finding was based on analysis of hundreds of GenAI implementations.",
-          "quote": "Gartner analyzed hundreds of GenAI implementations and identified the top culprits behind project abandonment.",
-          "numbers": [
-            "hundreds"
-          ],
-          "corroborated_by": [],
-          "id": "S32.2"
-        },
-        {
-          "question": "q3",
-          "claim": "Chasing flashy demos or deploying GenAI everywhere at once dilutes resources across low-impact initiatives.",
-          "quote": "When organizations chase flashy demos or deploy GenAI everywhere simultaneously, they dilute resources across low-impact initiatives.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S32.3"
-        },
-        {
-          "question": "q3",
-          "claim": "Without clear prioritization frameworks or success metrics, projects lack measurable business value and become easy targets when budgets tighten or ROI proof is demanded.",
-          "quote": "Without clear prioritization frameworks or success metrics, projects lack measurable business value, making them easy targets when budgets tighten or executives demand proof of ROI.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S32.4"
-        },
-        {
-          "question": "q3",
-          "claim": "Without change management, even technically excellent GenAI tools see minimal adoption.",
-          "quote": "Without change management, even technically excellent GenAI tools see minimal adoption.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S32.5"
-        },
-        {
-          "question": "q4",
-          "claim": "Gartner recommends creating a rigorous AI use-case prioritization framework aligned with the organization's AI ambition and technical feasibility.",
-          "quote": "Create a rigorous AI use-case prioritization framework aligned with your organization’s AI ambition and technical feasibility.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S32.6"
-        },
-        {
-          "question": "q4",
-          "claim": "Gartner recommends identifying and continuously tracking specific measurable business outcomes such as productivity gains, cost reductions and customer satisfaction improvements.",
-          "quote": "Identify and continuously track specific, measurable business outcomes, like productivity gains, cost reductions and customer satisfaction improvements.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S32.7"
-        },
-        {
-          "question": "q4",
-          "claim": "Gartner recommends focusing on specific high-value use cases where GenAI augments human capabilities in defined workflows.",
-          "quote": "Break free by focusing on specific, high-value use cases where GenAI augments human capabilities in defined workflows.",
-          "numbers": [],
-          "corroborated_by": [],
           "id": "S32.8"
         }
       ],
       "dropped": 0,
       "n": 32
+    },
+    {
+      "id": "9c06d8a826",
+      "url": "https://gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-22-percent-of-organizations-have-successfully-scaled-ai-across-multiple-business-units",
+      "title": "Gartner survey on scaling AI across business units",
+      "provider": "tinyfish",
+      "discussion": null,
+      "type": "vendor",
+      "published": "2026-09-01",
+      "org": "Gartner, Inc.",
+      "quality": 0.6,
+      "claims": [
+        {
+          "question": "q2",
+          "claim": "Only 22% of organizations have successfully scaled AI across multiple business units or adopted an AI-first approach.",
+          "quote": "Only 22% of organizations have successfully scaled [AI](https://www.gartner.com/en/insights/generative-ai-for-business) across multiple business units or adopted an AI-first approach according to a survey by Gartner, Inc., a business and technology insights company.",
+          "numbers": [
+            "22%"
+          ],
+          "corroborated_by": [],
+          "id": "S33.1"
+        },
+        {
+          "question": "q2",
+          "claim": "The Gartner survey ran January-April 2026 and covered 1,303 respondents from organizations with at least $50 million in enterprisewide annual revenue in fiscal year 2025.",
+          "quote": "A Gartner survey from January-April 2026 of 1,303 respondents from organizations with enterprisewide annual revenue of at least $50 million in fiscal year 2025 found that, despite this lack of success, investment in AI continues to accelerate.",
+          "numbers": [
+            "January-April 2026",
+            "1,303",
+            "$50 million",
+            "2025"
+          ],
+          "corroborated_by": [],
+          "id": "S33.2"
+        },
+        {
+          "question": "q2",
+          "claim": "Roughly 11% of organizations are entirely unaware of what their function spent on AI in 2025.",
+          "quote": "Roughly 11% of organizations are entirely unaware of what their function spent on AI in 2025.",
+          "numbers": [
+            "11%",
+            "2025"
+          ],
+          "corroborated_by": [],
+          "id": "S33.3"
+        },
+        {
+          "question": "q2",
+          "claim": "Eighty-five percent of functional leaders plan to increase spending in 2026 after dedicating an average of 12% of functional budgets to AI in 2025.",
+          "quote": "Eighty-five percent of functional leaders plan to increase spending in 2026 after dedicating an average of 12% of their functional budgets to AI in 2025.",
+          "numbers": [
+            "Eighty-five percent",
+            "2026",
+            "12%",
+            "2025"
+          ],
+          "corroborated_by": [],
+          "id": "S33.4"
+        },
+        {
+          "question": "q4",
+          "claim": "High performers that track AI ROI, treat AI as a portfolio of value, and reallocate or discontinue underperformers reported positive returns in 81% of AI initiatives, while low performers did not know the rate of return for 29% of initiatives.",
+          "quote": "High performers – companies that constantly track ROI of [AI](https://www.gartner.com/en/topics/artificial-intelligence) initiatives, treat AI as a portfolio of value and regularly assess project performance and reallocate or discontinue underperforming initiatives – reported positive returns in 81% of their AI initiatives, while low performers reported they did not know the rate of return for 29% of AI initiatives.",
+          "numbers": [
+            "81%",
+            "29%"
+          ],
+          "corroborated_by": [],
+          "id": "S33.5"
+        },
+        {
+          "question": "q3",
+          "claim": "Productivity was a key target outcome for 75% of functional leaders and commands approximately 30% of functional AI spend on average, nearly twice the next highest objective.",
+          "quote": "Productivity was a key target outcome for 75% of functional leaders (see Figure 1), and it commands approximately 30% of functional AI spend on average, nearly twice the percentage of the next highest objective.",
+          "numbers": [
+            "75%",
+            "30%"
+          ],
+          "corroborated_by": [],
+          "id": "S33.6"
+        },
+        {
+          "question": "q3",
+          "claim": "For IT, the most pursued AI use cases were cybersecurity threat detection and response (54%), IT service desk automation (54%), and automated code generation and refactoring (44%), while the top positive-return use cases were intelligent IT asset and cost optimization (40%), synthetic data generation (28%), and automated code generation and refactoring (23%).",
+          "quote": "When contrasting the top three use cases pursued with AI versus the top three use cases with the largest proportion of leaders reporting positive returns, a clear disconnect emerges for IT. [Cybersecurity](https://www.gartner.com/en/webinar/951198/1943885-defending-against-rogue-ai-what-the-openaihugging-face-incident-means-for-cybersecurity-leaders) threat detection and response (54%), IT service desk automation (54%) and automated code generation and refactoring (44%) were all identified as the most frequently pursued AI use cases by C-suite leaders. However, intelligent IT asset and cost optimization (40%), synthetic data generation (28%) and automated code generation and refactoring (23%) were identified as the top three AI use cases with positive returns.",
+          "numbers": [
+            "54%",
+            "54%",
+            "44%",
+            "40%",
+            "28%",
+            "23%"
+          ],
+          "corroborated_by": [],
+          "id": "S33.7"
+        },
+        {
+          "question": "q3",
+          "claim": "Gartner states that without disciplined measurement tied directly to business outcomes, organizations risk wasted resources and unmet expectations.",
+          "quote": "“Without disciplined measurement tied directly to business outcomes, organizations risk wasted resources and unmet expectations,”",
+          "numbers": [],
+          "corroborated_by": [],
+          "id": "S33.8"
+        }
+      ],
+      "dropped": 0,
+      "n": 33
     },
     {
       "id": "fca5388228",
@@ -2909,7 +2903,7 @@
             "40%"
           ],
           "corroborated_by": [],
-          "id": "S33.1"
+          "id": "S34.1"
         },
         {
           "question": "q2",
@@ -2920,7 +2914,7 @@
             "three to six months"
           ],
           "corroborated_by": [],
-          "id": "S33.2"
+          "id": "S34.2"
         },
         {
           "question": "q2",
@@ -2933,7 +2927,7 @@
             "six industries"
           ],
           "corroborated_by": [],
-          "id": "S33.3"
+          "id": "S34.3"
         },
         {
           "question": "q3",
@@ -2944,7 +2938,7 @@
             "37%"
           ],
           "corroborated_by": [],
-          "id": "S33.4"
+          "id": "S34.4"
         },
         {
           "question": "q3",
@@ -2952,7 +2946,7 @@
           "quote": "Organizations are faced with competing priorities: the need to run their core business with current technology while investing in the innovation required to compete in the future. Communicating a clear strategy can help reduce “pilot fatigue” and move AI deployments past experiment mode.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S33.5"
+          "id": "S34.5"
         },
         {
           "question": "q3",
@@ -2964,7 +2958,7 @@
             "21%"
           ],
           "corroborated_by": [],
-          "id": "S33.6"
+          "id": "S34.6"
         },
         {
           "question": "q4",
@@ -2972,7 +2966,7 @@
           "quote": "Companies seeing the most success are taking a measured approach—starting with lower-risk use cases, building governance capabilities and scaling deliberately.",
           "numbers": [],
           "corroborated_by": [],
-          "id": "S33.7"
+          "id": "S34.7"
         },
         {
           "question": "q4",
@@ -2982,115 +2976,10 @@
             "25%"
           ],
           "corroborated_by": [],
-          "id": "S33.8"
+          "id": "S34.8"
         }
       ],
       "dropped": 0,
-      "n": 33
-    },
-    {
-      "id": "e24227ee58",
-      "url": "https://rsmus.com/newsroom/2026/rsm-survey-middle-market-embraced-ai-now-comes-hard-part",
-      "title": "RSM Survey: The Middle Market Has Embraced AI — RSM",
-      "provider": "tinyfish",
-      "discussion": null,
-      "type": "vendor",
-      "published": "2026-07-21",
-      "org": "RSM US LLP",
-      "quality": 0.6,
-      "claims": [
-        {
-          "question": "q5",
-          "claim": "RSM's survey of 1,030 senior business leaders found 86% of organizations had partially or fully integrated AI, 97% reported satisfaction, 54% said AI investments exceeded ROI expectations, 58% planned to invest $1 million or more in AI that fiscal year, and 84% expected AI spending to increase next year.",
-          "quote": "The survey of 1,030 senior business leaders found that 86% of organizations have partially or fully integrated AI into their operations, while 97% report satisfaction with their AI investments. More than half (54%) say AI investments have exceeded ROI expectations, and 58% plan to invest $1 million or more in AI during the current fiscal year and 84% expect AI spending to increase next year.",
-          "numbers": [
-            "1,030",
-            "86%",
-            "97%",
-            "54%",
-            "58%",
-            "$1 million",
-            "84%"
-          ],
-          "corroborated_by": [],
-          "id": "S34.1"
-        },
-        {
-          "question": "q4",
-          "claim": "Nearly half of respondents (45%) said their organizations focus on implementing AI where it delivers clear value today, versus 17% pursuing transformational initiatives across the enterprise.",
-          "quote": "Nearly half (45%) of respondents say their organizations are focused on implementing AI where it delivers clear value today, compared to just 17% pursuing transformational initiatives across the enterprise.",
-          "numbers": [
-            "45%",
-            "17%"
-          ],
-          "corroborated_by": [],
-          "id": "S34.2"
-        },
-        {
-          "question": "q3",
-          "claim": "Among organizations reporting moderate or limited pilot success, the leading barriers to scaling AI were data quality issues (53%), integration challenges (47%), unclear ROI (33%), and security/compliance concerns (33%).",
-          "quote": "Among organizations reporting moderate or limited pilot success, the leading barriers to scaling AI include:\n\n*   Data quality issues (53%)\n*   Integration challenges (47%)\n*   Unclear ROI (33%)\n*   Security and compliance concerns (33%)",
-          "numbers": [
-            "53%",
-            "47%",
-            "33%",
-            "33%"
-          ],
-          "corroborated_by": [],
-          "id": "S34.3"
-        },
-        {
-          "question": "q3",
-          "claim": "Across all respondents, the top AI deployment inhibitor was data quality and availability (34%), followed by security and privacy concerns (30%), legacy systems integration (28%), and talent and skills gaps (28%).",
-          "quote": "Across all respondents, data quality and availability issues remain the top inhibitor to AI deployment (34%), followed by security and privacy concerns (30%), legacy systems integration (28%), and talent and skills gaps (28%).",
-          "numbers": [
-            "34%",
-            "30%",
-            "28%",
-            "28%"
-          ],
-          "corroborated_by": [],
-          "id": "S34.4"
-        },
-        {
-          "question": "q3",
-          "claim": "85% of respondents agreed executive leadership was more enthusiastic about AI than employees, 88% believed workforce size and composition would look fundamentally different within two to three years because of AI, and 91% expected humans and AI systems to work together as integrated teams in that timeframe.",
-          "quote": "Eighty-five percent of respondents agree that executive leadership is more enthusiastic about AI than employees, while 88% believe their workforce size and composition will look fundamentally different within the next two to three years because of AI. At the same time, 91% expect humans and AI systems to work together as integrated teams during that timeframe.",
-          "numbers": [
-            "85%",
-            "88%",
-            "two to three",
-            "91%"
-          ],
-          "corroborated_by": [],
-          "id": "S34.5"
-        },
-        {
-          "question": "q3",
-          "claim": "67% of organizations said they apply AI governance controls before pilot or production stages.",
-          "quote": "While 67% of organizations say they apply AI governance controls before pilot or production stages, the findings indicate that governance will become increasingly important as AI moves from isolated use cases into core business processes.",
-          "numbers": [
-            "67%"
-          ],
-          "corroborated_by": [],
-          "id": "S34.6"
-        },
-        {
-          "question": "q4",
-          "claim": "97% reported moderate or high success from AI pilots over the past two years; 73% currently used generative AI, 64% language AI, and 61% prediction AI.",
-          "quote": "*   97% report moderate or high success from AI pilots conducted over the past two years\n*   73% currently use generative AI, followed by language AI (64%) and prediction AI (61%)",
-          "numbers": [
-            "97%",
-            "two",
-            "73%",
-            "64%",
-            "61%"
-          ],
-          "corroborated_by": [],
-          "id": "S34.7"
-        }
-      ],
-      "dropped": 1,
       "n": 34
     },
     {
@@ -3141,94 +3030,6 @@
       ],
       "dropped": 0,
       "n": 35
-    },
-    {
-      "id": "d9d61dbd00",
-      "url": "https://x.com/Recuenco/status/2134187929836609726",
-      "title": "Thread on skunkworks, the AI chasm and jerboas — Javier G. Recuenco",
-      "provider": "tinyfish",
-      "discussion": null,
-      "type": "forum",
-      "published": "2026-12-19",
-      "org": "Javier G. Recuenco",
-      "quality": 0.35,
-      "claims": [
-        {
-          "question": "q1",
-          "claim": "Recuenco defines the AI Chasm as the structural gap between local experimentation and real organizational commitment, inspired by Geoffrey Moore's chasm between visionary early adopters and the pragmatic early majority.",
-          "quote": "Inspirado en el “chasm” de Geoffrey Moore entre early adopters visionarios y la early majority pragmática, el IA Chasm es la brecha estructural entre la experimentación local y el compromiso organizativo real.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S36.1"
-        },
-        {
-          "question": "q3",
-          "claim": "Recuenco says most companies get stuck after pilots, demos and proofs of concept because of unclear ownership, weak success metrics, compliance-focused governance, fragmented data, lack of prioritization and cultural resistance.",
-          "quote": "Las empresas lanzan pilotos, demos y pruebas de concepto que generan entusiasmo y resultados anecdóticos. Pero la mayoría se atasca: no hay ownership claro, métricas de éxito débiles, gobernanza centrada en compliance más que en valor, datos fragmentados, falta de priorización y resistencia cultural.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S36.2"
-        },
-        {
-          "question": "q3",
-          "claim": "Recuenco says the chasm is cultural, capability-related, governance-related and strategic-alignment-related, not only technical, and that crossing it requires redesigning processes, incentives and structures rather than merely deploying AI.",
-          "quote": "El chasm es cultural, de capacidades, de gobernanza y de alineación estratégica, no solo técnico. Cruzarlo exige rediseñar procesos, incentivos y estructuras, no solo “poner IA”.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S36.3"
-        },
-        {
-          "question": "q4",
-          "claim": "Recuenco argues the AI Chasm is not crossed with more pilots or hype but with structures that avoid triggering organizational antibodies until change is irreversible.",
-          "quote": "El IA Chasm no se cruza con más pilotos ni con más hype, sino con estructuras que eviten despertar los anticuerpos hasta que el cambio sea irreversible.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S36.4"
-        },
-        {
-          "question": "q4",
-          "claim": "Recuenco says radical change requires a protected enclave with small size, concentrated authority, its own metrics, controlled access and often secrecy or semi-secrecy in early phases.",
-          "quote": "Para que lo radical salga adelante hace falta un enclave protegido: tamaño reducido, autoridad concentrada, métricas propias, acceso controlado y, a menudo, secreto o semi-secreto al menos en las fases tempranas.",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S36.5"
-        },
-        {
-          "question": "q5",
-          "claim": "Recuenco estimates that the AI chasm in large corporations will last about 18-24 months.",
-          "quote": "Mi estimación es que el IA chasm en las grandes corporaciones será de unos 18-24 meses.",
-          "numbers": [
-            "18-24"
-          ],
-          "corroborated_by": [],
-          "id": "S36.6"
-        }
-      ],
-      "dropped": 0,
-      "n": 36
-    },
-    {
-      "id": "71b5903f18",
-      "url": "https://en.wikipedia.org/wiki/Crossing_the_Chasm",
-      "title": "Crossing the Chasm — Wikipedia",
-      "provider": "tinyfish",
-      "discussion": null,
-      "type": "other",
-      "published": "2003-06-11",
-      "org": "Wikipedia contributors",
-      "quality": 0.3,
-      "claims": [
-        {
-          "question": "q1",
-          "claim": "Everett Rogers challenged the chasm concept, stating that past research showed no support for a chasm between adopter categories and that innovativeness is continuous with no sharp breaks.",
-          "quote": "Past research shows no support for this claim of a chasm between certain adopter categories. On the contrary, innovativeness, if measured properly, is a continuous variable and there are no sharp breaks or discontinuities between adjacent adopter categories (although there are important differences between them)\".",
-          "numbers": [],
-          "corroborated_by": [],
-          "id": "S37.1"
-        }
-      ],
-      "dropped": 4,
-      "n": 37
     }
   ]
 }
