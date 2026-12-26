@@ -1,0 +1,71 @@
+{
+  "relevant": true,
+  "source_type": "academic",
+  "published": "2024-08-13",
+  "author_or_org": "James Ryseff, Brandon De Bruhl, Sydne J. Newberry (RAND Corporation)",
+  "claims": [
+    {
+      "question": "q3",
+      "claim": "Eighty-four percent of the 50 industry interviewees cited leadership-driven root causes as a primary reason AI projects fail.",
+      "quote": "Eighty-four percent of our interviewees cited one or more of these root causes as the primary reason that AI projects would fail.",
+      "numbers": [
+        "84 percent"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Thirty of 50 industry interviewees reported persistent data-quality issues as a cause of AI project failure.",
+      "quote": "Many interviewees (30 of 50) discussed persistent issues with data quality.",
+      "numbers": [
+        "30",
+        "50"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Fourteen of 50 interviewees reported that senior leaders underestimated the time needed to train an effective AI model.",
+      "quote": "Finally, many interviewees (14 of 50) reported finding that senior leaders often underestimated the amount of time that it would take to train an AI model that was effective at solving their business problems.",
+      "numbers": [
+        "14",
+        "50"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The report cites an estimate that more than 80 percent of AI projects fail, twice the failure rate of non-AI corporate IT projects.",
+      "quote": "By some estimates, more than 80 percent of AI projects fail. 13 This is twice the already-high rate of failure in corporate information technology (IT) projects that do not involve AI. 14",
+      "numbers": [
+        "80 percent",
+        "twice"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "A cited survey found that only 14 percent of organizations said they were fully ready to integrate AI into their businesses.",
+      "quote": "Despite this, the same survey found that only 14 percent of organizations responded that they were fully ready to integrate AI into their businesses.",
+      "numbers": [
+        "14 percent"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "One survey cited by the report found that 58 percent of midsize corporations had deployed at least one AI model to production.",
+      "quote": "one survey found that 58 percent of midsize corporations 3 had deployed at least one AI model to production. 4",
+      "numbers": [
+        "58 percent"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "The report defines midsize corporations by annual revenue of $100 million to $499 million, not by a 50-250 employee headcount.",
+      "quote": "Midsize corporations are those with between $100 million and $499 million in annual revenue.",
+      "numbers": [
+        "$100 million",
+        "$499 million"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 1,
+  "model": "deepseek-v4-flash",
+  "url": "https://rand.org/content/dam/rand/pubs/research_reports/RRA2600/RRA2680-1/RAND_RRA2680-1.pdf"
+}

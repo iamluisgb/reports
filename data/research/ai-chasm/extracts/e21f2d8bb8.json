@@ -1,0 +1,78 @@
+{
+  "relevant": true,
+  "source_type": "primary",
+  "published": "2025-09-24",
+  "author_or_org": "MIT NANDA; Aditya Challapally, Chris Pease, Ramesh Raskar, Pradyumna Chari",
+  "claims": [
+    {
+      "question": "q1",
+      "claim": "The report calls the stark split across buyers and builders the GenAI Divide, reporting that 95% of organizations get zero return while 5% of integrated AI pilots extract millions in value despite $30–40 billion in enterprise investment.",
+      "quote": "Despite $30 –40 billion in enterprise investment into GenAI, this report uncovers a surprising result in that 95% of organizations are getting zero return. The outcomes are so starkly divided across both buyers (enterprises, mid-market, SMBs) and builders (startups, vendors, consultancies) that we call it the GenAI Divide. Just 5% of integrated AI pilots are extracting millions in value, while the vast majority remain stuck with no measurable P&L impact.",
+      "numbers": [
+        "$30 –40 billion",
+        "95%",
+        "5%"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The report's preliminary research covers January–June 2025 and uses a systematic review of over 300 publicly disclosed AI initiatives, structured interviews with 52 organizations, and survey responses from 153 senior leaders at four major industry conferences.",
+      "quote": "Research Period: January – June 2025 \n\nMethodology: This report is based on a multi-method research design that includes a systematic review of over 300 publicly disclosed AI initiatives, structured interviews with representatives from 52 organizations, and survey responses from 153 senior leaders collected across four major industry conferences.",
+      "numbers": [
+        "January – June 2025",
+        "300",
+        "52",
+        "153",
+        "four"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The report cautions that its pilot-to-production figures are directionally accurate from individual interviews rather than official company reporting, with varying sample sizes and success definitions across organizations.",
+      "quote": "Research Limitations: These figures are directionally accurate based on individual interviews rather than official company reporting. Sample sizes vary by category, and success definitions may differ across organizations.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "The report attributes the scaling barrier primarily to learning: most GenAI systems do not retain feedback, adapt to context, or improve over time, not to infrastructure, regulation, or talent.",
+      "quote": "The core barrier to scaling is not infrastructure, regulation, or talent. It is learning. Most GenAI systems do not retain feedback, adapt to context, or improve over time.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "In the interview sample, external partnerships with learning-capable customized tools reached deployment about 67% of the time versus about 33% for internally built tools; the authors note these are self-reported and may not account for confounders.",
+      "quote": "In our sample, external partnerships with learning-capable, customized tools reached deployment ~67% of the time, compared to ~33% for internally built tools. While these figures reflect self-reported outcomes and may not account for all confounding variables, the magnitude of difference was consistent across interviewees.",
+      "numbers": [
+        "~67%",
+        "~33%"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "Successful organizations buy rather than build, empower line managers rather than central labs, and select tools that integrate deeply while adapting over time.",
+      "quote": "Organizations that successfully cross the GenAI Divide do three things differently: they buy rather than build, empower line managers rather than central labs, and select tools that integrate deeply while adapting over time.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "Best-in-class organizations reported BPO elimination of $2-10M annually in customer service and document processing.",
+      "quote": "BPO elimination: $2-10M annually in customer service and document processing",
+      "numbers": [
+        "$2-10M"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "The report defines enterprises as firms with over $100 million in annual revenue; they lead pilot count and staff allocation but report the lowest pilot-to-scale conversion, while top mid-market companies averaged 90 days from pilot to full implementation versus nine months or longer for enterprises.",
+      "quote": "Enterprises, defined here as firms with over $100 million in annual revenue, lead in pilot count and allocate more staff to AI-related initiatives. Yet this intensity has not translated into success. These organizations report the lowest rates of pilot-to-scale conversion.\n\nBy contrast, mid-market companies moved faster and more decisively. Top performers reported average timelines of 90 days from pilot to full implementation. Enterprises, by comparison, took nine months or longer.",
+      "numbers": [
+        "$100 million",
+        "90 days",
+        "nine months"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://cdn.publicsectornetwork.com/insight/pdfs/MIT_The_GenAI_Divide_-_The_State_of_AI_in_Business_2025_bb97ee.pdf"
+}

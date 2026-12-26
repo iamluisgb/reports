@@ -1,0 +1,39 @@
+{
+  "relevant": true,
+  "source_type": "vendor",
+  "published": "2025-02-26",
+  "author_or_org": "Gartner",
+  "claims": [
+    {
+      "question": "q2",
+      "claim": "A Gartner survey of 1,203 data management leaders in July 2024 found that 63% of organizations either do not have or are unsure if they have the right data management practices for AI.",
+      "quote": "Sixty-three percent of organizations either do not have or are unsure if they have the right data management practices for AI, according to a survey by Gartner. A survey of 1,203 data management leaders in July 2024 found that organizations that fail to realize the vast differences between AI-ready data requirements and traditional data management will endanger the success of their AI efforts.",
+      "numbers": [
+        "Sixty-three percent",
+        "1,203",
+        "July 2024"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Gartner predicts that through 2026, organizations will abandon 60% of AI projects that are unsupported by AI-ready data.",
+      "quote": "In fact, Gartner predicts that through 2026, organizations will abandon 60% of AI projects unsupported by AI-ready data.",
+      "numbers": [
+        "2026",
+        "60%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "The same Gartner survey found that organizations failing to recognize the differences between AI-ready data requirements and traditional data management will endanger their AI efforts.",
+      "quote": "A survey of 1,203 data management leaders in July 2024 found that organizations that fail to realize the vast differences between AI-ready data requirements and traditional data management will endanger the success of their AI efforts.",
+      "numbers": [
+        "1,203",
+        "July 2024"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk"
+}

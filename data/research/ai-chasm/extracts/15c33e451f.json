@@ -1,0 +1,64 @@
+{
+  "relevant": true,
+  "source_type": "official",
+  "published": "2026-11-05",
+  "author_or_org": "EU Artificial Intelligence Act (artificialintelligenceact.eu) — official text of Regulation (EU) 2024/1689 as published in the Official Journal",
+  "claims": [
+    {
+      "question": "q3",
+      "claim": "EU law requires high-risk AI systems to be designed and developed — including with appropriate human-machine interface tools — so that they can be effectively overseen by natural persons for the whole period they are in use, which is a binding governance/oversight constraint on putting such systems into production.",
+      "quote": "1.High-risk AI systems shall be designed and developed in such a way, including with appropriate human-machine interface tools, that they can be effectively overseen by natural persons during the period in which they are in use.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "The declared objective of that human oversight is to prevent or minimise risks to health, safety or fundamental rights arising from use of a high-risk AI system as intended or under reasonably foreseeable misuse.",
+      "quote": "2.Human oversight shall aim to prevent or minimise the risks to health, safety or fundamental rights",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "Oversight measures must be proportionate to the level of risk, autonomy and context of use of the high-risk system, and may be split between measures built in by the provider and measures the deployer must implement.",
+      "quote": "3.The oversight measures shall be commensurate with the risks, level of autonomy and context of use of the high-risk AI system",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "Deployers must be given the information needed for assigned oversight staff to understand the system's capacities and limitations and monitor its operation, including detecting anomalies and unexpected performance.",
+      "quote": "(a)to properly understand the relevant capacities and limitations of the high-risk AI system",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "Oversight staff must be made aware of automation bias, i.e. the tendency to automatically rely or over-rely on the output of a high-risk AI system.",
+      "quote": "to remain aware of the possible tendency of automatically relying or over-relying on the output produced by a high-risk AI system",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "Oversight must include the practical ability to intervene in, or stop, the system via a 'stop' button or similar procedure that brings it to a halt in a safe state.",
+      "quote": "or interrupt the system through a ‘stop’ button or a similar procedure that allows the system to come to a halt in a safe state.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "For biometric identification systems listed in Annex III point 1(a), no action or decision may be based on the system's identification unless it has been separately verified and confirmed by at least two natural persons with the necessary competence, training and authority (with a proportionality exemption for law enforcement, migration, border control or asylum).",
+      "quote": "unless that identification has been separately verified and confirmed by at least two natural persons with the necessary competence, training and authority.",
+      "numbers": [
+        "at least two natural persons"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "The human oversight obligations for high-risk AI systems become applicable on 2 December 2027 for Annex III systems and 2 August 2028 for Annex I systems.",
+      "quote": "Comes into force 2 December 2027 (high-risk under Annex III) / 2 August 2028 (high-risk under Annex I)",
+      "numbers": [
+        "2 December 2027",
+        "2 August 2028"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://artificialintelligenceact.eu/article/14/"
+}

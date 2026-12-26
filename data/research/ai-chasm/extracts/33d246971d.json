@@ -1,0 +1,75 @@
+{
+  "relevant": true,
+  "source_type": "vendor",
+  "published": null,
+  "author_or_org": "Erik van Vulpen and Dr Marna van der Merwe / AIHR",
+  "claims": [
+    {
+      "question": "q1",
+      "claim": "AIHR defines the AI chasm as the structural gap between experimentation and organizational commitment, an inflection point where pilots must become deliberate enterprise priorities.",
+      "quote": "The AI chasm is the structural gap between experimentation and organizational commitment. It is the inflection point at which early pilots must move beyond isolated wins and become deliberate enterprise priorities.",
+      "numbers": []
+    },
+    {
+      "question": "q2",
+      "claim": "AIHR says its research across 300+ organizations defines four AI maturity phases and that most organizations remain in phases 1 and 2.",
+      "quote": "Our research across 300+ organizations confirms that. We define four phases of AI maturity: Resistance, Experimentation, Commitment, and Integration. The majority of organizations today remain in Phases 1 and 2, with only a small minority having crossed into Phase 3 or beyond.",
+      "numbers": [
+        "300+",
+        "four",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The source cites McKinsey that 78% of organizations use AI in at least one business function but only 6% generate meaningful returns.",
+      "quote": "According to [McKinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-how-organizations-are-rewiring-to-capture-value), 78% of organizations use AI in at least one business function, yet only 6% generate meaningful returns.",
+      "numbers": [
+        "78%",
+        "6%"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The source cites that 95% of generative AI pilots fail to deliver measurable impact and over 80% of AI projects fail.",
+      "quote": "Businesses face major gaps in AI adoption. [95% of generative AI pilots fail](https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf) to deliver measurable impact despite unprecedented investments, with over 80% of AI projects failing.",
+      "numbers": [
+        "95%",
+        "80%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "AIHR lists bottlenecks including unclear value definition, lack of prioritization, capability gap, skills not scaled, and lack of strategic alignment; it reports only 30% have prioritized use cases, close to 70% lack data/tools/infrastructure, and only 35% have skills and exposure.",
+      "quote": "1.   **Unclear value definition:** Organizations lack clear AI success metrics, signaling limited clarity on how AI impact is measured.\n2.   **Lack of prioritization:**Only 30% of organizations report a clearly defined purpose and prioritized AI use cases.\n3.   **Capability gap:** Close to 70% of organizations do not feel they have the right data, tools, or infrastructure in place to leverage AI.\n4.   **Skills not scaled:** Only 35% report having the skills and exposure needed to integrate AI into daily workflows.\n5.   **Lack of strategic alignment:**Teams and departments are not aligned on what success looks like or where to focus, resulting in limited prioritization, failure to scale what works, and failure to eliminate what doesn’t.",
+      "numbers": [
+        "30%",
+        "70%",
+        "35%"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "High-performing organizations treat AI use cases as business cases, define success in CFO/CEO terms such as cost reduction, revenue, risk, or speed, and avoid measuring AI by adoption or tool usage.",
+      "quote": "High-performing organizations treat AI use cases as business cases first. They define success in terms that the CFO and CEO recognize: cost reduction, revenue generation, risk mitigation, or speed to decision. They resist the temptation to measure AI by adoption rates or tool usage, and instead hold teams accountable for outcomes.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "Organizations that cross the chasm redesign work and job responsibilities, decision rights, and performance expectations, not just workflows or tools.",
+      "quote": "They also redesign work, not just workflows. Where most organizations layer AI onto existing processes, organizations that cross the chasm ask a harder question: what does this role, team, or function look like when AI is a core input to how work gets done? The answer usually requires redesigning job responsibilities, decision rights, and performance expectations, not just providing access to new tools.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "Organizations that cross the chasm formalize AI ownership at the business-unit level, making AI part of how each function plans, operates, and reports.",
+      "quote": "Finally, they formalize AI ownership at the business unit level. AI stops being an IT or innovation team initiative and becomes part of how each function plans, operates, and reports.",
+      "numbers": []
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://www.aihr.com/leading-hr/ai-in-hr-chasm/"
+}

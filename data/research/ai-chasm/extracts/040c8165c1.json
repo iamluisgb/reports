@@ -1,0 +1,73 @@
+{
+  "relevant": true,
+  "source_type": "vendor",
+  "published": "2026-01-14",
+  "author_or_org": "C.H. Robinson (sponsored content first published on Bloomberg)",
+  "claims": [
+    {
+      "question": "q2",
+      "claim": "The article cites Boston Consulting Group for the claim that three-quarters of C-suite executives report no tangible returns from AI investments.",
+      "quote": "Three-quarters of C-suite executives report seeing no tangible returns from their AI investments, according to Boston Consulting Group.",
+      "numbers": [
+        "Three-quarters"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "C.H. Robinson reports 40% productivity gains, 30+ AI agents handling more than 3 million tasks, and price quotes produced in 32 seconds instead of hours.",
+      "quote": "The numbers tell the story: 40% productivity gains, 30+ AI agents processing more than 3 million tasks, price quotes in 32 seconds instead of hours.",
+      "numbers": [
+        "40%",
+        "30+",
+        "3 million",
+        "32 seconds"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "The company claims seven consecutive quarters of market outperformance and more than a doubling of its stock price during an industry downturn.",
+      "quote": "The company has delivered seven consecutive quarters of market outperformance, more than doubling its stock price during an industry downturn.",
+      "numbers": [
+        "seven consecutive quarters"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "The remedy described is process-first: mapping the quote-to-cash workflow to find bottlenecks and waste before deploying AI agents, rather than starting with technology.",
+      "quote": "C.H. Robinson mapped its quote-to-cash workflow — the process from customer inquiry to payment — identified bottlenecks and waste, then deployed AI agents that worked with precision to automate routine tasks.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "The source states that pursuing many use cases at once dilutes focus and obscures impact, and that concentrating resources on a few high-impact processes drove success.",
+      "quote": "Many organizations also chase multiple use cases simultaneously — diluting focus and obscuring impact. C.H. Robinson succeeded by concentrating resources on high-impact processes.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "The CEO argues leaders must be directly involved rather than delegating AI transformation to technology teams, and must understand the workflows and data themselves.",
+      "quote": "Bozeman is passionate about not just delegating AI transformation to technology teams. Business leaders should be directly involved in the process. “You need to become hands-on,” he says. “That means going deep and understanding your workflows, understanding your data.”",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "The decision to move to agentic AI in 2024 was made in three weeks, against a stated historical norm of a two-year decision process.",
+      "quote": "When the need to move faster surfaced during an executive review, C.H. Robinson made the call in three weeks. “Historically, a decision like that might have been a two-year process,” Bozeman notes.",
+      "numbers": [
+        "three weeks",
+        "two-year"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "In September, one AI agent captured 318,000 freight tracking updates from phone calls, data the company says was previously invisible to its systems.",
+      "quote": "In September alone, one AI agent captured 318,000 freight tracking updates from phone calls — data previously invisible to the company's systems.",
+      "numbers": [
+        "318,000"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://www.chrobinson.com/en-us/about-us/newsroom/news/2026/how-a-lean-ai-strategy-delivers-results"
+}

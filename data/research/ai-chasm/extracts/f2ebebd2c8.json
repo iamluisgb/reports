@@ -1,0 +1,95 @@
+{
+  "relevant": true,
+  "source_type": "data",
+  "published": "2026-12-15",
+  "author_or_org": "Eurostat",
+  "claims": [
+    {
+      "question": "q5",
+      "claim": "In 2025, EU-27 use of at least one AI technology was much lower in small enterprises than in medium and large enterprises.",
+      "quote": "EU-27, 2025, use at least one AI technology: 17.0% of small enterprises (10-49 persons employed), 30.4% of medium enterprises (50-249), 55.0% of large enterprises (250 or more).",
+      "numbers": [
+        "2025",
+        "17.0%",
+        "10-49",
+        "30.4%",
+        "50-249",
+        "55.0%",
+        "250"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "In 2026, EU-27 use of at least one AI technology rose to 28.8% of small enterprises, 46.4% of medium enterprises and 70.8% of large enterprises.",
+      "quote": "EU-27, 2026, use at least one AI technology: 28.8% of small enterprises (10-49 persons employed), 46.4% of medium enterprises (50-249), 70.8% of large enterprises (250 or more).",
+      "numbers": [
+        "2026",
+        "28.8%",
+        "10-49",
+        "46.4%",
+        "50-249",
+        "70.8%",
+        "250"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "In Spain in 2025, use of at least one AI technology was 17.2% in small enterprises, 30.1% in medium enterprises and 57.5% in large enterprises.",
+      "quote": "Spain, 2025, use at least one AI technology: 17.2% of small enterprises (10-49 persons employed), 30.1% of medium enterprises (50-249), 57.5% of large enterprises (250 or more).",
+      "numbers": [
+        "2025",
+        "17.2%",
+        "10-49",
+        "30.1%",
+        "50-249",
+        "57.5%",
+        "250"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "In Spain in 2026, use of at least one AI technology was 28.6% in small enterprises, 48.9% in medium enterprises and 74.4% in large enterprises.",
+      "quote": "Spain, 2026, use at least one AI technology: 28.6% of small enterprises (10-49 persons employed), 48.9% of medium enterprises (50-249), 74.4% of large enterprises (250 or more).",
+      "numbers": [
+        "2026",
+        "28.6%",
+        "10-49",
+        "48.9%",
+        "50-249",
+        "74.4%",
+        "250"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "In 2025, EU-27 use of at least three AI technologies was 6.5% in small enterprises, 13.7% in medium enterprises and 33.6% in large enterprises.",
+      "quote": "EU-27, 2025, use at least three AI technologies: 6.5% of small enterprises (10-49 persons employed), 13.7% of medium enterprises (50-249), 33.6% of large enterprises (250 or more).",
+      "numbers": [
+        "2025",
+        "6.5%",
+        "10-49",
+        "13.7%",
+        "50-249",
+        "33.6%",
+        "250"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "In Spain in 2026, use of at least three AI technologies was 12.6% in small enterprises, 27.4% in medium enterprises and 52.3% in large enterprises.",
+      "quote": "Spain, 2026, use at least three AI technologies: 12.6% of small enterprises (10-49 persons employed), 27.4% of medium enterprises (50-249), 52.3% of large enterprises (250 or more).",
+      "numbers": [
+        "2026",
+        "12.6%",
+        "10-49",
+        "27.4%",
+        "50-249",
+        "52.3%",
+        "250"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?geo=EU27_2020&geo=ES&unit=PC_ENT&sinceTimePeriod=2025"
+}

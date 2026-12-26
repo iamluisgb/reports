@@ -1,0 +1,80 @@
+{
+  "slug": "ai-chasm",
+  "title": "The AI Chasm: from pilots to production",
+  "thesis": "Companies do not cross the AI chasm with more pilots but by choosing one task, measuring one business number and putting it into production with an owner; this is easier in a mid-sized company than in a large one because the obstacle there is capability, not politics.",
+  "audience": "Executives and owners of mid-sized companies deciding where to put AI",
+  "since": "2015-01-01",
+  "per_question": 20,
+  "keep_providers": [
+    "tinyfish"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What is the 'AI chasm', and where does the concept come from (Geoffrey Moore's chasm, AIHR, J. G. Recuenco)?",
+      "queries": [
+        "AIHR Crossing the AI Chasm",
+        "Geoffrey Moore crossing the chasm definition"
+      ],
+      "providers": [
+        "web"
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Which studies measure the gap, what exactly did they measure (method, sample, date), and which widely quoted figures do not hold?",
+      "queries": [
+        "MIT NANDA GenAI Divide report",
+        "McKinsey State of AI 2026",
+        "BCG 2026 AI value",
+        "Gartner pilot phase and abandoned projects",
+        "Deloitte State of AI in the Enterprise 2026",
+        "firm data on AI executive survey"
+      ],
+      "providers": [
+        "web"
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Why do companies get stuck between experimentation and production use (value metric, prioritisation, owner, data, skills, governance, internal resistance)?",
+      "queries": [
+        "RAND root causes AI project failure",
+        "AI-ready data abandoned projects",
+        "mapping problem field experiment",
+        "resistance and sabotage survey",
+        "organizational barriers to technology adoption"
+      ],
+      "providers": [
+        "web"
+      ]
+    },
+    {
+      "id": "q4",
+      "question": "What do the companies that get a return do differently, and what do documented cases with before/after measurements show?",
+      "queries": [
+        "measured AI productivity field evidence",
+        "C.H. Robinson AI agents results",
+        "Klarna AI customer service reversal",
+        "human oversight and logging EU AI Act"
+      ],
+      "providers": [
+        "web"
+      ]
+    },
+    {
+      "id": "q5",
+      "question": "How do the problem and the remedy differ between large companies and mid-sized companies (50-250 people), and what do EU and Spanish data show?",
+      "queries": [
+        "Eurostat AI use by size class 2026",
+        "INE ONTSI Spain AI use by size",
+        "OECD SME AI adoption",
+        "middle market AI survey",
+        "Census AI diffusion by firm size"
+      ],
+      "providers": [
+        "web"
+      ]
+    }
+  ]
+}
