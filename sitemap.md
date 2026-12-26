@@ -21,7 +21,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ### Deep Dives
 
-- [Crossing the AI Chasm: from pilots to production](https://luisgonzalezbernal.com/reports/reports/ai-chasm.md) — 2026-12-26 · 24 min
+- [Crossing the AI Chasm: what we know today](https://luisgonzalezbernal.com/reports/reports/ai-chasm.md) — 2026-12-26 · 17 min
 - [What the World's Best Websites Are Doing in the AI Era (2026)](https://luisgonzalezbernal.com/reports/reports/world-class-websites-2026-10-03.md) — 2026-10-03 · 38 min
 - [AI-Native Design: Autonomy, Trust and the Limits of Chat](https://luisgonzalezbernal.com/reports/reports/ai-native-design-patterns-2026-07-17.md) — 2026-07-17 · 9 min
 - [Can Agents Run a Business? What the Evidence Shows](https://luisgonzalezbernal.com/reports/reports/agents-running-businesses-2026-06-27.md) — 2026-06-27 · 10 min
