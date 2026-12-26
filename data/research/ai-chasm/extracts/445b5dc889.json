@@ -1,0 +1,79 @@
+{
+  "relevant": true,
+  "source_type": "academic",
+  "published": null,
+  "author_or_org": "Joel Becker, Nate Rush, Beth Barnes, David Rein (Model Evaluation & Threat Research / METR)",
+  "claims": [
+    {
+      "question": "q2",
+      "claim": "The METR study is an RCT with 16 moderately AI-experienced developers completing 246 tasks in mature projects where they averaged 5 years of prior experience.",
+      "quote": "16 developers with moderate AI experience complete 246 tasks in mature projects on which they have an aver-age of 5 years of prior experience.",
+      "numbers": [
+        "16",
+        "246",
+        "5"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The study measures early-2025 AI tools at the February–June 2025 frontier on experienced open-source developers via a randomized controlled trial.",
+      "quote": "We conduct a randomized controlled trial (RCT) to understand how AI tools at the February–June 2025 frontier affect the produc-tivity of experienced open-source developers.",
+      "numbers": [
+        "February–June 2025"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "In the METR RCT, allowing AI increased issue implementation time by 19% on average.",
+      "quote": "We find that when developers use AI tools, they implement issues in 19% more time on average (Figure 1), and nearly all quantiles of observed implementation time see AI-allowed issues taking longer (Figure 5).",
+      "numbers": [
+        "19%"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "Developers predicted AI would reduce completion time by 24% before the study and estimated post hoc that it reduced time by 20%.",
+      "quote": "Before tasks are randomized, developers forecast that allowing AI will reduce completion time by 24%. After study participation, developers estimate that allowing AI reduced completion time by 20%.",
+      "numbers": [
+        "24%",
+        "20%"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The observed slowdown contradicts expert predictions that AI would make work 39% shorter for economics experts and 38% shorter for ML experts.",
+      "quote": "This slowdown also contradicts predictions from experts in economics (39% shorter) and ML (38% shorter).",
+      "numbers": [
+        "39%",
+        "38%"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "Earlier widely cited AI coding speedups of 56%, 21%, and 65% used artificial/synthetic tasks, limiting inference about real-world impact.",
+      "quote": "Peng et al. [10] and Paradis et al. [11] find 56% and 21% speedups on coding tasks when using AI assistance, and Weber et al. [18] finds a 65% increase in the rate of task requirements satisfied with AI tools. However, these studies use artificial/synthetic tasks that make it difficult to directly draw inferences about the real-world impact of AI tools.",
+      "numbers": [
+        "56%",
+        "21%",
+        "65%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Overoptimism about AI usefulness may cause developers to overuse AI assistance despite its negative productivity effect.",
+      "quote": "This overoptimistic view may lead developers to overuse AI assistance, despite its negative effect on their productivity.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "AI reliability was low in the study: developers accepted less than 44% of Cursor generations.",
+      "quote": "When using Cursor, developers accept <44% of the generations.",
+      "numbers": [
+        "44%"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf"
+}

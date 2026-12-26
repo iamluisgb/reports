@@ -1,0 +1,80 @@
+{
+  "relevant": true,
+  "source_type": "vendor",
+  "published": "2026-10-19",
+  "author_or_org": "Gartner, Inc. (press release quoting Alicia Mullery, VP Analyst)",
+  "claims": [
+    {
+      "question": "q2",
+      "claim": "In a Gartner survey of 2,002 CIOs and technology executives fielded May to July 2026, only 13% said their enterprise has realized significant or transformational value from AI so far, and Gartner states the likelihood of any AI use case succeeding remains one in five.",
+      "quote": "Only 13% of CIOs reported their enterprise has realized significant or transformational value from [AI](https://www.gartner.com/en/ai) so far according to Gartner, Inc., a business and technology insights company. While AI use cases have accelerated over the past two years, the likelihood of use case success remains one-in-five.",
+      "numbers": [
+        "13%",
+        "one-in-five"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The survey methodology and the definition of 'vanguards' (CIOs delivering better business outcomes while reporting high CEO-perceived AI value) are stated in the Gartner 2027 CIO and Technology Executive Agenda survey of 2,002 respondents from May to July 2026.",
+      "quote": "The [Gartner 2027 CIO and Technology Executive Agenda](https://www.gartner.com/en/chief-information-officer/insights/2027-cio-agenda-infographic-ec?utm_campaign=RM_GB_2027_ITCIO_NPP_PR1_27CIOAGENDA) survey of 2,002 CIOs and technology executives from May to July 2026 found that vanguards, defined as CIOs who are delivering better performance on business outcomes while also reporting high CEO-perceived AI value, are more likely to establish stopping rules at two points in the lifecycle: pilots and production.",
+      "numbers": [
+        "2,002",
+        "May to July 2026",
+        "two points"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Gartner attributes the value gap to missing fundamental disciplines: defining use-case value ahead of time and pre-set criteria for abandoning initiatives.",
+      "quote": "Volume is not value. AI is creating a reckoning for organizations that lack fundamental disciplines, such as defining use-case value ahead of time and establishing criteria for when to walk away.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "Organizations with guidelines for stopping an AI pilot before production are 2.3 times more likely to be vanguards, and those with guidelines for abandoning low-value AI already in production are 2.6 times more likely; yet only 31% and 17% of CIOs respectively have these practices.",
+      "quote": "Organizations with guidelines for determining when an AI pilot should not move to production are 2.3 times more likely to be vanguards, while those with guidelines for abandoning low-value AI initiatives already in production are 2.6 times more likely to be vanguards. However, only 31% and 17% of CIOs, respectively, reported having these practices in place.",
+      "numbers": [
+        "2.3",
+        "2.6",
+        "31%",
+        "17%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "58% of CIOs report increased pressure to deliver cost improvement from AI while 51% expect AI to raise the total cost of ownership of technology solutions; Gartner argues AI economics must be governed across the full lifecycle and that AI costs are probabilistic and incurred at run time rather than predictable like cloud/SaaS.",
+      "quote": "Funding for AI is increasing, and 58% of CIOs said they have increased pressure to deliver cost improvement from AI. At the same time, 51% of CIOs expected AI to increase the total cost of ownership of technology solutions (see Figure 1).",
+      "numbers": [
+        "58%",
+        "51%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Gartner argues the obstacle is governance and cost-accountability models, not only technology: many organizations still apply funding and governance models designed for cloud and SaaS, while AI costs are probabilistic and determined at run time.",
+      "quote": "Many organizations continue to apply funding and governance models designed for traditional technology investments such as cloud and SaaS,” said Mullery. “Unlike traditional technology costs, which are largely predictable, AI costs are probabilistic and determined at run time.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "Organizations with explicit plans to redesign roles for a human-agent workforce are 2.4 times more likely to be vanguards, but only 4% of CIOs report having such plans; Gartner frames workforce redesign, not headcount cuts, as the differentiator.",
+      "quote": "Organizations with explicit plans to redesign roles for a human-agent workforce are 2.4 times more likely to be vanguards, yet a significant execution gap exists, as only 4% of CIOs reported having such plans in place.",
+      "numbers": [
+        "2.4",
+        "4%"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "40% of surveyed CIOs expect to increase IT headcount within 12 months into 2027, particularly in cybersecurity and data and analytics, alongside compression and expansion of roles.",
+      "quote": "This creates a dual workforce shift where IT headcount can grow, with 40% of respondents expecting to increase IT headcount in 2027, particularly in [cybersecurity](https://www.gartner.com/en/cybersecurity/trends/cybersecurity-executive-outlook) and [data and analytics](https://www.gartner.com/en/data-analytics/topics/data-analytics-strategy) (see Figure 2), while roles simultaneously compress and expand.",
+      "numbers": [
+        "40%",
+        "2027"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://gartner.com/en/newsroom/press-releases/2026-10-19-gartner-survey-finds-only-13-percent-of-cios-say-their-enterprise-has-realized-significant-or-transformational-value-from-ai"
+}

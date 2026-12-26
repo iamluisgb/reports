@@ -1,0 +1,74 @@
+{
+  "relevant": true,
+  "source_type": "official",
+  "published": "2026-12-15",
+  "author_or_org": "Eurostat (statistical office of the European Union)",
+  "claims": [
+    {
+      "question": "q5",
+      "claim": "Eurostat reports that 32.5% of EU enterprises with 10 or more employees used AI technologies in 2026, up from 20.0% in 2025 and 13.5% in 2024, showing rapid growth in adoption across the EU.",
+      "quote": "In 2026, 32.5% of EU enterprises with 10 or more employees used AI technologies, up from 20.0% in 2025 and 13.5% in 2024.",
+      "numbers": [
+        "2026",
+        "32.5%",
+        "10",
+        "20.0%",
+        "2025",
+        "13.5%",
+        "2024"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "Only four EU countries had more than half of enterprises using AI in 2026, led by Denmark and the Netherlands (58.8% each), Finland (55.1%) and Belgium (50.3%), while Romania (12.0%), Bulgaria (17.2%) and Poland and Hungary (17.5% each) had the lowest shares; Spain is not among the countries named in this release.",
+      "quote": "In 4 EU countries, more than half of enterprises used AI in 2026. The highest shares were registered in Denmark and the Netherlands (both 58.8%), Finland (55.1%) and Belgium (50.3%). In contrast, Romania (12.0%), Bulgaria (17.2%), Poland and Hungary (both 17.5%) recorded the lowest shares.",
+      "numbers": [
+        "4",
+        "2026",
+        "58.8%",
+        "55.1%",
+        "50.3%",
+        "12.0%",
+        "17.2%",
+        "17.5%"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "The most common AI uses among EU enterprises in 2026 were analysis of written language (20.8%), generating pictures/videos/audio (18.6%), generating written or spoken language or code (15.2%) and speech-to-text conversion (12.1%) — i.e. the indicator measures deployed technology use, not whether use is in production at scale.",
+      "quote": "EU enterprises most often turned to AI technologies that analyse written language (20.8%). Other popular technologies included generating pictures, videos, audio (18.6%), generating written or spoken language or code (15.2%) and converting spoken language into a machine-readable format (12.1%).",
+      "numbers": [
+        "2026",
+        "20.8%",
+        "18.6%",
+        "15.2%",
+        "12.1%"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "The fastest-growing AI uses between 2025 and 2026 were generating pictures, videos or audio (+9.1 percentage points) and analysing written language (+9.0 percentage points), indicating growth concentrated in generative and language-analysis applications.",
+      "quote": "Compared with 2025, the uses of AI technology that grew the most in 2026 were generating pictures, videos or audio (+9.1 percentage points) and analysing written language (+9.0 percentage points).",
+      "numbers": [
+        "2025",
+        "2026",
+        "+9.1 percentage points",
+        "+9.0 percentage points"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The 2025 comparison figures are estimated rather than directly surveyed, because the 2026 survey implemented the NACE Rev. 2.1 activity classification — a comparability caveat for year-on-year adoption percentages.",
+      "quote": "Due to the implementation of NACE Rev. 2.1 in 2026, 2025 data under NACE Rev. 2.1 are estimates based on NACE Rev. 2 results.",
+      "numbers": [
+        "NACE Rev. 2.1",
+        "2026",
+        "2025",
+        "NACE Rev. 2"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 1,
+  "model": "deepseek-v4-flash",
+  "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2"
+}

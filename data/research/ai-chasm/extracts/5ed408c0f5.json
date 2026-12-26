@@ -1,0 +1,72 @@
+{
+  "relevant": true,
+  "source_type": "primary",
+  "published": "2026-12-08",
+  "author_or_org": "Gartner, Inc. (press release; analyst Mark Margevicius quoted)",
+  "claims": [
+    {
+      "question": "q2",
+      "claim": "A Gartner survey of 298 senior technology leaders responsible for infrastructure and operations and AI strategy, fielded June through August 2026, found that 35% of organizations restrict AI to a few specific production areas and therefore remain locked in the pilot phase.",
+      "quote": "Thirty-five percent of organizations restrict [AI](https://www.gartner.com/en/ai) to a few specific production areas, proving they remain locked in the pilot phase, according to a survey by Gartner, Inc., a business and technology insights company.\n\nA Gartner survey of 298 senior technology leaders responsible for [infrastructure and operations](https://www.gartner.com/en/publications/io-leadership-aligned-to-cio-priorities) (I&O) and AI strategy conducted from June through August of 2026 found that while organizations continue to invest heavily in AI initiatives and agentic systems, many struggle to scale deployments beyond narrowly defined use cases.",
+      "numbers": [
+        "Thirty-five percent",
+        "298",
+        "2026"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "In the same Gartner survey, 31% of I&O leaders named the inability to demonstrate clear, measurable business value or ROI as the primary barrier to scaling AI adoption.",
+      "quote": "Thirty-one percent of I&O leaders cited the inability to demonstrate clear, measurable business value or ROI as the primary barrier to scaling AI adoption.",
+      "numbers": [
+        "Thirty-one percent"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Gartner's analyst frames the stall as an operating-model problem rather than a technology problem: management structures around AI have not changed, and firms try to scale autonomous systems with processes designed for people.",
+      "quote": "“Many firms believe they have an AI problem when they actually have an operating model problem,” said [Mark Margevicius](https://www.gartner.com/en/analysts/mark-margevicius), VP Analyst at Gartner. “The technology is advancing quickly, but many of the management structures surrounding it haven't changed. Companies are trying to scale autonomous systems using processes originally designed for people.”",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "Gartner attributes the bottleneck partly to governance: agentic systems act at a speed and scale existing oversight was not built for, and the absence of clear decision rights and accountability creates bottlenecks limiting both scale and value.",
+      "quote": "“Enterprises need governance models capable of operating at machine speed,” said Margevicius. “Without clear decision rights and accountability, enterprises risk creating bottlenecks that limit both the scale and value of AI deployments.”",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "Gartner research finds organizations try to scale AI with operating models built for manual workflows and human coordination, so deployments stay confined to narrow production silos instead of enterprise-wide transformation.",
+      "quote": "Gartner research indicates that many organizations are attempting to scale AI using operating models originally designed for manual workflows and human coordination. As a result, AI deployments frequently remain confined to narrow production silos rather than delivering enterprise-wide transformation.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "Gartner's prescribed remedy for escaping the pilot phase is three actions: establish governance for autonomous systems, shift focus from ROI metrics to value metrics, and redesign operating models for agentic AI.",
+      "quote": "Gartner recommends that heads of I&O take three actions to accelerate AI adoption and move beyond the pilot phase: Establish governance for autonomous systems, shift focus from ROI metrics to value metrics and redesign operating models for the agentic era.",
+      "numbers": [
+        "three"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "Gartner argues the largest AI benefits appear in decision speed, resilience and adaptability, which do not fit traditional ROI measurement models.",
+      "quote": "“Every AI discussion eventually gets to ROI,” said Margevicius. “That is important, but some of the biggest benefits show up in areas like decision speed, resilience and adaptability. Those outcomes don't always fit neatly into traditional measurement models.”",
+      "numbers": []
+    },
+    {
+      "question": "q2",
+      "claim": "Gartner forecasts that by 2029, 70% of enterprises will deploy agentic AI as part of IT infrastructure operations, up from less than 5% in 2025.",
+      "quote": "Gartner predicts that by 2029, 70% of enterprises will deploy agentic AI as part of [IT infrastructure](https://www.gartner.com/en/infrastructure-and-it-operations-leaders/topics/i-and-o-strategy) operations, up from less than 5% in 2025.",
+      "numbers": [
+        "2029",
+        "70%",
+        "less than 5%",
+        "2025"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://gartner.com/en/newsroom/press-releases/2026-12-08-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase"
+}

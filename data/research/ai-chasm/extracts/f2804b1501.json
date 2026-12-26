@@ -1,0 +1,60 @@
+{
+  "relevant": true,
+  "source_type": "official",
+  "published": "2026-09-21",
+  "author_or_org": "Observatorio Nacional de Tecnología y Sociedad (Ontsi)",
+  "claims": [
+    {
+      "question": "q3",
+      "claim": "The report identifies lack of specialised knowledge as a reason for non-adoption of AI among firms.",
+      "quote": "La no adopción de la IA entre las empresas responde, entre otros motivos, a la falta de conocimiento especializado",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "In the EU, only 2.7% of firms cite ethical dilemmas as a barrier to implementing AI.",
+      "quote": "Solo un 2,7% de las empresas de la UE considera que los dilemas éticos son un freno para implementar la IA",
+      "numbers": [
+        "2,7%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "The Spanish barrier chart reports 82.4% lack of knowledge, 53.8% data-protection problems, 51.3% legal-consequence uncertainty, 48.1% data availability/quality, and 47.4% high costs.",
+      "quote": "82,4 53,8 51,3 48,1 47,4 35,4 23,4 13,3",
+      "numbers": [
+        "82,4",
+        "53,8",
+        "51,3",
+        "48,1",
+        "47,4"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "The report says Spain is above the EU average in AI adoption in areas including innovation and logistics.",
+      "quote": "Las empresas en España se posicionan por encima de la media de la UE en la adopción de IA en, entre otros, innovación y logística",
+      "numbers": []
+    },
+    {
+      "question": "q5",
+      "claim": "The report says AI use is concentrated in marketing, business management and finance, with ICT security notable among large firms.",
+      "quote": "La IA se usa sobre todo en marketing, gestión empresarial y finanzas; en las grandes empresas destaca su aplicación en seguridad TIC",
+      "numbers": []
+    },
+    {
+      "question": "q5",
+      "claim": "The size-breakdown chart's first series gives 3.5% for firms under 10 employees, 6.7% for 10-49, 13.6% for 50-249, and 33.1% for more than 249.",
+      "quote": "Menos de 10 De 10 a 49 De 50 a 249 Más de 249 3,5 6,7 13,6 33,1",
+      "numbers": [
+        "3,5",
+        "6,7",
+        "13,6",
+        "33,1"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 1,
+  "model": "deepseek-v4-flash",
+  "url": "https://ontsi.es/sites/ontsi/files/2026-09/indicadores-de-uso-de-inteligencia-artificial_web_alta-2_1.pdf"
+}

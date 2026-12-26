@@ -1,0 +1,44 @@
+{
+  "relevant": true,
+  "source_type": "academic",
+  "published": null,
+  "author_or_org": "Erik Brynjolfsson, Danielle Li, Lindsey Raymond",
+  "claims": [
+    {
+      "question": "q4",
+      "claim": "A study of the staggered introduction of a generative AI conversational assistant used data from 5,172 customer support agents and found that access to AI assistance increased productivity, measured as issues resolved per hour, by 15% on average, with substantial heterogeneity across workers.",
+      "quote": "We study the staggered introduction of a generative AI-based conversational assistant using data from 5,172 customer support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15\\% on average, with substantial heterogeneity across workers.",
+      "numbers": [
+        "5,172",
+        "15\\%"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "Less experienced and lower-skilled workers improved both speed and quality of output, while the most experienced and highest-skilled workers saw small speed gains and small quality declines.",
+      "quote": "Less experienced and lower-skilled workers improve both the speed and quality of their output while the most experienced and highest-skilled workers see small gains in speed and small declines in quality.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "The study found evidence that AI assistance facilitates worker learning and improves English fluency, particularly among international agents.",
+      "quote": "We also find evidence that AI assistance facilitates worker learning and improves English fluency, particularly among international agents.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "The gains from AI adoption were largest for relatively rare problems where human agents had less baseline training and experience.",
+      "quote": "While AI systems improve with more training data, we find that the gains from AI adoption are largest for relatively rare problems, where human agents have less baseline training and experience.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "AI assistance improved the work experience in two measured dimensions: customers were more polite and less likely to ask to speak to a manager.",
+      "quote": "Finally, we provide evidence that AI assistance improves the experience of work along two key dimensions: customers are more polite and less likely to ask to speak to a manager.",
+      "numbers": []
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://arxiv.org/abs/2304.11771"
+}

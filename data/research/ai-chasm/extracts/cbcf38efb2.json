@@ -1,0 +1,84 @@
+{
+  "relevant": true,
+  "source_type": "official",
+  "published": "2026-12-15",
+  "author_or_org": "Home Office",
+  "claims": [
+    {
+      "question": "q3",
+      "claim": "The Home Office introduced Copilot as a bottom-up tool with limited guidance and no prescriptive direction on embedding it into day-to-day work.",
+      "quote": "Beyond limited guidance on appropriate use, Copilot was intentionally introduced as a bottom up tool, with no prescriptive direction on how it should be embedded into day to day work.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "In the final survey, 31% of respondents said they used Copilot individually rather than in team workflows, 26% only occasionally for specific tasks, and 20% were still experimenting without changing processes.",
+      "quote": "In the final survey, respondents were asked what impact Copilot had at a team level. Many said they were using it individually rather than as part of team workflows (31%), or only occasionally for specific tasks (26%). A further 20% were still experimenting without changing processes.",
+      "numbers": [
+        "31%",
+        "26%",
+        "20%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "The most common concern about Copilot was accuracy and reliability of AI-generated outputs, cited by 51% of survey participants.",
+      "quote": "Where concerns were identified, the most common related to the accuracy and reliability of AI-generated outputs (51% of survey participants).",
+      "numbers": [
+        "51%"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "In A/B testing, Copilot users saved an average of 28% time, about 5 minutes per task, and 18 of 19 experiments showed time savings.",
+      "quote": "Across all use cases, Copilot users saved an average of 28% time (around 5 minutes per task). Eighteen of 19 experiments showed time savings, with one showing no difference.",
+      "numbers": [
+        "28%",
+        "5 minutes",
+        "18",
+        "19"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "Copilot outputs scored 57% higher on completion and 59% higher on quality than non-Copilot outputs in independent assessment.",
+      "quote": "Copilot outputs scored 57% higher on completion and 59% higher on quality than non Copilot outputs.",
+      "numbers": [
+        "57%",
+        "59%"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "In the final survey, users self-reported an average saving of 1 hour 42 minutes per week.",
+      "quote": "In the final survey, users reported an average of 1 hour 42 minutes of time savings per week.",
+      "numbers": [
+        "1 hour 42 minutes"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The evaluation's survey evidence is limited: only a quarter of licence holders completed at least one survey and fewer than 10% completed all waves, with self-selection bias possible.",
+      "quote": "Only a quarter of licence holders completed at least one survey, and fewer than 10% completed all waves, meaning many survey-based findings primarily reflect the views of a subset of more engaged users and may be subject to self-selection bias.",
+      "numbers": [
+        "quarter",
+        "10%"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "46% of licensed users completed live Copilot training, and trained users recorded 35% more weekly actions than untrained users, 25 versus 18 actions per week.",
+      "quote": "In total, 46% of licensed users completed Copilot related live training. Over the 6-month period, trained users recorded 35% more weekly actions than untrained users (25 actions per week compared with 18).",
+      "numbers": [
+        "46%",
+        "6-month",
+        "35%",
+        "25",
+        "18"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://www.gov.uk/government/publications/m365-copilot-evaluation-report/m365-copilot-evaluation-report"
+}

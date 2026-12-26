@@ -1,0 +1,82 @@
+{
+  "relevant": true,
+  "source_type": "vendor",
+  "published": "2026-09-28",
+  "author_or_org": "Boston Consulting Group (BCG); Jessica Apotheker et al.",
+  "claims": [
+    {
+      "question": "q2",
+      "claim": "BCG’s Applied AI Index 2026 survey covered 1,330 CxOs and senior executives across 20-plus sectors, asking them to estimate AI maturity across 41 capabilities.",
+      "quote": "In our research, we surveyed 1,330 CxOs and senior executives who are AI decision makers in companies across 20-plus sectors, asking them to estimate their organization’s AI maturity along all 41 capabilities, including outcomes in customer experience and operations, in response to sector-specific questions.",
+      "numbers": [
+        "1,330",
+        "20-plus",
+        "41"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Scaling organizations struggle because they have too many AI workflows in production and too few visible in the P&L.",
+      "quote": "Their problem is that they have too many AI workflows in production and too few that are visible in the P&L.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "47% of laggard companies measure AI value directionally at best.",
+      "quote": "Most other companies are flying blind, with 47% of laggard companies measuring AI value directionally at best.",
+      "numbers": [
+        "47%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Companies without a single AI transformation budget owner are about 20% less confident of hitting 2027 targets.",
+      "quote": "Companies that have no single AI transformation budget owner are about 20% less confident of hitting their 2027 targets than those that do.",
+      "numbers": [
+        "20%",
+        "2027"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "95% of future-built companies measure AI value on the P&L or a proxy.",
+      "quote": "Among this group, 95% measure value on the P&L or a proxy.",
+      "numbers": [
+        "95%"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "Future-built companies reach AI impact in about 11 months with full process redesigns, versus 14 months for scaling companies and 17 months for laggards.",
+      "quote": "Factoring in full process redesigns, they reach impact in about 11 months, compared with 14 months for scaling companies and 17 months for laggards.",
+      "numbers": [
+        "11 months",
+        "14 months",
+        "17 months"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "In a documented case, agentic chatbots handle about 60% of incoming call types, reduce average call handling time by 35%, and are projected to cut call center costs by more than $60 million in the first wave and $200 million in run-rate savings.",
+      "quote": "Agentic chatbots can now handle about 60% of all incoming call types, reducing the average call handling time by 35% and freeing human employees to handle more complex requests. The company projects that this approach will reduce call center costs by more than $60 million during the first wave of implementation, with broader AI use cases projected to hit $200 million in run-rate savings.",
+      "numbers": [
+        "60%",
+        "35%",
+        "$60 million",
+        "$200 million"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "More than 50% of surveyed companies reported annual revenue above $5 billion, indicating a large-company skew in the sample.",
+      "quote": "Over 50% of participating companies reported annual revenue above $5 billion.",
+      "numbers": [
+        "50%",
+        "$5 billion"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://web-assets.bcg.com/c9/0e/63ca549b4c22a25db351788a4ae6/the-formula-for-agentic-ai-value-sep-2026-web.pdf"
+}

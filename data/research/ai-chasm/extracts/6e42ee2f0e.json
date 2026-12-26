@@ -1,0 +1,93 @@
+{
+  "relevant": true,
+  "source_type": "official",
+  "published": "2026-04-23",
+  "author_or_org": "U.S. Census Bureau Center for Economic Studies (Bonney, Breaux, Dinlersoz, Foster, Haltiwanger, Pande)",
+  "claims": [
+    {
+      "question": "q2",
+      "claim": "In the Nov 2025–Jan 2026 BTOS AI supplement, about 18% of firms reported using AI in the prior two weeks, or 32% employment-weighted.",
+      "quote": "On the frm side, estimates from the second AI supplement in U.S. Census Bureau’s Business Trends and Outlook Survey (BTOS) indicate that about 18% of frms report using AI over the prior two weeks (32% when employment-weighted) – for the supplement reference period of Nov 2025-January 2026.",
+      "numbers": [
+        "18%",
+        "32%",
+        "2025",
+        "2026"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The BTOS AI supplement data came from the entire 1.2 million business sample over six biweekly panels from November 17, 2025 to February 8, 2026.",
+      "quote": "For the AI supplement data, responses from the entire 1.2 million business sample were collected over all six biweekly panels (November 17, 2025 to February 8, 2026).",
+      "numbers": [
+        "1.2 million",
+        "six",
+        "17",
+        "2025",
+        "8",
+        "2026"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "The analysis pooled more than 117,000 distinct firms surveyed during the supplement period, with no firm sampled more than once.",
+      "quote": "For the analysis, we pool all frms surveyed during the supplement period, creating a sample of more than 117,000 distinct frms for the analysis – no frm was sampled more than once in this period.",
+      "numbers": [
+        "117,000"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "Firm-level and worker-level AI-use estimates are not directly comparable because they differ in concepts, sampling frames, respondents, and reference periods.",
+      "quote": "While these estimates are not directly comparable due to diferences in concepts, sampling frames, respondents, and reference periods, the gap suggests that worker-based measures capture a broader range of AI interactions than those refected in formal frm-level adoption.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "Among AI-using businesses, 64% report no institutional adjustments; training staff and developing new workflows are each reported by about 15%.",
+      "quote": "Figure 18 reveals that over half of AI-using businesses (64%) report no institutional adjustments, suggesting a reliance on “of-the-shelf” AI/GenAI tools or a signifcant lag in organizational restructuring. The most common adjustments are training staf and developing new workfows – each applicable to about 15% of AI-using frms.",
+      "numbers": [
+        "64%",
+        "15%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Lack of knowledge of AI capabilities is a barrier for 22% of firms, and privacy/security concerns for 20%.",
+      "quote": "Lack of knowledge of the capabilities of AI comes at a distant second (22%), followed by concerns about privacy/security (20%).",
+      "numbers": [
+        "22%",
+        "20%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Among adopting firms, use is narrow: 57% use AI in three or fewer business functions; the most common are Sales and Marketing at 52%, Strategy and Business Development at 45%, and IT at 41%.",
+      "quote": "Among adopting firms, the scope of use remains limited: 57% of users integrate AI in three or fewer business functions, most commonly Sales and Marketing (52%), Strategy and Business Development (45%), and IT (41%).",
+      "numbers": [
+        "57%",
+        "52%",
+        "45%",
+        "41%",
+        "three"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "Firms with 100–249 employees expect AI adoption to rise from 25% to 34%, while firms with 250+ employees expect it to rise from 31% to 40%.",
+      "quote": "Firms with 100 to 249 employees expect future adoption to reach 34% compared to a current use rate of 25%, while the largest frms (250+) project a surge to 40% expected use against their 31% current baseline.",
+      "numbers": [
+        "100",
+        "249",
+        "34%",
+        "25%",
+        "250",
+        "40%",
+        "31%"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf"
+}

@@ -1,0 +1,72 @@
+{
+  "relevant": true,
+  "source_type": "academic",
+  "published": null,
+  "author_or_org": "Ivan Yotzov, Jose Maria Barrero, Nicholas Bloom, Philip Bunn, Chanya Chawla, Steven J. Davis et al.",
+  "claims": [
+    {
+      "question": "q2",
+      "claim": "The study surveys nearly 9,000 senior executives across the US, UK, Germany, Australia, Canada, Mexico and South Africa in Summer 2026 on AI adoption and effects on jobs and productivity.",
+      "quote": "We survey nearly 9,000 CFOs, CEOs and senior executives at firms in the US, UK, Germany, Australia, Canada, Mexico and South Africa in Summer 2026 on AI adoption and its effects on jobs and productivity.",
+      "numbers": [
+        "9,000",
+        "2026"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "78% of surveyed firms use AI, and US firms expect AI-related spending of $2,000 per employee in 2026, implying about $300 billion in aggregate annual firm spending.",
+      "quote": "First, 78% of firms use AI, with US firms expecting to spend $2,000 per employee on AI-related expenditures in 2026, implying around $300 billion in aggregate annual firm spending.",
+      "numbers": [
+        "78%",
+        "$2,000",
+        "2026",
+        "$300 billion"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "AI spending is highly concentrated: just 2% of firms account for over 50% of total spending.",
+      "quote": "This AI spending is highly concentrated, with just 2% of firms accounting for over 50% of total spending.",
+      "numbers": [
+        "2%",
+        "50%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "80% of executives report regularly using AI, averaging 2.1 hours per week, up from 1.5 hours per week in Winter 2026.",
+      "quote": "Second, 80% of executives report regularly using AI, with an average use of 2.1 hours per week, up from 1.5 hours per week in Winter 2026, highlighting the rapid growth in managerial AI use.",
+      "numbers": [
+        "80%",
+        "2.1",
+        "1.5",
+        "2026"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "Executives report essentially no net employment effect over the last 3 years and predict little net impact over the next 3 years, but more than 40% of firms anticipate positive or negative employment effects that roughly offset in aggregate.",
+      "quote": "Third, executives report that AI has had essentially no net effect on firm employment over the last 3 years, and predict little net impact over the next 3 years. These small net effects, however, mask considerable job churn: more than 40% of firms anticipate positive or negative employment effects that roughly offset only in the aggregate.",
+      "numbers": [
+        "3",
+        "3",
+        "40%"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "Executives report that AI adoption raised annual labor productivity growth by 0.2% over the last 3 years and expect a 0.6% per annum boost over the next 3 years.",
+      "quote": "Fourth, executives report AI adoption has raised annual labor productivity growth by 0.2% over the last 3 years, a modest impact, but expect a substantially larger 0.6% per annum boost over the next 3 years.",
+      "numbers": [
+        "0.2%",
+        "3",
+        "0.6%",
+        "3"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://www.nber.org/papers/w34836"
+}

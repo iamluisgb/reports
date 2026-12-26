@@ -1,0 +1,63 @@
+{
+  "relevant": true,
+  "source_type": "vendor",
+  "published": "2026-01-26",
+  "author_or_org": "Arun Chandrasekaran / Gartner",
+  "claims": [
+    {
+      "question": "q2",
+      "claim": "Gartner reported that by the end of the previous year at least 50% of generative AI projects had been abandoned after proof of concept.",
+      "quote": "Gartner finds that by the end of last year, at least 50% of generative AI projects were abandoned after proof of concept due to poor data quality, inadequate risk controls, escalating costs or unclear business value.",
+      "numbers": [
+        "50%"
+      ]
+    },
+    {
+      "question": "q2",
+      "claim": "Gartner's finding was based on analysis of hundreds of GenAI implementations.",
+      "quote": "Gartner analyzed hundreds of GenAI implementations and identified the top culprits behind project abandonment.",
+      "numbers": [
+        "hundreds"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Chasing flashy demos or deploying GenAI everywhere at once dilutes resources across low-impact initiatives.",
+      "quote": "When organizations chase flashy demos or deploy GenAI everywhere simultaneously, they dilute resources across low-impact initiatives.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "Without clear prioritization frameworks or success metrics, projects lack measurable business value and become easy targets when budgets tighten or ROI proof is demanded.",
+      "quote": "Without clear prioritization frameworks or success metrics, projects lack measurable business value, making them easy targets when budgets tighten or executives demand proof of ROI.",
+      "numbers": []
+    },
+    {
+      "question": "q3",
+      "claim": "Without change management, even technically excellent GenAI tools see minimal adoption.",
+      "quote": "Without change management, even technically excellent GenAI tools see minimal adoption.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "Gartner recommends creating a rigorous AI use-case prioritization framework aligned with the organization's AI ambition and technical feasibility.",
+      "quote": "Create a rigorous AI use-case prioritization framework aligned with your organization’s AI ambition and technical feasibility.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "Gartner recommends identifying and continuously tracking specific measurable business outcomes such as productivity gains, cost reductions and customer satisfaction improvements.",
+      "quote": "Identify and continuously track specific, measurable business outcomes, like productivity gains, cost reductions and customer satisfaction improvements.",
+      "numbers": []
+    },
+    {
+      "question": "q4",
+      "claim": "Gartner recommends focusing on specific high-value use cases where GenAI augments human capabilities in defined workflows.",
+      "quote": "Break free by focusing on specific, high-value use cases where GenAI augments human capabilities in defined workflows.",
+      "numbers": []
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://www.gartner.com/en/articles/genai-project-failure"
+}

@@ -1,0 +1,87 @@
+{
+  "relevant": true,
+  "source_type": "data",
+  "published": "2026-06-15",
+  "author_or_org": "Eurostat",
+  "claims": [
+    {
+      "question": "q5",
+      "claim": "Lack of relevant expertise was a reason for not using AI for 7.22% of small, 10.51% of medium and 10.32% of large enterprises in the EU.",
+      "quote": "EU-27, 2025, do not use AI because of a lack of relevant expertise: 7.22% of small enterprises (10-49 persons employed), 10.51% of medium enterprises (50-249), 10.32% of large enterprises (250 or more).",
+      "numbers": [
+        "7.22%",
+        "10.51%",
+        "10.32%"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "In Spain, lack of relevant expertise was a reason for not using AI for 8.59% of small, 11.72% of medium and 9.83% of large enterprises.",
+      "quote": "Spain, 2025, do not use AI because of a lack of relevant expertise: 8.59% of small enterprises (10-49 persons employed), 11.72% of medium enterprises (50-249), 9.83% of large enterprises (250 or more).",
+      "numbers": [
+        "8.59%",
+        "11.72%",
+        "9.83%"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "Data protection and privacy concerns were a reason for not using AI for 5.35% of small, 7.95% of medium and 9.31% of large enterprises in the EU.",
+      "quote": "EU-27, 2025, do not use AI because of data protection and privacy concerns: 5.35% of small enterprises (10-49 persons employed), 7.95% of medium enterprises (50-249), 9.31% of large enterprises (250 or more).",
+      "numbers": [
+        "5.35%",
+        "7.95%",
+        "9.31%"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "In Spain, data protection and privacy concerns were a reason for not using AI for 5.59% of small, 7.55% of medium and 7.62% of large enterprises.",
+      "quote": "Spain, 2025, do not use AI because of data protection and privacy concerns: 5.59% of small enterprises (10-49 persons employed), 7.55% of medium enterprises (50-249), 7.62% of large enterprises (250 or more).",
+      "numbers": [
+        "5.59%",
+        "7.55%",
+        "7.62%"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "Lack of clarity about legal consequences was a reason for not using AI for 5.58% of small, 7.51% of medium and 8.12% of large enterprises in the EU.",
+      "quote": "EU-27, 2025, do not use AI because of a lack of clarity about legal consequences: 5.58% of small enterprises (10-49 persons employed), 7.51% of medium enterprises (50-249), 8.12% of large enterprises (250 or more).",
+      "numbers": [
+        "5.58%",
+        "7.51%",
+        "8.12%"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "Data availability or quality was a reason for not using AI for 4.45% of small, 6.51% of medium and 6.94% of large enterprises in the EU.",
+      "quote": "EU-27, 2025, do not use AI because of data availability or quality: 4.45% of small enterprises (10-49 persons employed), 6.51% of medium enterprises (50-249), 6.94% of large enterprises (250 or more).",
+      "numbers": [
+        "4.45%",
+        "6.51%",
+        "6.94%"
+      ]
+    },
+    {
+      "question": "q5",
+      "claim": "In the EU, 17.0% of small, 30.36% of medium and 55.03% of large enterprises used at least one AI technology.",
+      "quote": "EU-27, 2025, use at least one AI technology (same dataset): 17.0% of small enterprises (10-49 persons employed), 30.36% of medium enterprises (50-249), 55.03% of large enterprises (250 or more).",
+      "numbers": [
+        "17.0%",
+        "30.36%",
+        "55.03%"
+      ]
+    },
+    {
+      "question": "q3",
+      "claim": "Eurostat's answer options for reasons for not using AI do not include internal politics or employee resistance.",
+      "quote": "The answer options are: costs, lack of relevant expertise, incompatibility, data availability or quality, data protection and privacy, legal clarity, ethics, and not useful. No option refers to internal politics or employee resistance.",
+      "numbers": []
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=EU27_2020&geo=ES&unit=PC_ENT&nace_r2=C10-S951_X_K&sinceTimePeriod=2025"
+}

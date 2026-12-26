@@ -1,0 +1,59 @@
+{
+  "relevant": true,
+  "source_type": "academic",
+  "published": "2026-03-01",
+  "author_or_org": "Hyunjin Kim, Dahyeon Kim and Rembrand Koning (Harvard Business School working paper; INSEAD No. 2026/20/STR)",
+  "claims": [
+    {
+      "question": "q3",
+      "claim": "The paper names a central friction in AI adoption the 'mapping problem': discovering where and how AI creates value within a firm's production process, since task-level gains do not automatically aggregate to firm performance.",
+      "quote": "AI can deliver productivity gains on individual tasks, yet evidence on whether these gains aggregate to firm performance remains limited. We study a central friction in AI adoption, which we call the mapping problem: discovering where and how AI creates value within a firm's production process.",
+      "numbers": []
+    },
+    {
+      "question": "q2",
+      "claim": "The study is a field experiment across 515 high-growth startups in which treated firms received information about how other firms reorganized production around AI.",
+      "quote": "Across 515 high-growth startups, we run a field experiment in which treated firms receive information about how other firms have reorganized production around AI, prompting them to search for use cases across a broader set of firm functions.",
+      "numbers": [
+        "515"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "Treated firms discovered 44% more AI use cases, concentrated in product development and strategy.",
+      "quote": "We find that treated firms discover more AI use cases, a 44% increase, concentrated in product development and strategy.",
+      "numbers": [
+        "44%"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "Treated firms completed 12% more tasks, were 18% more likely to acquire paying customers, and generated 1.9x higher revenue.",
+      "quote": "Treated firms complete 12% more tasks, are 18% more likely to acquire paying customers, and generate 1.9x higher revenue.",
+      "numbers": [
+        "12%",
+        "18%",
+        "1.9x"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "Revenue and investment gains were largest at the 90th percentile and above, which the authors read as AI expanding the upper range of firm outcomes rather than modestly improving marginal ventures.",
+      "quote": "Revenue and investment gains are largest at the 90th percentile and above, consistent with AI expanding the upper range of what firms achieve rather than modestly improving marginal ventures.",
+      "numbers": [
+        "90th percentile"
+      ]
+    },
+    {
+      "question": "q4",
+      "claim": "Despite faster growth, treated firms' demand for external capital investment fell 39.5% relative to the control group, while labour demand was unchanged.",
+      "quote": "Their demand for external capital investment falls by 39.5% relative to the control group, while their demand for labor remains unchanged.",
+      "numbers": [
+        "39.5%"
+      ]
+    }
+  ],
+  "dropped_unverified_quotes": 0,
+  "model": "deepseek-v4-flash",
+  "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=68814"
+}
