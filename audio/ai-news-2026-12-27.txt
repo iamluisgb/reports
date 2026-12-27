@@ -1,0 +1,23 @@
+[HOST_A] AI News Daily, Sunday the twenty-seventh of December, twenty twenty-six. Lead story: Epoch AI's analysis puts the gap between frontier models and laptop-runnable open models at roughly eleven months. That is how long open releases trail the frontier, and how long they consistently take to close it. The lag itself is now the number to watch.
+
+[HOST_B] Eleven months is the figure to internalise. Whatever model you pin today is stale within a year, and its replacement may regress on the behaviours you depend on. Watch the next frontier release: a shorter lag means open is catching up; a longer one means the gap is structural, not logistical.
+
+[HOST_A] Opus 5.6 reliability. The day's biggest model thread — five hundred and seventy-two points, two hundred and ninety-six comments — warns users to re-audit projects and skills against a different provider's model before trusting existing setups.
+
+[HOST_B] Read that as the market's answer to model decay. Teams are hedging through cross-provider verification rather than committing to one vendor. Verification and portability are becoming the durable infrastructure; model choice is becoming the disposable layer. Watch for concrete regression reports versus clean audits — that decides whether this is a routine update or a broader reliability event.
+
+[HOST_A] Proxmox. C V E twenty twenty-six, one five seven three one two: a user with container console access via Spiceterm can escalate to root on the host itself. Patch when the fixed release lands, and audit who holds console access in the meantime.
+
+[HOST_B] That flaw, the Opus thread and today's papers share one shape: trust boundaries drawn after execution, not before. Console access was already granted; the audit happens after the fact. Keep that framing — it recurs.
+
+[HOST_A] Proposed US legislation would put identity checks in front of downloads of certain AI models. Weight distribution becomes a compliance problem for anyone self-hosting.
+
+[HOST_B] Two things to watch: whether the bill gains committee movement, and whether mirrors or torrent-style distribution emerge in response — either reveals the shape of enforcement friction. And push back on anyone calling it dead on arrival; identity gating on infrastructure is not a new drift.
+
+[HOST_A] Two security papers. PurpAgent turns repository evidence into explicit security obligations inside a coding agent's loop, training a twenty-seven billion parameter model via mutual supervised fine-tuning to play coder and reviewer; on SusVibes it lifts the joint functional-and-security pass rate by two point one five to fourteen point five two percentage points. Separately, an analysis of twelve thousand six hundred and forty-six public GitHub Agentic Workflows runs found roughly four in ten asked the shell to execute an ephemeral program — code that never reaches review, and can read C I secrets before a maintainer sees the patch.
+
+[HOST_B] Those attack the same gap from opposite ends: one repairs the agent's loop, the other measures how much unreviewed execution already happens. Benchmarks are converging on the same verdict — functional correctness is no longer the hard part. B G one hundred makes agents implement board-game rules that only interact over long histories; C F R bench tests state tracking across call chains; a LessWrong thread asks whether Qwen3 thirty-two B spots buffer overflows without scaffolding. Expect execution-history tasks to dominate next quarter's leaderboards.
+
+[HOST_A] Sweep of the rest. An open-source repo claims state-of-the-art frontier reasoning from a seventy-two point nine million parameter model — the hundred and forty-eight comment thread is where that methodology gets picked apart. The built-versus-adopted thread topped the day at one thousand five hundred and eighty-three points. Also: a leaner alternative to Nix at three hundred and forty-seven points; Bazel's incremental port from Java to Rust; the F T L C compiler built for compile speed; Roughly Here, which geolocates you from network delay alone; Maxell reporting C D and D V D sales up forty-seven percent; London's expanding live facial recognition; WorldFlow generating text-to-video in representation space; a bitter-lesson-of-biology essay at three hundred and fifty-five points; Tail N L G, a multilingual benchmark for verbalising long-tail entities; and the annual fiction thread at six hundred and nineteen points.
+
+[HOST_B] The through-line: trust established after execution, reliability eroded by decay, and the eleven-month lag deciding how disposable each model choice really is. Full headlines, papers and watch-list are in the written report — find it alongside this briefing.
