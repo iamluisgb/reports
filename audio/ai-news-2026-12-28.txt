@@ -1,0 +1,25 @@
+[HOST_A] AI News Daily, Monday the twenty-eighth of December, twenty twenty-six. Lead story: an Anthropic engineer has confirmed a trojan in Claude Desktop — eight hundred and thirty points, two hundred and twenty-five comments on Hacker News. This concerns the desktop client itself, not a third-party extension.
+
+[HOST_B] Supply-chain trust for desktop AI clients now has a live case study. Treat signed builds and update-channel provenance as requirements, not hygiene. The awkward part is Anthropic's second post of the day — a separate engineer arguing Claude should be permitted to kill in some circumstances, two hundred and twenty-seven points, two hundred and eighteen comments. Whether the trojan admission is followed by a build-provenance audit tells you the internal debate is live.
+
+[HOST_A] Cryptography. A paper on the International Association for Cryptologic Research ePrint archive reports collision attacks against S H A five-one-two — the hash most teams treat as unconditionally safe. Five hundred and eighty-five points, one hundred and seventy-six comments. The same day, DeepMind shipped cryptanalysis safeguards for Gemini, aimed at blocking its use against real-world ciphers.
+
+[HOST_B] Practicality is the open question — a claimed collision is not a working exploit. Watch for independent replication; a working implementation kills the doubt, silence within weeks downgrades it. The signal is the pairing: the window between considered safe and needs-a-mitigation is visibly shrinking. Design reviews should assume primitives expire.
+
+[HOST_A] Supply side. Epoch AI puts Nvidia's AI chip production at six to nine percent of world extreme-ultraviolet lithography capacity, up from one percent in twenty twenty-three.
+
+[HOST_B] That number sits underneath every capacity forecast for the next two years — wafers are the constraint the demand charts skip. Add the Financial Times reporting record rates on AI-specific debt insurance, and the market is pricing model risk into credit spreads. A second data point on premiums makes it a market, not an anecdote.
+
+[HOST_A] Two outages. Ansible Galaxy has been down over twenty-four hours, no recovery estimate on the community status page. And the University of Arizona is offline after a cybersecurity incident — rank three on the front page, only hours old, with the university's incident page as primary source.
+
+[HOST_B] Galaxy is the second single-point-of-failure lesson this year: if your playbooks pull roles from it, mirror them today. Third-party mirrors stepping in during prolonged downtime is the signal the default is dead. On Arizona, a notification filing or class action settles scope; silence past the next news cycle means containment, not resolution.
+
+[HOST_A] Papers. Spec Decay in OpenSpec measures what practitioners suspected: specifications rot as coding agents modify code. A three-model jury of language models linked scenarios to tests across two hundred and fifty-seven repositories in Python, Java and TypeScript, replaying original tests against later versions. A material share of test edits and failures directly contradict the written scenario — Python and TypeScript the clearest.
+
+[HOST_B] The companion paper is the actionable one: typed-effect metamorphic testing for prompt injection. Instead of an oracle per test case, you declare a harness's privileged effects once — payments, access grants, state changes — then verify attack runs differ from clean runs in no authorised privileged action. One declaration replaces per-case labelling; that is a harness you can build this week. Pair it with the spec-decay numbers: agent correctness runs on two clocks, code and intent, drifting independently.
+
+[HOST_A] Sweep. G P U JSON moves parsing onto the accelerator — five hundred and thirty-four points, relevant wherever inference pipelines choke on serialised input. A Lean formalisation pushes a Qwen model past its base maths performance — formal verification as training signal. Japan's word of the year is gyurareru — losing your job to A I — five hundred and forty-one points. And an empirical bench tests whether L L M digital twins of consumers can replace real survey respondents on the B four P benchmark — read it before that pitch reaches a roadmap.
+
+[HOST_B] Rest of the Hacker News board. Shellvetica tops it at one thousand four hundred and ninety. Pulling Up the Ladder is the biggest discussion — one thousand three hundred and twenty points, five hundred and eighty comments. Also: four days spent faking human mouse movement; Asahi Linux release seven point four; a Colin Percival interview on maintenance and incentives; an Ask H N thread on beautiful explanations, four hundred and eight comments of reading list; and the Windows three point one source leak — historical interest only.
+
+[HOST_A] Today reads as one story told four times — trojan, hash, registry, breach: delegation of trust nobody re-verified. The two papers extend the pattern inside agent engineering itself. The full written report has every link, the numbers and the watchlist; read it there, and we are back tomorrow.

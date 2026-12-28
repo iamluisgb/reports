@@ -9,7 +9,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ## Latest briefing
 
-- [Laptop-class open models close the frontier gap](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-27.md) — 2026-12-27 · 9 min
+- [Anthropic engineer admits trojan in Claude Desktop](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.md) — 2026-12-28 · 8 min
 
 ## Special reports
 
@@ -52,6 +52,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ### December 2026
 
+- [Anthropic engineer admits trojan in Claude Desktop](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.md) — 2026-12-28 · 8 min
 - [Laptop-class open models close the frontier gap](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-27.md) — 2026-12-27 · 9 min
 - [Backdoors in NixOS and anacron](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-26.md) — 2026-12-26 · 9 min
 - [Open-source AI backers organise for a Washington fight](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-25.md) — 2026-12-25 · 10 min

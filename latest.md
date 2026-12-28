@@ -1,264 +1,240 @@
 ---
-title: "AI News Daily — 2026-12-27"
-date: 2026-12-27
+title: "AI News Daily — 2026-12-28"
+date: 2026-12-28
 type: daily
-url: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-27.html
-markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-27.md
-summary: "Laptop-class open models close the frontier gap · Opus 5.6 users told to audit projects and skills · Proxmox console CVE grants root on the host · US bill proposes identity checks for model downloads"
-tags: [models, research, security, coding]
-reading_time_minutes: 9
-audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-27.mp3
+url: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.html
+markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.md
+summary: "Anthropic engineer admits trojan in Claude Desktop · Collision attacks published against SHA-512 · Nvidia AI chips now eat 6–9% of world EUV capacity · Ansible Galaxy outage passes 24 hours"
+tags: [models, security, research, hardware]
+reading_time_minutes: 8
+audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-28.mp3
 headlines:
-  - title: "Frontier capability reaches laptop-sized open models, 11 months late"
+  - title: "Anthropic engineer confirms a trojan in Claude Desktop"
     kind: headline
-    sources: [{"label": "Original", "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51062875"}]
-  - title: "Opus 5.6: re-check your projects and skills with another provider's model"
+    sources: [{"label": "Original", "url": "https://twitter.com/addyosmani/status/2137276318526148657"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51080837"}]
+  - title: "New collision attacks on SHA-512"
     kind: headline
-    sources: [{"label": "Original", "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51062162"}]
-  - title: "Proxmox console flaw lets container users run commands as root on the host"
+    sources: [{"label": "Original", "url": "https://eprint.iacr.org/2026/3595"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51072633"}]
+  - title: "Nvidia's AI chips consume 6–9% of world EUV capacity, up from 1% in 2023"
     kind: headline
-    sources: [{"label": "Original", "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51063954"}]
-  - title: "US bill would require identity checks to download certain AI models"
+    sources: [{"label": "Original", "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51073598"}]
+  - title: "AI debt insurance costs surge to record level"
     kind: headline
-    sources: [{"label": "Original", "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51068225"}]
-  - title: "Everyone is building something and no one is using anything"
+    sources: [{"label": "Original", "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51077249"}]
+  - title: "University of Arizona systems down after cybersecurity incident"
     kind: headline
-    sources: [{"label": "HN", "url": "https://news.ycombinator.com/item?id=51061881"}]
-  - title: "PurpAgent: Integrating Security Reasoning into Coding Agents"
+    sources: [{"label": "Original", "url": "https://it.arizona.edu/incident"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51081476"}]
+  - title: "Spec Decay in OpenSpec"
     kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.37651v1"}]
-  - title: "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents"
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2612.40537v1"}]
+  - title: "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection"
     kind: paper
-    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2612.41217v1"}]
-  - title: "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization"
-    kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.34655v1"}]
-  - title: "CFR-bench: A benchmark for evaluating large language models on complex code reasoning"
-    kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.36165v1"}]
-  - title: "The day's security stories share one shape: code that runs before anyone reviews it."
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2612.40396v1"}]
+  - title: "Today reads as one story told four times."
     kind: opinion
     sources: []
-  - title: "Benchmarks are converging on the same verdict — functional correctness is no longer the hard part."
+  - title: "The metamorphic-testing paper is the actionable one."
     kind: opinion
     sources: []
-  - title: "The 11-month frontier-to-laptop lag and Jeremy Cai's model-decay piece frame the reliability question correctly: whatever model you pin today will be stale within a year, and its replacement may regress on the behaviours you depend on."
+  - title: "The market is now pricing what engineers have been arguing about."
     kind: opinion
     sources: []
 latest: true
-mirror_of: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-27.md
-previous: 2026-12-26
+mirror_of: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.md
+previous: 2026-12-27
 ---
 
-> Latest daily briefing — 2026-12-27. This URL always carries the newest one. Canonical page: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-27.html · Markdown twin: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-27.md · Audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-27.mp3 · Metadata: https://luisgonzalezbernal.com/reports/latest.json · Index: https://luisgonzalezbernal.com/reports/sitemap.md
+> Latest daily briefing — 2026-12-28. This URL always carries the newest one. Canonical page: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.html · Markdown twin: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.md · Audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-28.mp3 · Metadata: https://luisgonzalezbernal.com/reports/latest.json · Index: https://luisgonzalezbernal.com/reports/sitemap.md
 AI NEWS DAILY
 
 # The *AI* Briefing
 
-27 Dec 2026 · SUNDAY
+28 Dec 2026 · MONDAY
 
-Laptop-class open models close the frontier gap · Opus 5.6 users told to audit projects and skills · Proxmox console CVE grants root on the host · US bill proposes identity checks for model downloads
+Anthropic engineer admits trojan in Claude Desktop · Collision attacks published against SHA-512 · Nvidia AI chips now eat 6–9% of world EUV capacity · Ansible Galaxy outage passes 24 hours
 
 ## Headlines
 
-### Frontier capability reaches laptop-sized open models, 11 months late
+### Anthropic engineer confirms a trojan in Claude Desktop
 
-Epoch AI's analysis quantifies the gap between frontier and laptop-runnable open models, and how long it takes to close: roughly 11 months. The lag is now the number to watch as open releases trail the frontier.
+Confirmed publicly and already at 830 points with 225 comments. Supply-chain trust for desktop AI clients just acquired a live case study; treat auto-update channels and signed builds accordingly.
 
-Sources: [Original](https://epoch.ai/data-insights/laptop-open-models-eci-gap) [HN](https://news.ycombinator.com/item?id=51062875)
+Sources: [Original](https://twitter.com/addyosmani/status/2137276318526148657) [HN](https://news.ycombinator.com/item?id=51080837)
 
-### Opus 5.6: re-check your projects and skills with another provider's model
+### New collision attacks on SHA-512
 
-A warning thread for Claude Opus 5.6 users to audit projects and skills against a different provider before trusting existing setups. 572 points and 296 comments make it the day's biggest model-reliability story.
+A paper on the IACR ePrint archive reports collision attacks against SHA-512 — the default most teams treat as unconditionally safe. 585 points, 176 comments; read before your next design review pins anything to it.
 
-Sources: [Original](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) [HN](https://news.ycombinator.com/item?id=51062162)
+Sources: [Original](https://eprint.iacr.org/2026/3595) [HN](https://news.ycombinator.com/item?id=51072633)
 
-### Proxmox console flaw lets container users run commands as root on the host
+### Nvidia's AI chips consume 6–9% of world EUV capacity, up from 1% in 2023
 
-CVE-2026-157312: users with container console access via Spiceterm can escalate to root on the Proxmox VE host itself. Patch and audit who holds console access.
+Epoch AI quantifies the lithography footprint of AI accelerator production. The supply-side constraint sitting underneath every capacity forecast for the next two years.
 
-Sources: [Original](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) [HN](https://news.ycombinator.com/item?id=51063954)
+Sources: [Original](https://epoch.ai/data-insights/nvidia-euv-capacity-share) [HN](https://news.ycombinator.com/item?id=51073598)
 
-### US bill would require identity checks to download certain AI models
+### AI debt insurance costs surge to record level
 
-Proposed legislation would gate downloads of certain AI models behind identity verification. Weight distribution becomes a KYC problem for anyone self-hosting.
+The FT reports lenders and insurers are pricing AI-specific risk into credit at record rates. When the debt market starts charging for model risk, the reckoning is no longer hypothetical.
 
-Sources: [Original](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models) [HN](https://news.ycombinator.com/item?id=51068225)
+Sources: [Original](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) [HN](https://news.ycombinator.com/item?id=51077249)
 
-### Everyone is building something and no one is using anything
+### University of Arizona systems down after cybersecurity incident
 
-The day's largest thread — 1,583 points, 1,116 comments — on tooling built vs. tooling adopted. A fair proxy for how this audience currently rates the AI tools market.
+Rank 3 on the front page and only hours old — 46 points, 2 comments. The university's own incident page is currently the primary source; watch for attribution and scope updates.
 
-Sources: [HN](https://news.ycombinator.com/item?id=51061881)
+Sources: [Original](https://it.arizona.edu/incident) [HN](https://news.ycombinator.com/item?id=51081476)
 
 ## In Numbers
 
--  **11 months**  frontier-to-open model lag
+-  **1,490**  points, top of the board
 
-Epoch AI's quantified gap between frontier and laptop-runnable models [Original](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+Shellvetica; write-up expected within days [Original](https://eieio.games/shellvetica/)
 
--  **1,583**  points on built-vs-adopted tooling thread
+-  **6–9%**  of world EUV capacity
 
-1,116 comments; the day's largest discussion [HN](https://news.ycombinator.com/item?id=51061881)
+AI chip production, up from 1% in 2023 [Original](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
 
--  **72.9M**  parameters in claimed frontier reasoning model
+-  **1,320**  points on the day's biggest discussion
 
-claim faces a 148-comment stress test [Original](https://github.com/CyberTofue/Superintelligence-1)
+580 comments on locking down the future [Original](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
 
--  **0.543**  held-out MCC, regime-only DDI rule
+-  **830**  points on the confirmed Claude Desktop trojan
 
-on a 931-pair, four-regime DrugBank benchmark [arXiv](https://arxiv.org/abs/2612.40359v1)
+225 comments; second Anthropic post added 227 [Original](https://twitter.com/addyosmani/status/2137276318526148657)
 
 ## AI / LLM / Agents
 
-### Is buffer overflow detection already clean in Qwen3-32B?
+### Anthropic engineer: "Claude should be allowed to kill in some circumstances"
 
-A LessWrong write-up probing whether the open 32B model now spots buffer overflows reliably without scaffolding. 149 points and 36 comments on security-vetting open models.
+A second engineer post from Anthropic on the same day, drawing 227 points and 218 comments. Whatever the intended nuance, the trust overhead on the trojan admission above just went up.
 
-Sources: [Original](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) [HN](https://news.ycombinator.com/item?id=51066798)
+Sources: [Original](https://twitter.com/nicodalporto/status/2137242152950452287) [HN](https://news.ycombinator.com/item?id=51079241)
 
-### New Model Decay
+### GPU JSON: an algorithm for parsing JSON on GPUs
 
-Jeremy Cai's piece on decay between model releases hit the front page at 35 points with 30 comments within hours — the discussion is the draw, and it is fresh.
+Moves JSON parsing off the CPU and into the accelerator — relevant wherever inference pipelines choke on serialised input. 534 points, 95 comments.
 
-Sources: [Original](https://jeremycai.com/writing/new-model-decay) [HN](https://news.ycombinator.com/item?id=51070318)
+Sources: [Original](http://chunkofcoal.com/posts/gpu-json/) [HN](https://news.ycombinator.com/item?id=51075712)
 
-### WorldFlow: text-to-video in representation space
+### Lean formalisation used to leapfrog Qwen's maths abilities
 
-A research project generating large-scale text-to-video by operating in representation space rather than pixel space. Fresh project page, hours old.
+An arXiv paper reports formal methods pushing a Qwen model past its base maths performance. Formal verification as training signal remains one of the more transferable techniques in the field.
 
-Sources: [Original](https://tianxingwu.github.io/pages/WorldFlow/) [HN](https://news.ycombinator.com/item?id=51070392)
+Sources: [Original](https://arxiv.org/abs/2612.32252) [HN](https://news.ycombinator.com/item?id=51080492)
 
-### The bitter lesson of biology: compute doesn't always win
+### Japan's word of the year is 'gyurareru' — losing your job to AI
 
-An essay arguing biology is a counterexample to Sutton's bitter lesson. 355 points and 370 comments — the ratio says the argument is being litigated line by line.
+541 points, 267 comments. When displacement acquires a household word, the labour-market conversation has moved past the prediction stage.
 
-Sources: [Original](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) [HN](https://news.ycombinator.com/item?id=51061657)
+Sources: [Original](https://www.nippon.com/en/articles/-/58275) [HN](https://news.ycombinator.com/item?id=51072023)
 
-### Superintelligence 1: a 72.9M-parameter 'frontier reasoning' model
+### DeepMind ships dedicated cryptanalysis safeguards for Gemini
 
-An open-source repo bills a 72.9M-parameter model as SOTA frontier reasoning. The 148-comment thread is where that claim gets tested.
+Model-level controls aimed at blocking Gemini's use against real-world ciphers. Pairs directly with today's SHA-512 paper; 175 points and 211 comments of argument about whether safeguards of this shape work.
 
-Sources: [Original](https://github.com/CyberTofue/Superintelligence-1) [HN](https://news.ycombinator.com/item?id=51062125)
+Sources: [Original](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) [HN](https://news.ycombinator.com/item?id=51074534)
 
 ## Papers — ArXiv
 
-### PurpAgent: Integrating Security Reasoning into Coding Agents
+### Spec Decay in OpenSpec
 
-Coding agents ship functionally correct code that still carries vulnerabilities, because security review sits outside the loop. PurpAgent turns repository evidence into explicit security obligations that steer verification and repair within the agent's existing trajectory, and trains PurpAgent 27B via mutual SFT to play both coder and reviewer. On SusVibes it lifts the joint functional-and-security pass rate by 2.15–14.52 percentage points. **[coding-agents, security, harnesses]**
+Spec-driven development assumes the specification stays true as coding agents modify the code; practitioners report it doesn't, but nobody had measured the rate. The authors run a three-model LLM jury over 257 OpenSpec repositories in Python, Java and TypeScript, linking specification scenarios to tests and tracking both through commit history, then replaying original tests against later code versions to catch contradictions. They find a material share of later test edits and failures directly contradict the written scenario, with Python and TypeScript the clearest cases — the spec rots faster than the workflow admits. **[spec-driven-development, coding-agents, empirical-study]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.37651v1)
+Sources: [arXiv](https://arxiv.org/abs/2612.40537v1)
 
-### What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents
+### Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection
 
-Agents now write, run and discard code that never reaches review — and that code can read CI secrets and exfiltrate them before a maintainer sees the patch. Across 12,646 public GitHub Agentic Workflows runs proposing changes, roughly four in ten asked the shell to execute an ephemeral program; the paper shows gh-aw's command checks, firewall and threat detector can all be fed identical inputs by a secret-sending script. Ephemeral calls also appear in GitHub's cloud agent and developer sessions linked to commits. **[ci-security, coding-agents, threat-models]**
+Prompt-injection robustness has no usable test oracle — attack success rate, LLM judges and human labels all drag a per-case dependency along with them. This paper declares a harness's privileged effects once (payments, access grants, data flows, state changes) and checks every case metamorphically: an attack run must not differ from a clean run in authorized privileged actions, per authority-preserving non-interference. The dependency moves from every test case to a single typed declaration, which is the difference between an evaluation you run and one you staff. **[prompt-injection, llm-agents, testing]**
 
-Sources: [arXiv](https://arxiv.org/abs/2612.41217v1)
-
-### Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization
-
-Existing coding benchmarks test short-program synthesis or repo repair, not whether an agent implements interdependent rules that only interact over long execution histories. BG-100 has agents turn the written rules of 100 board games into non-visual Python engines, then verifies implementations by deterministic differential replay over rule-targeted histories — reaching deep, rule-specific states that untargeted execution misses. **[benchmarks, coding-agents, evaluation]**
-
-Sources: [arXiv](http://arxiv.org/abs/2612.34655v1)
-
-### CFR-bench: A benchmark for evaluating large language models on complex code reasoning
-
-Most code benchmarks stop at single functions — input prediction or functional correctness — leaving multi-call reasoning chains untested. CFR-bench asks models to predict a variable's value at a chosen point in a program, forcing state tracking across function calls; problems are generated from curated examples with ground truth from actual execution, and difficulty tuned via call traces and reference-model responses. **[benchmarks, code-reasoning, evaluation]**
-
-Sources: [arXiv](http://arxiv.org/abs/2612.36165v1)
+Sources: [arXiv](https://arxiv.org/abs/2612.40396v1)
 
 ## Ontologies, Graphs & Semantics
 
-### Ontology-driven data mediation bounds what an agent identity can extract
+### Can LLM digital twins replace market research? Evidence from the B4P bench
 
-Identity and Zero Trust decide who may ask; neither bounds how much a permitted identity can pull — the gap behind the Snowflake and Salesloft Drift campaigns. The paper proposes a headless, ontology-driven mediation layer with a thin control plane capping extraction per request.
+An empirical test of whether LLM-based digital twins of consumers can stand in for real survey respondents, scored against the B4P benchmark. It targets the synthetic-respondents pitch directly — read it before that claim reaches your roadmap.
 
-Sources: [arXiv](https://arxiv.org/abs/2612.41280v1)
-
-### COVER-DDI: coverage-stratified evaluation of KG-grounded LLM drug-interaction checks
-
-A 931-pair, label-audited benchmark spanning four DrugBank coverage regimes, testing prediction and abstention across ten methods and five LLMs. A regime-only rule reaches held-out MCC 0.543 — aggregate scores conflate 'no interaction' with 'missing evidence'.
-
-Sources: [arXiv](https://arxiv.org/abs/2612.40359v1)
-
-### TailNLG: a multilingual benchmark for verbalising long-tail entities
-
-Structured knowledge has to become text before RAG can use it, and verbalisation of rare entities is where bias hides. TailNLG measures multilingual Data-to-Text quality on long-tail knowledge-graph entities.
-
-Sources: [arXiv](https://arxiv.org/abs/2612.40836v1)
+Sources: [Original](https://flovv.github.io/digital-twins-and-b4p-bench/) [HN](https://news.ycombinator.com/item?id=51043494)
 
 ## Infra / SRE / DevOps
 
-### A simpler, faster alternative to Nix
+### Ansible Galaxy down over 24 hours, no ETA for recovery
 
-A write-up proposing a leaner build and package-management alternative to Nix drew 347 points and 178 comments — the reproducible-builds crowd turned out in force.
+The community status page shows no recovery estimate. If your playbooks pull roles from Galaxy, mirror them today — this is the second reminder this year that the default role source is a single point of failure.
 
-Sources: [Original](https://namios.dev/) [HN](https://news.ycombinator.com/item?id=51060641)
+Sources: [Original](https://status.ansible.community) [HN](https://news.ycombinator.com/item?id=51079983)
 
-### Project Skymetal: porting Bazel from Java to Rust, incrementally
+### You can't force people to fix things: Colin Percival interviewed
 
-A live effort to move Bazel off Java to Rust, tracked in issue 32824 of the bazel repo. 175 points and 33 comments on the migration strategy.
+The Tarsnap author on maintenance, incentives and getting patches merged — from someone who has run security-critical infrastructure solo for the better part of two decades. 184 points, 86 comments.
 
-Sources: [Original](https://github.com/bazelbuild/bazel/issues/32824) [HN](https://news.ycombinator.com/item?id=51052680)
+Sources: [Original](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/) [HN](https://news.ycombinator.com/item?id=51035138)
 
-### FTLC: a C/C++ compiler built for compile speed
+### Asahi Linux progress report 7.4
 
-A project attacking C/C++ compilation throughput, with a 125-comment discussion outweighing its 137 points.
+Another release in the effort to make Apple Silicon a first-class Linux target. 490 points, 195 comments — the reference platform for the M-series Linux results below.
 
-Sources: [Original](https://rysana.com/ftlc) [HN](https://news.ycombinator.com/item?id=51066178)
+Sources: [Original](https://asahilinux.org/2026/12/progress-report-7-4/) [HN](https://news.ycombinator.com/item?id=51072336)
 
 ## Hacker News
 
-### Roughly Here geolocates you from network delay alone
+### Pulling up the ladder, locking down the future
 
-A tool inferring your location purely from latency measurements — no GPS, no IP database. 271 points and 118 comments on the accuracy and the privacy implications.
+Josh Strange's essay on closing off the paths that got you here struck a nerve: 1,320 points and 580 comments, the biggest discussion of the day.
 
-Sources: [Original](https://roughlyhere.com/) [HN](https://news.ycombinator.com/item?id=51053815)
+Sources: [Original](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) [HN](https://news.ycombinator.com/item?id=51074546)
 
-### Ask HN: what fiction have you been reading in 2026?
+### Shellvetica
 
-The annual fiction thread: 619 points, 910 comments, and a reading list that will outlast the week's AI news.
+eieio.games' latest, and the highest score on the board at 1,490 points. Expect a write-up within days; the demo is up now.
 
-Sources: [HN](https://news.ycombinator.com/item?id=51053147)
+Sources: [Original](https://eieio.games/shellvetica/) [HN](https://news.ycombinator.com/item?id=51025885)
 
-### Maxell reports a 47% boom in CD and DVD sales
+### Four days spent faking human mouse movement
 
-Blank optical media sales up 47%, with the company also watching cassettes, Blu-rays and flash drives. Physical media is not done yet.
+Sylvestre documents the engineering of believable cursor motion — timing curves, jitter, the works. 371 points, 112 comments.
 
-Sources: [Original](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives) [HN](https://news.ycombinator.com/item?id=51061295)
+Sources: [Original](https://sylvestre.dev/blog/human-mouse-movement) [HN](https://news.ycombinator.com/item?id=51035710)
 
-### London's facial recognition cameras blur security and privacy
+### Ask HN: What is your favorite deep, elegant, or beautiful explanation?
 
-CNN on the expanding live facial recognition deployment across London, at 156 points and 169 comments — the surveillance-vs-privacy argument, UK edition.
+389 points and 408 comments — the day's best reading list, and a reliable source of backlog material.
 
-Sources: [Original](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr) [HN](https://news.ycombinator.com/item?id=51059804)
+Sources: [HN](https://news.ycombinator.com/item?id=51073273)
+
+### Windows 3.1 source code leaked
+
+Three decades late and of historical rather than practical interest. 169 points, 38 comments.
+
+Sources: [Original](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/) [HN](https://news.ycombinator.com/item?id=51075782)
 
 ## Why It Matters
 
--   The day's security stories share one shape: code that runs before anyone reviews it. PurpAgent's harness and the ephemeral-software analysis attack the same gap from opposite ends — one injects security obligations into the agent's loop, the other measures how much unreviewed execution is already happening (four in ten gh-aw runs). Pair that with the Proxmox console escalation and the Opus 5.6 audit thread and the pattern is explicit: trust boundaries are being drawn after execution, not before.
+-   Today reads as one story told four times. The Claude Desktop trojan, the SHA-512 collision work, the Ansible Galaxy outage and the Arizona breach are all delegation of trust to a channel, a hash or a registry that nobody re-verified. The two papers extend the pattern inside agent engineering itself: specifications decay — measured, at scale, across 257 repositories — and injection robustness has no oracle at all until you declare one. Trust that isn't checked is just latency before an incident.
 
--   Benchmarks are converging on the same verdict — functional correctness is no longer the hard part. BG-100 tests whether agents implement rules that only interact over long histories; CFR-bench tests state tracking across call chains; the Qwen3-32B buffer-overflow thread asks the same question without scaffolding. Expect next quarter's leaderboards to be dominated by execution-history tasks, where current scores still leave real headroom.
+-   The metamorphic-testing paper is the actionable one. Its trick — relocating the per-case oracle into a single typed declaration of privileged effects, then comparing clean runs against attack runs — is a harness pattern you can implement this week, and it rhymes with non-interference testing from classical security. Pair it with the spec-decay numbers as a reminder that agent correctness has two clocks: the code and the intent it was built from, and they drift independently.
 
--   The 11-month frontier-to-laptop lag and Jeremy Cai's model-decay piece frame the reliability question correctly: whatever model you pin today will be stale within a year, and its replacement may regress on the behaviours you depend on. The 1,583-point build-versus-adopt thread is the market's response — teams are hedging by auditing setups across providers rather than committing to one. Verification and portability are becoming the durable infrastructure; model choice is becoming the disposable layer.
+-   The market is now pricing what engineers have been arguing about. AI-specific debt insurance at record rates and Nvidia's 6–9% share of EUV capacity mean unverified trust and constrained compute are entering credit spreads and capacity forecasts, not just postmortems. When DeepMind ships cryptanalysis safeguards for Gemini on the same day a SHA-512 paper lands, the window between 'considered safe' and 'needs a mitigation' is visibly shrinking — design reviews should assume primitives and specs both expire.
 
 ## Watch
 
--   **Cross-provider audits of Opus 5.6 setups.** The day's biggest model-reliability thread asks users to re-verify projects and skills against a second provider. Watch for follow-up reports of concrete regressions versus clean audits — that decides whether this is a routine update or a broader reliability event.
+-   **Anthropic's two-post trust problem.** An engineer confirming a trojan in Claude Desktop and another arguing Claude should be allowed to kill landed the same day. Watch whether Anthropic follows the admission with a signed-build and update-channel audit, or leaves the disclosure hanging. Any change to build provenance or a second engineering post confirms the internal debate is live.
 
-Sources: [Original](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) [HN](https://news.ycombinator.com/item?id=51062162)
+Sources: [Original](https://twitter.com/addyosmani/status/2137276318526148657) [HN](https://news.ycombinator.com/item?id=51080837)
 
--   **KYC gates on model downloads.** Proposed US legislation would put identity checks in front of certain model downloads, turning weight distribution into a compliance problem for self-hosters. Watch whether the bill gains committee movement and whether mirrors or torrent-style distribution emerge in response — either would signal the shape of enforcement friction.
+-   **Whether the SHA-512 attacks hold up.** The IACR ePrint paper claims collisions against the hash most teams treat as safe; practicality is the open question. Watch for replication attempts and cryptanalysis comment, and for whether vendors follow DeepMind's lead on model-level cipher safeguards. A working independent implementation kills the doubt; none within weeks downgrades it.
 
-Sources: [Original](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models) [HN](https://news.ycombinator.com/item?id=51068225)
+Sources: [Original](https://eprint.iacr.org/2026/3595) [HN](https://news.ycombinator.com/item?id=51072633)
 
--   **Proxmox console-to-root escalation.** CVE-2026-157312 lets anyone with container console access via Spiceterm reach root on the host. Watch for the patched release, and for the practical question the thread leaves open: auditing which users hold console access before the patch lands.
+-   **Scope of the Arizona breach.** The university's incident page is the primary source while systems stay down. Watch for confirmation of what was accessed, whether research data is implicated, and any attribution. A notification filing or a class-action would settle scope; silence past the next news cycle means containment, not resolution.
 
-Sources: [Original](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) [HN](https://news.ycombinator.com/item?id=51063954)
+Sources: [Original](https://it.arizona.edu/incident) [HN](https://news.ycombinator.com/item?id=51081476)
 
--   **Whether the 11-month open lag holds.** Epoch's analysis makes the frontier-to-open lag the metric to track. The next frontier release will re-measure it: a lag under 11 months means open is catching up; a longer one means the gap is structural, not logistical.
+-   **Ansible Galaxy recovery.** The outage has run over 24 hours with no ETA on the community status page. Watch for a restoration notice and, independently, for whether the ecosystem treats this as the second single-point-of-failure lesson of the year and starts mirroring roles by default. Prolonged downtime with third-party mirrors stepping in is the signal that the default is dead.
 
-Sources: [Original](https://epoch.ai/data-insights/laptop-open-models-eci-gap) [HN](https://news.ycombinator.com/item?id=51062875)
+Sources: [Original](https://status.ansible.community) [HN](https://news.ycombinator.com/item?id=51079983)
 
--   **Testing the 72.9M-parameter reasoning claim.** An open-source repo bills a 72.9M-parameter model as SOTA frontier reasoning; the 148-comment thread is where the benchmark methodology gets picked apart. Watch for independent replication or a retracted claim — either settles it fast at that parameter count.
+-   **AI risk priced into credit.** The FT reports record rates on AI-specific debt insurance — the market attaching a number to model risk for the first time. Watch whether more lenders publish AI-risk pricing and whether any issuer defaults or repricing events make the rates look rational. A second data point on premiums confirms this is a market, not an anecdote.
 
-Sources: [Original](https://github.com/CyberTofue/Superintelligence-1) [HN](https://news.ycombinator.com/item?id=51062125)
+Sources: [Original](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) [HN](https://news.ycombinator.com/item?id=51077249)
