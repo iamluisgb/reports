@@ -1,161 +1,212 @@
 {
   "$description": "Newest AI News Daily briefing. Fixed URL; full markdown text at https://luisgonzalezbernal.com/reports/latest.md. One day: https://luisgonzalezbernal.com/reports/reports/ai-news-YYYY-MM-DD.md",
-  "date": "2026-12-28",
-  "title": "AI News Daily — 2026-12-28",
-  "summary": "Anthropic engineer admits trojan in Claude Desktop · Collision attacks published against SHA-512 · Nvidia AI chips now eat 6–9% of world EUV capacity · Ansible Galaxy outage passes 24 hours",
+  "date": "2026-12-29",
+  "title": "AI News Daily — 2026-12-29",
+  "summary": "Anthropic accused of taking researchers' work · Ansible Galaxy breached · Linux man-pages unmaintained for lack of funding · Hinton calls for an open-weights ban",
   "tags": [
-    "models",
-    "security",
+    "agents",
     "research",
-    "hardware"
+    "memory"
   ],
-  "reading_time_minutes": 8,
+  "reading_time_minutes": 9,
   "urls": {
-    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.html",
-    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.md",
+    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-29.html",
+    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-29.md",
     "latest_markdown": "https://luisgonzalezbernal.com/reports/latest.md",
-    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-28.mp3"
+    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-29.mp3"
   },
   "headlines": [
     {
       "rank": 1,
-      "title": "Anthropic engineer confirms a trojan in Claude Desktop",
+      "title": "Anthropic accused of stealing researchers' work and banning their accounts",
       "kind": "headline",
-      "description": "Confirmed publicly and already at 830 points with 225 comments. Supply-chain trust for desktop AI clients just acquired a live case study; treat auto-update channels and signed builds accordingly.",
+      "description": "A researcher's thread alleges Anthropic used submitted work without agreement, then banned the accounts that raised it — 1,959 points and 567 comments, the loudest thread of the day. Unverified; treat as allegation until Anthropic responds.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51080837"
+          "url": "https://news.ycombinator.com/item?id=51086611"
         }
       ],
-      "source": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "hn": "https://news.ycombinator.com/item?id=51080837"
+      "source": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "hn": "https://news.ycombinator.com/item?id=51086611"
     },
     {
       "rank": 2,
-      "title": "New collision attacks on SHA-512",
+      "title": "Major breach of Ansible's official registry",
       "kind": "headline",
-      "description": "A paper on the IACR ePrint archive reports collision attacks against SHA-512 — the default most teams treat as unconditionally safe. 585 points, 176 comments; read before your next design review pins anything to it.",
+      "description": "Lava Security documents a compromise of Ansible Galaxy — the official registry for Ansible roles and collections. Until the blast radius is published, treat fetched content as untrusted and pin to hashes.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://eprint.iacr.org/2026/3595"
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51072633"
+          "url": "https://news.ycombinator.com/item?id=51090466"
         }
       ],
-      "source": "https://eprint.iacr.org/2026/3595",
-      "hn": "https://news.ycombinator.com/item?id=51072633"
+      "source": "https://lava.security/blog/ansible-galaxy-compromise",
+      "hn": "https://news.ycombinator.com/item?id=51090466"
     },
     {
       "rank": 3,
-      "title": "Nvidia's AI chips consume 6–9% of world EUV capacity, up from 1% in 2023",
+      "title": "Linux man-pages unmaintained for lack of funding",
       "kind": "headline",
-      "description": "Epoch AI quantifies the lithography footprint of AI accelerator production. The supply-side constraint sitting underneath every capacity forecast for the next two years.",
+      "description": "The man-pages maintainer announces the project has stopped — the reference documentation behind every C programmer's daily work is now orphaned. 728 points, 346 comments.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51073598"
+          "url": "https://news.ycombinator.com/item?id=51093501"
         }
       ],
-      "source": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "hn": "https://news.ycombinator.com/item?id=51073598"
+      "source": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "hn": "https://news.ycombinator.com/item?id=51093501"
     },
     {
       "rank": 4,
-      "title": "AI debt insurance costs surge to record level",
+      "title": "Check whether Claude Desktop's hidden device check ran on your machine",
       "kind": "headline",
-      "description": "The FT reports lenders and insurers are pricing AI-specific risk into credit at record rates. When the debt market starts charging for model risk, the reckoning is no longer hypothetical.",
+      "description": "A GitHub script reports whether the concealed device check inside Claude Desktop executed locally — it accompanies the 1,525-point 'Time to DeClaude' release. 860 points.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+          "url": "https://github.com/LayoutXML/Umber-Finch-check"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51077249"
+          "url": "https://news.ycombinator.com/item?id=51093851"
         }
       ],
-      "source": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "hn": "https://news.ycombinator.com/item?id=51077249"
+      "source": "https://github.com/LayoutXML/Umber-Finch-check",
+      "hn": "https://news.ycombinator.com/item?id=51093851"
     },
     {
       "rank": 5,
-      "title": "University of Arizona systems down after cybersecurity incident",
+      "title": "Anthropic removes a fraud-prevention test from Claude",
       "kind": "headline",
-      "description": "Rank 3 on the front page and only hours old — 46 points, 2 comments. The university's own incident page is currently the primary source; watch for attribution and scope updates.",
+      "description": "Anthropic's own support docs confirm a fraud-prevention test has been pulled from Claude — notable timing given the community probing what the client runs locally. 339 points.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://it.arizona.edu/incident"
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51081476"
+          "url": "https://news.ycombinator.com/item?id=51097445"
         }
       ],
-      "source": "https://it.arizona.edu/incident",
-      "hn": "https://news.ycombinator.com/item?id=51081476"
+      "source": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "hn": "https://news.ycombinator.com/item?id=51097445"
     },
     {
       "rank": 1,
-      "title": "Spec Decay in OpenSpec",
+      "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
       "kind": "paper",
-      "description": "Spec-driven development assumes the specification stays true as coding agents modify the code; practitioners report it doesn't, but nobody had measured the rate. The authors run a three-model LLM jury over 257 OpenSpec repositories in Python, Java and TypeScript, linking specification scenarios to tests and tracking both through commit history, then replaying original tests against later code versions to catch contradictions. They find a material share of later test edits and failures directly contradict the written scenario, with Python and TypeScript the clearest cases — the spec rots faster than the workflow admits. [spec-driven-development, coding-agents, empirical-study]",
+      "description": "Speculative decoding on quantized MoE models loses throughput because low-bit drafted tokens get rejected more often. The authors attribute roughly 90% of the acceptance gap on Granite-3.1-3B-A800M to numerical expert output error rather than routing mismatch — and cross-prompt expert shift (Top-12 Jaccard 0.46) breaks any static mixed-precision plan. Two calibration-free runtime mechanisms compensate for expert error using the target model's verified observations. [quantization, speculative-decoding, moe]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "https://arxiv.org/abs/2612.40537v1"
+          "url": "http://arxiv.org/abs/2612.40254v1"
         }
       ],
-      "source": "https://arxiv.org/abs/2612.40537v1"
+      "source": "http://arxiv.org/abs/2612.40254v1"
     },
     {
       "rank": 2,
-      "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
       "kind": "paper",
-      "description": "Prompt-injection robustness has no usable test oracle — attack success rate, LLM judges and human labels all drag a per-case dependency along with them. This paper declares a harness's privileged effects once (payments, access grants, data flows, state changes) and checks every case metamorphically: an attack run must not differ from a clean run in authorized privileged actions, per authority-preserving non-interference. The dependency moves from every test case to a single typed declaration, which is the difference between an evaluation you run and one you staff. [prompt-injection, llm-agents, testing]",
+      "description": "Retrieving past issue records can push a coding agent into failing tasks it would have solved alone — current memory guarantees hold only in expectation. The proposed rule runs memory-free first, then injects one record for a single last attempt on failed tests, funded by a shared prepaid loss account. Evaluated on Qwen3.5-4B and Qwen2.5-1.5B across 274 MBPP+ and 108 HumanEvalFix functions with worst-case loss bounded per run. [memory, coding-agents, guarantees]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "https://arxiv.org/abs/2612.40396v1"
+          "url": "http://arxiv.org/abs/2612.41406v1"
         }
       ],
-      "source": "https://arxiv.org/abs/2612.40396v1"
+      "source": "http://arxiv.org/abs/2612.41406v1"
+    },
+    {
+      "rank": 3,
+      "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+      "kind": "paper",
+      "description": "Enterprise agent benchmarks saturate quickly and never state which errors they can catch. The ontology bound formalises this: an evaluation detects only the failures its ontology can describe. Evalogy derives test suites by fixed rules from a typed ontology and grades deterministically with a cause per failure — on a hand-written predecessor suite, 8 of 17 model arms hit 100% strict pass³. [evaluation, agents, mutation-testing]",
+      "sources": [
+        {
+          "label": "arXiv",
+          "url": "http://arxiv.org/abs/2612.40776v1"
+        }
+      ],
+      "source": "http://arxiv.org/abs/2612.40776v1"
+    },
+    {
+      "rank": 4,
+      "title": "Authorization-Preserving Context for AI Agents",
+      "kind": "paper",
+      "description": "Long-horizon agents assemble requests from instructions, tool results, summaries and handoffs; authentication at the source does not stop the final request becoming role-elevated, cross-scope or stale. This protocol attaches typed authority, scope, validity and revocation metadata to context fragments outside lossy text, with proof-carrying transformations and effect certificates binding requests to committed state. Formal semantics cover non-amplification and scope-safe mobility. [security, agent-architecture, authorization]",
+      "sources": [
+        {
+          "label": "arXiv",
+          "url": "http://arxiv.org/abs/2612.40743v1"
+        }
+      ],
+      "source": "http://arxiv.org/abs/2612.40743v1"
+    },
+    {
+      "rank": 5,
+      "title": "Titrate: Evaluating LLM agents with fewer executions",
+      "kind": "paper",
+      "description": "Nobody agrees how many benchmark tasks you must run before the score means anything — on SWE-bench Verified you can be twenty successes off and still sit within four points of the full score; on CORE-bench Hard, two is already too much. Titrate lets the evaluator set a tolerance in points and stops sampling once calibrated replay on known agents says the estimate is safe, with a conformal variant giving a formal risk bound. [evaluation, benchmarks, statistics]",
+      "sources": [
+        {
+          "label": "arXiv",
+          "url": "http://arxiv.org/abs/2612.40453v1"
+        }
+      ],
+      "source": "http://arxiv.org/abs/2612.40453v1"
+    },
+    {
+      "rank": 6,
+      "title": "How Does Communication Fail in Distributed Runtime Agent Coordination?",
+      "kind": "paper",
+      "description": "Multi-agent systems increasingly run without a central orchestrator, coordinating purely through messages — which get posted late, misread, or ignored. The paper builds a failure taxonomy for this distributed runtime setting and instruments it with SharedNet, running teams of 2 to 32 agents on real repositories to observe the failures directly. [multi-agent, failure-analysis, orchestration]",
+      "sources": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.43804v1"
+        }
+      ],
+      "source": "https://arxiv.org/abs/2612.43804v1"
     },
     {
       "rank": 1,
-      "title": "Today reads as one story told four times.",
+      "title": "The day's loudest threads — the Anthropic allegation, the Ansible Galaxy breach, the hidden device check in Claude Desktop — share one shape: someone downstream trusted an upstream artefact and had no way to verify it.",
       "kind": "opinion",
-      "description": "Today reads as one story told four times. The Claude Desktop trojan, the SHA-512 collision work, the Ansible Galaxy outage and the Arizona breach are all delegation of trust to a channel, a hash or a registry that nobody re-verified. The two papers extend the pattern inside agent engineering itself: specifications decay — measured, at scale, across 257 repositories — and injection robustness has no oracle at all until you declare one. Trust that isn't checked is just latency before an incident.",
+      "description": "The day's loudest threads — the Anthropic allegation, the Ansible Galaxy breach, the hidden device check in Claude Desktop — share one shape: someone downstream trusted an upstream artefact and had no way to verify it. The papers answer from the other side. Authorization-preserving context turns trust into proof-carrying metadata with revocation epochs; the ontology bound makes an evaluation state exactly what it can detect; Titrate forces evaluators to declare a tolerance instead of implying precision they don't have. The infrastructure world already solved this with hash pinning and signed releases — agent engineering is now reinventing it, badly and from scratch, one formalism at a time.",
       "sources": []
     },
     {
       "rank": 2,
-      "title": "The metamorphic-testing paper is the actionable one.",
+      "title": "Worth opposing the comfortable reading that agent reliability is a model-quality problem.",
       "kind": "opinion",
-      "description": "The metamorphic-testing paper is the actionable one. Its trick — relocating the per-case oracle into a single typed declaration of privileged effects, then comparing clean runs against attack runs — is a harness pattern you can implement this week, and it rhymes with non-interference testing from classical security. Pair it with the spec-decay numbers as a reminder that agent correctness has two clocks: the code and the intent it was built from, and they drift independently.",
+      "description": "Worth opposing the comfortable reading that agent reliability is a model-quality problem. The MoE paper finds 90% of its acceptance gap in numerical expert error, not routing; the memory paper's central claim is that a retrieved record — not a weaker model — makes an agent fail tasks it would have solved; the DRAC taxonomy is entirely about messages between competent agents going missing. The failure surface is the plumbing. Teams spending budget on model upgrades while bolting on untyped context sharing are optimising the wrong term, and DRAC's taxonomy is the cheapest audit tool available for that.",
       "sources": []
     },
     {
       "rank": 3,
-      "title": "The market is now pricing what engineers have been arguing about.",
+      "title": "The man-pages story is the quiet warning.",
       "kind": "opinion",
-      "description": "The market is now pricing what engineers have been arguing about. AI-specific debt insurance at record rates and Nvidia's 6–9% share of EUV capacity mean unverified trust and constrained compute are entering credit spreads and capacity forecasts, not just postmortems. When DeepMind ships cryptanalysis safeguards for Gemini on the same day a SHA-512 paper lands, the window between 'considered safe' and 'needs a mitigation' is visibly shrinking — design reviews should assume primitives and specs both expire.",
+      "description": "The man-pages story is the quiet warning. Reference documentation for the C runtime is now orphaned for want of funding while the industry burns capital on agent harnesses — and agents are the heaviest consumers of precisely that unmaintained documentation. A coding agent retrieving a stale or wrong man page is the memory-paper's pathology at ecosystem scale: a bad record steering every downstream attempt. If you build on agents, budget for the floor of the stack — pin your registries, and expect fewer maintained references next year, not more.",
       "sources": []
     }
   ],
-  "previous": "2026-12-27",
+  "previous": "2026-12-28",
   "index": {
     "all_reports": "https://luisgonzalezbernal.com/reports/sitemap.md",
     "manifest": "https://luisgonzalezbernal.com/reports/reports.json",

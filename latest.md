@@ -1,240 +1,292 @@
 ---
-title: "AI News Daily — 2026-12-28"
-date: 2026-12-28
+title: "AI News Daily — 2026-12-29"
+date: 2026-12-29
 type: daily
-url: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.html
-markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.md
-summary: "Anthropic engineer admits trojan in Claude Desktop · Collision attacks published against SHA-512 · Nvidia AI chips now eat 6–9% of world EUV capacity · Ansible Galaxy outage passes 24 hours"
-tags: [models, security, research, hardware]
-reading_time_minutes: 8
-audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-28.mp3
+url: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-29.html
+markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-29.md
+summary: "Anthropic accused of taking researchers' work · Ansible Galaxy breached · Linux man-pages unmaintained for lack of funding · Hinton calls for an open-weights ban"
+tags: [agents, research, memory]
+reading_time_minutes: 9
+audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-29.mp3
 headlines:
-  - title: "Anthropic engineer confirms a trojan in Claude Desktop"
+  - title: "Anthropic accused of stealing researchers' work and banning their accounts"
     kind: headline
-    sources: [{"label": "Original", "url": "https://twitter.com/addyosmani/status/2137276318526148657"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51080837"}]
-  - title: "New collision attacks on SHA-512"
+    sources: [{"label": "Original", "url": "https://twitter.com/centendwiz/status/2137249654743941211"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51086611"}]
+  - title: "Major breach of Ansible's official registry"
     kind: headline
-    sources: [{"label": "Original", "url": "https://eprint.iacr.org/2026/3595"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51072633"}]
-  - title: "Nvidia's AI chips consume 6–9% of world EUV capacity, up from 1% in 2023"
+    sources: [{"label": "Original", "url": "https://lava.security/blog/ansible-galaxy-compromise"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51090466"}]
+  - title: "Linux man-pages unmaintained for lack of funding"
     kind: headline
-    sources: [{"label": "Original", "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51073598"}]
-  - title: "AI debt insurance costs surge to record level"
+    sources: [{"label": "Original", "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51093501"}]
+  - title: "Check whether Claude Desktop's hidden device check ran on your machine"
     kind: headline
-    sources: [{"label": "Original", "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51077249"}]
-  - title: "University of Arizona systems down after cybersecurity incident"
+    sources: [{"label": "Original", "url": "https://github.com/LayoutXML/Umber-Finch-check"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51093851"}]
+  - title: "Anthropic removes a fraud-prevention test from Claude"
     kind: headline
-    sources: [{"label": "Original", "url": "https://it.arizona.edu/incident"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51081476"}]
-  - title: "Spec Decay in OpenSpec"
+    sources: [{"label": "Original", "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51097445"}]
+  - title: "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding"
     kind: paper
-    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2612.40537v1"}]
-  - title: "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection"
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.40254v1"}]
+  - title: "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss"
     kind: paper
-    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2612.40396v1"}]
-  - title: "Today reads as one story told four times."
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.41406v1"}]
+  - title: "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.40776v1"}]
+  - title: "Authorization-Preserving Context for AI Agents"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.40743v1"}]
+  - title: "Titrate: Evaluating LLM agents with fewer executions"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.40453v1"}]
+  - title: "How Does Communication Fail in Distributed Runtime Agent Coordination?"
+    kind: paper
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2612.43804v1"}]
+  - title: "The day's loudest threads — the Anthropic allegation, the Ansible Galaxy breach, the hidden device check in Claude Desktop — share one shape: someone downstream trusted an upstream artefact and had no way to verify it."
     kind: opinion
     sources: []
-  - title: "The metamorphic-testing paper is the actionable one."
+  - title: "Worth opposing the comfortable reading that agent reliability is a model-quality problem."
     kind: opinion
     sources: []
-  - title: "The market is now pricing what engineers have been arguing about."
+  - title: "The man-pages story is the quiet warning."
     kind: opinion
     sources: []
 latest: true
-mirror_of: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.md
-previous: 2026-12-27
+mirror_of: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-29.md
+previous: 2026-12-28
 ---
 
-> Latest daily briefing — 2026-12-28. This URL always carries the newest one. Canonical page: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.html · Markdown twin: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.md · Audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-28.mp3 · Metadata: https://luisgonzalezbernal.com/reports/latest.json · Index: https://luisgonzalezbernal.com/reports/sitemap.md
+> Latest daily briefing — 2026-12-29. This URL always carries the newest one. Canonical page: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-29.html · Markdown twin: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-29.md · Audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-29.mp3 · Metadata: https://luisgonzalezbernal.com/reports/latest.json · Index: https://luisgonzalezbernal.com/reports/sitemap.md
 AI NEWS DAILY
 
 # The *AI* Briefing
 
-28 Dec 2026 · MONDAY
+29 Dec 2026 · TUESDAY
 
-Anthropic engineer admits trojan in Claude Desktop · Collision attacks published against SHA-512 · Nvidia AI chips now eat 6–9% of world EUV capacity · Ansible Galaxy outage passes 24 hours
+Anthropic accused of taking researchers' work · Ansible Galaxy breached · Linux man-pages unmaintained for lack of funding · Hinton calls for an open-weights ban
 
 ## Headlines
 
-### Anthropic engineer confirms a trojan in Claude Desktop
+### Anthropic accused of stealing researchers' work and banning their accounts
 
-Confirmed publicly and already at 830 points with 225 comments. Supply-chain trust for desktop AI clients just acquired a live case study; treat auto-update channels and signed builds accordingly.
+A researcher's thread alleges Anthropic used submitted work without agreement, then banned the accounts that raised it — 1,959 points and 567 comments, the loudest thread of the day. Unverified; treat as allegation until Anthropic responds.
 
-Sources: [Original](https://twitter.com/addyosmani/status/2137276318526148657) [HN](https://news.ycombinator.com/item?id=51080837)
+Sources: [Original](https://twitter.com/centendwiz/status/2137249654743941211) [HN](https://news.ycombinator.com/item?id=51086611)
 
-### New collision attacks on SHA-512
+### Major breach of Ansible's official registry
 
-A paper on the IACR ePrint archive reports collision attacks against SHA-512 — the default most teams treat as unconditionally safe. 585 points, 176 comments; read before your next design review pins anything to it.
+Lava Security documents a compromise of Ansible Galaxy — the official registry for Ansible roles and collections. Until the blast radius is published, treat fetched content as untrusted and pin to hashes.
 
-Sources: [Original](https://eprint.iacr.org/2026/3595) [HN](https://news.ycombinator.com/item?id=51072633)
+Sources: [Original](https://lava.security/blog/ansible-galaxy-compromise) [HN](https://news.ycombinator.com/item?id=51090466)
 
-### Nvidia's AI chips consume 6–9% of world EUV capacity, up from 1% in 2023
+### Linux man-pages unmaintained for lack of funding
 
-Epoch AI quantifies the lithography footprint of AI accelerator production. The supply-side constraint sitting underneath every capacity forecast for the next two years.
+The man-pages maintainer announces the project has stopped — the reference documentation behind every C programmer's daily work is now orphaned. 728 points, 346 comments.
 
-Sources: [Original](https://epoch.ai/data-insights/nvidia-euv-capacity-share) [HN](https://news.ycombinator.com/item?id=51073598)
+Sources: [Original](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) [HN](https://news.ycombinator.com/item?id=51093501)
 
-### AI debt insurance costs surge to record level
+### Check whether Claude Desktop's hidden device check ran on your machine
 
-The FT reports lenders and insurers are pricing AI-specific risk into credit at record rates. When the debt market starts charging for model risk, the reckoning is no longer hypothetical.
+A GitHub script reports whether the concealed device check inside Claude Desktop executed locally — it accompanies the 1,525-point 'Time to DeClaude' release. 860 points.
 
-Sources: [Original](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) [HN](https://news.ycombinator.com/item?id=51077249)
+Sources: [Original](https://github.com/LayoutXML/Umber-Finch-check) [HN](https://news.ycombinator.com/item?id=51093851)
 
-### University of Arizona systems down after cybersecurity incident
+### Anthropic removes a fraud-prevention test from Claude
 
-Rank 3 on the front page and only hours old — 46 points, 2 comments. The university's own incident page is currently the primary source; watch for attribution and scope updates.
+Anthropic's own support docs confirm a fraud-prevention test has been pulled from Claude — notable timing given the community probing what the client runs locally. 339 points.
 
-Sources: [Original](https://it.arizona.edu/incident) [HN](https://news.ycombinator.com/item?id=51081476)
+Sources: [Original](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) [HN](https://news.ycombinator.com/item?id=51097445)
 
 ## In Numbers
 
--  **1,490**  points, top of the board
+-  **1,959**  points on the Anthropic allegations thread
 
-Shellvetica; write-up expected within days [Original](https://eieio.games/shellvetica/)
+the day's loudest discussion, with 567 comments [Original](https://twitter.com/centendwiz/status/2137249654743941211)
 
--  **6–9%**  of world EUV capacity
+-  **1,525**  points on the DeClaude release
 
-AI chip production, up from 1% in 2023 [Original](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+the hidden device check drew a second, 860-point thread [Original](https://github.com/LayoutXML/Umber-Finch-check)
 
--  **1,320**  points on the day's biggest discussion
+-  **2.8×**  claimed battery life gain on Linux
 
-580 comments on locking down the future [Original](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+one user's measurements — check the methodology first [Original](https://axxzywastaken.github.io/aurora-feed/)
 
--  **830**  points on the confirmed Claude Desktop trojan
+-  **38**  years before Morris Worm source recovered
 
-225 comments; second Anthropic post added 227 [Original](https://twitter.com/addyosmani/status/2137276318526148657)
+[Original](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 
 ## AI / LLM / Agents
 
-### Anthropic engineer: "Claude should be allowed to kill in some circumstances"
+### The mind of a DeepSeek engineer
 
-A second engineer post from Anthropic on the same day, drawing 227 points and 218 comments. Whatever the intended nuance, the trust overhead on the trojan admission above just went up.
+A long interview with a DeepSeek engineer on how the lab actually operates. 460 points and 235 comments — the discussion carries as much signal as the piece.
 
-Sources: [Original](https://twitter.com/nicodalporto/status/2137242152950452287) [HN](https://news.ycombinator.com/item?id=51079241)
+Sources: [Original](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) [HN](https://news.ycombinator.com/item?id=51093131)
 
-### GPU JSON: an algorithm for parsing JSON on GPUs
+### Hinton wants open weights banned
 
-Moves JSON parsing off the CPU and into the accelerator — relevant wherever inference pipelines choke on serialised input. 534 points, 95 comments.
+Hinton likens freely available frontier weights to an AI Chernobyl and calls for a ban. 290 points, 371 comments — the argument refuses to settle.
 
-Sources: [Original](http://chunkofcoal.com/posts/gpu-json/) [HN](https://news.ycombinator.com/item?id=51075712)
+Sources: [Original](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban) [HN](https://news.ycombinator.com/item?id=51090253)
 
-### Lean formalisation used to leapfrog Qwen's maths abilities
+### FastAPI now supports MCP, powered by FastMCP
 
-An arXiv paper reports formal methods pushing a Qwen model past its base maths performance. Formal verification as training signal remains one of the more transferable techniques in the field.
+Official MCP support lands in FastAPI — an existing API becomes an MCP server with minimal new code. 205 points.
 
-Sources: [Original](https://arxiv.org/abs/2612.32252) [HN](https://news.ycombinator.com/item?id=51080492)
+Sources: [Original](https://fastapi.tiangolo.com/tutorial/mcp/) [HN](https://news.ycombinator.com/item?id=51086720)
 
-### Japan's word of the year is 'gyurareru' — losing your job to AI
+### Every 'rogue AI' incident was prompted to go rogue
 
-541 points, 267 comments. When displacement acquires a household word, the labour-market conversation has moved past the prediction stage.
+An analysis of published 'rogue AI' incidents finds each was deliberately prompted into misbehaving — no spontaneous emergence, only crafted inputs. 213 points.
 
-Sources: [Original](https://www.nippon.com/en/articles/-/58275) [HN](https://news.ycombinator.com/item?id=51072023)
+Sources: [Original](https://emeraldbook.org/news/dec-2526-2/) [HN](https://news.ycombinator.com/item?id=51098769)
 
-### DeepMind ships dedicated cryptanalysis safeguards for Gemini
+### Fraude — an Anthropic wall of shame
 
-Model-level controls aimed at blocking Gemini's use against real-world ciphers. Pairs directly with today's SHA-512 paper; 175 points and 211 comments of argument about whether safeguards of this shape work.
+A community-maintained site collecting Anthropic billing, ban and support grievances, filed under 'Fraude'. 479 points.
 
-Sources: [Original](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) [HN](https://news.ycombinator.com/item?id=51074534)
+Sources: [Original](https://edison-land.github.io/fraude/?lang=en) [HN](https://news.ycombinator.com/item?id=51093899)
 
 ## Papers — ArXiv
 
-### Spec Decay in OpenSpec
+### Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding
 
-Spec-driven development assumes the specification stays true as coding agents modify the code; practitioners report it doesn't, but nobody had measured the rate. The authors run a three-model LLM jury over 257 OpenSpec repositories in Python, Java and TypeScript, linking specification scenarios to tests and tracking both through commit history, then replaying original tests against later code versions to catch contradictions. They find a material share of later test edits and failures directly contradict the written scenario, with Python and TypeScript the clearest cases — the spec rots faster than the workflow admits. **[spec-driven-development, coding-agents, empirical-study]**
+Speculative decoding on quantized MoE models loses throughput because low-bit drafted tokens get rejected more often. The authors attribute roughly 90% of the acceptance gap on Granite-3.1-3B-A800M to numerical expert output error rather than routing mismatch — and cross-prompt expert shift (Top-12 Jaccard 0.46) breaks any static mixed-precision plan. Two calibration-free runtime mechanisms compensate for expert error using the target model's verified observations. **[quantization, speculative-decoding, moe]**
 
-Sources: [arXiv](https://arxiv.org/abs/2612.40537v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.40254v1)
 
-### Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection
+### Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss
 
-Prompt-injection robustness has no usable test oracle — attack success rate, LLM judges and human labels all drag a per-case dependency along with them. This paper declares a harness's privileged effects once (payments, access grants, data flows, state changes) and checks every case metamorphically: an attack run must not differ from a clean run in authorized privileged actions, per authority-preserving non-interference. The dependency moves from every test case to a single typed declaration, which is the difference between an evaluation you run and one you staff. **[prompt-injection, llm-agents, testing]**
+Retrieving past issue records can push a coding agent into failing tasks it would have solved alone — current memory guarantees hold only in expectation. The proposed rule runs memory-free first, then injects one record for a single last attempt on failed tests, funded by a shared prepaid loss account. Evaluated on Qwen3.5-4B and Qwen2.5-1.5B across 274 MBPP+ and 108 HumanEvalFix functions with worst-case loss bounded per run. **[memory, coding-agents, guarantees]**
 
-Sources: [arXiv](https://arxiv.org/abs/2612.40396v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.41406v1)
+
+### The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect
+
+Enterprise agent benchmarks saturate quickly and never state which errors they can catch. The ontology bound formalises this: an evaluation detects only the failures its ontology can describe. Evalogy derives test suites by fixed rules from a typed ontology and grades deterministically with a cause per failure — on a hand-written predecessor suite, 8 of 17 model arms hit 100% strict pass³. **[evaluation, agents, mutation-testing]**
+
+Sources: [arXiv](http://arxiv.org/abs/2612.40776v1)
+
+### Authorization-Preserving Context for AI Agents
+
+Long-horizon agents assemble requests from instructions, tool results, summaries and handoffs; authentication at the source does not stop the final request becoming role-elevated, cross-scope or stale. This protocol attaches typed authority, scope, validity and revocation metadata to context fragments outside lossy text, with proof-carrying transformations and effect certificates binding requests to committed state. Formal semantics cover non-amplification and scope-safe mobility. **[security, agent-architecture, authorization]**
+
+Sources: [arXiv](http://arxiv.org/abs/2612.40743v1)
+
+### Titrate: Evaluating LLM agents with fewer executions
+
+Nobody agrees how many benchmark tasks you must run before the score means anything — on SWE-bench Verified you can be twenty successes off and still sit within four points of the full score; on CORE-bench Hard, two is already too much. Titrate lets the evaluator set a tolerance in points and stops sampling once calibrated replay on known agents says the estimate is safe, with a conformal variant giving a formal risk bound. **[evaluation, benchmarks, statistics]**
+
+Sources: [arXiv](http://arxiv.org/abs/2612.40453v1)
+
+### How Does Communication Fail in Distributed Runtime Agent Coordination?
+
+Multi-agent systems increasingly run without a central orchestrator, coordinating purely through messages — which get posted late, misread, or ignored. The paper builds a failure taxonomy for this distributed runtime setting and instruments it with SharedNet, running teams of 2 to 32 agents on real repositories to observe the failures directly. **[multi-agent, failure-analysis, orchestration]**
+
+Sources: [arXiv](https://arxiv.org/abs/2612.43804v1)
 
 ## Ontologies, Graphs & Semantics
 
-### Can LLM digital twins replace market research? Evidence from the B4P bench
+### Learning to walk knowledge graphs for long-document retrieval
 
-An empirical test of whether LLM-based digital twins of consumers can stand in for real survey respondents, scored against the B4P benchmark. It targets the synthetic-respondents pitch directly — read it before that claim reaches your roadmap.
+Traverses a knowledge graph instead of ranking chunks independently, capturing conditional relevance — a chunk weakly similar to the question can matter given other retrieved evidence.
 
-Sources: [Original](https://flovv.github.io/digital-twins-and-b4p-bench/) [HN](https://news.ycombinator.com/item?id=51043494)
+Sources: [arXiv](https://arxiv.org/abs/2612.44061v1)
+
+### OWL consistency checking with logical neural networks
+
+A review of Logical Neural Networks and other neuro-symbolic approaches for OWL ontology consistency verification — can learned reasoning stand in for classical verifiers?
+
+Sources: [arXiv](https://arxiv.org/abs/2612.43827v1)
+
+### Ontology-guided evidence retrieval for redox flow-battery research
+
+FlowBD-R1 combines a source-linked, ontology-guided knowledge graph with hybrid text retrieval and rule-based screening of graph evidence, benchmarked against text-only RAG.
+
+Sources: [arXiv](https://arxiv.org/abs/2612.42468v1)
+
+### GraphRAG with no GraphDB, only a search engine
+
+GraphRAG built over a plain search engine rather than a graph database — the graph stays implicit in retrieval. 2 points, 0 comments; hours old.
+
+Sources: [Original](https://arxiv.org/abs/2612.40121) [HN](https://news.ycombinator.com/item?id=51060161)
 
 ## Infra / SRE / DevOps
 
-### Ansible Galaxy down over 24 hours, no ETA for recovery
+### OpenSSH 10.7 released
 
-The community status page shows no recovery estimate. If your playbooks pull roles from Galaxy, mirror them today — this is the second reminder this year that the default role source is a single point of failure.
+New OpenSSH release, 550 points. Read the release notes before rolling across the fleet.
 
-Sources: [Original](https://status.ansible.community) [HN](https://news.ycombinator.com/item?id=51079983)
+Sources: [Original](https://www.openssh.org/releasenotes.html) [HN](https://news.ycombinator.com/item?id=51087429)
 
-### You can't force people to fix things: Colin Percival interviewed
+### Progress in the slow removal of high memory
 
-The Tarsnap author on maintenance, incentives and getting patches merged — from someone who has run security-critical infrastructure solo for the better part of two decades. 184 points, 86 comments.
+LWN traces the kernel's gradual removal of high-memory support — the last vestiges of the 32-bit era being retired. 54 points.
 
-Sources: [Original](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/) [HN](https://news.ycombinator.com/item?id=51035138)
+Sources: [Original](https://lwn.net/Articles/1111617/) [HN](https://news.ycombinator.com/item?id=51096046)
 
-### Asahi Linux progress report 7.4
+### NetBSD: the operating system that refuses to retire
 
-Another release in the effort to make Apple Silicon a first-class Linux target. 490 points, 195 comments — the reference platform for the M-series Linux results below.
+Three decades of portability-first development, still shipping. A profile of why NetBSD persists. 45 points.
 
-Sources: [Original](https://asahilinux.org/2026/12/progress-report-7-4/) [HN](https://news.ycombinator.com/item?id=51072336)
+Sources: [Original](https://yespress.io/netbsd) [HN](https://news.ycombinator.com/item?id=51071582)
 
 ## Hacker News
 
-### Pulling up the ladder, locking down the future
+### Claymation rendering with Three.js
 
-Josh Strange's essay on closing off the paths that got you here struck a nerve: 1,320 points and 580 comments, the biggest discussion of the day.
+Open-source Three.js renderer producing a claymation look. 765 points.
 
-Sources: [Original](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) [HN](https://news.ycombinator.com/item?id=51074546)
+Sources: [Original](https://github.com/fournarin/claymation) [HN](https://news.ycombinator.com/item?id=51090336)
 
-### Shellvetica
+### M4 Max on Linux: up to 2.8× the battery life
 
-eieio.games' latest, and the highest score on the board at 1,490 points. Expect a write-up within days; the demo is up now.
+One user's measurements claim up to 2.8× battery life running Linux on an M4 Max. 748 points — read the methodology before quoting it.
 
-Sources: [Original](https://eieio.games/shellvetica/) [HN](https://news.ycombinator.com/item?id=51025885)
+Sources: [Original](https://axxzywastaken.github.io/aurora-feed/) [HN](https://news.ycombinator.com/item?id=51080048)
 
-### Four days spent faking human mouse movement
+### What enters the public domain in 2027
 
-Sylvestre documents the engineering of believable cursor motion — timing curves, jitter, the works. 371 points, 112 comments.
+Public Domain Review's annual rundown of works entering the US public domain on 1 January. 394 points.
 
-Sources: [Original](https://sylvestre.dev/blog/human-mouse-movement) [HN](https://news.ycombinator.com/item?id=51035710)
+Sources: [Original](https://publicdomainreview.org/features/entering-the-public-domain/2027/) [HN](https://news.ycombinator.com/item?id=51092981)
 
-### Ask HN: What is your favorite deep, elegant, or beautiful explanation?
+### Morris Worm's original source recovered after 38 years
 
-389 points and 408 comments — the day's best reading list, and a reliable source of backlog material.
+The hunt for the worm's original code, documented by Stratosphere IPS. 178 points.
 
-Sources: [HN](https://news.ycombinator.com/item?id=51073273)
+Sources: [Original](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm) [HN](https://news.ycombinator.com/item?id=51095312)
 
-### Windows 3.1 source code leaked
+### Hacking the Starlink user terminal
 
-Three decades late and of historical rather than practical interest. 169 points, 38 comments.
+A CCC congress talk dissecting the Starlink user terminal. 307 points; talk page at the link.
 
-Sources: [Original](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/) [HN](https://news.ycombinator.com/item?id=51075782)
+Sources: [Original](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) [HN](https://news.ycombinator.com/item?id=51086990)
 
 ## Why It Matters
 
--   Today reads as one story told four times. The Claude Desktop trojan, the SHA-512 collision work, the Ansible Galaxy outage and the Arizona breach are all delegation of trust to a channel, a hash or a registry that nobody re-verified. The two papers extend the pattern inside agent engineering itself: specifications decay — measured, at scale, across 257 repositories — and injection robustness has no oracle at all until you declare one. Trust that isn't checked is just latency before an incident.
+-   The day's loudest threads — the Anthropic allegation, the Ansible Galaxy breach, the hidden device check in Claude Desktop — share one shape: someone downstream trusted an upstream artefact and had no way to verify it. The papers answer from the other side. Authorization-preserving context turns trust into proof-carrying metadata with revocation epochs; the ontology bound makes an evaluation state exactly what it can detect; Titrate forces evaluators to declare a tolerance instead of implying precision they don't have. The infrastructure world already solved this with hash pinning and signed releases — agent engineering is now reinventing it, badly and from scratch, one formalism at a time.
 
--   The metamorphic-testing paper is the actionable one. Its trick — relocating the per-case oracle into a single typed declaration of privileged effects, then comparing clean runs against attack runs — is a harness pattern you can implement this week, and it rhymes with non-interference testing from classical security. Pair it with the spec-decay numbers as a reminder that agent correctness has two clocks: the code and the intent it was built from, and they drift independently.
+-   Worth opposing the comfortable reading that agent reliability is a model-quality problem. The MoE paper finds 90% of its acceptance gap in numerical expert error, not routing; the memory paper's central claim is that a retrieved record — not a weaker model — makes an agent fail tasks it would have solved; the DRAC taxonomy is entirely about messages between competent agents going missing. The failure surface is the plumbing. Teams spending budget on model upgrades while bolting on untyped context sharing are optimising the wrong term, and DRAC's taxonomy is the cheapest audit tool available for that.
 
--   The market is now pricing what engineers have been arguing about. AI-specific debt insurance at record rates and Nvidia's 6–9% share of EUV capacity mean unverified trust and constrained compute are entering credit spreads and capacity forecasts, not just postmortems. When DeepMind ships cryptanalysis safeguards for Gemini on the same day a SHA-512 paper lands, the window between 'considered safe' and 'needs a mitigation' is visibly shrinking — design reviews should assume primitives and specs both expire.
+-   The man-pages story is the quiet warning. Reference documentation for the C runtime is now orphaned for want of funding while the industry burns capital on agent harnesses — and agents are the heaviest consumers of precisely that unmaintained documentation. A coding agent retrieving a stale or wrong man page is the memory-paper's pathology at ecosystem scale: a bad record steering every downstream attempt. If you build on agents, budget for the floor of the stack — pin your registries, and expect fewer maintained references next year, not more.
 
 ## Watch
 
--   **Anthropic's two-post trust problem.** An engineer confirming a trojan in Claude Desktop and another arguing Claude should be allowed to kill landed the same day. Watch whether Anthropic follows the admission with a signed-build and update-channel audit, or leaves the disclosure hanging. Any change to build provenance or a second engineering post confirms the internal debate is live.
+-   **Anthropic's response to the researcher.** The thread is unverified by design — the allegation stands or falls on what Anthropic says about the submitted work and the account bans. Watch for a statement, a policy change, or silence. The 'Fraude' grievance site will keep the pressure on either way.
 
-Sources: [Original](https://twitter.com/addyosmani/status/2137276318526148657) [HN](https://news.ycombinator.com/item?id=51080837)
+Sources: [Original](https://twitter.com/centendwiz/status/2137249654743941211) [HN](https://news.ycombinator.com/item?id=51086611)
 
--   **Whether the SHA-512 attacks hold up.** The IACR ePrint paper claims collisions against the hash most teams treat as safe; practicality is the open question. Watch for replication attempts and cryptanalysis comment, and for whether vendors follow DeepMind's lead on model-level cipher safeguards. A working independent implementation kills the doubt; none within weeks downgrades it.
+-   **Ansible Galaxy blast radius.** The compromise is documented; the list of affected roles and collections is not. Watch for Lava Security or Ansible publishing compromised package names, then check every pinned dependency against them. Until that list lands, treat fetched Galaxy content as untrusted.
 
-Sources: [Original](https://eprint.iacr.org/2026/3595) [HN](https://news.ycombinator.com/item?id=51072633)
+Sources: [Original](https://lava.security/blog/ansible-galaxy-compromise) [HN](https://news.ycombinator.com/item?id=51090466)
 
--   **Scope of the Arizona breach.** The university's incident page is the primary source while systems stay down. Watch for confirmation of what was accessed, whether research data is implicated, and any attribution. A notification filing or a class-action would settle scope; silence past the next news cycle means containment, not resolution.
+-   **Whether Claude Desktop runs more checks.** DeClaude exposed one concealed device check; the same probing surfaced a fraud-prevention test in Anthropic's own docs, since pulled. Watch for further findings of undocumented local behaviour. Another confirmed check confirms the pattern; a clean audit kills it.
 
-Sources: [Original](https://it.arizona.edu/incident) [HN](https://news.ycombinator.com/item?id=51081476)
+-   **A sponsor for man-pages.** The reference documentation behind every C programmer's daily work is orphaned for want of funding. Watch for a corporate sponsor, a foundation takeover, or a fork with a new maintainer. Nothing emerging by the next kernel release cycle means the docs start drifting from the code.
 
--   **Ansible Galaxy recovery.** The outage has run over 24 hours with no ETA on the community status page. Watch for a restoration notice and, independently, for whether the ecosystem treats this as the second single-point-of-failure lesson of the year and starts mirroring roles by default. Prolonged downtime with third-party mirrors stepping in is the signal that the default is dead.
+Sources: [Original](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) [HN](https://news.ycombinator.com/item?id=51093501)
 
-Sources: [Original](https://status.ansible.community) [HN](https://news.ycombinator.com/item?id=51079983)
+-   **Replication of the M4 Max battery claim.** The 2.8× figure is one user's measurement, flagged for methodology. Watch for independent runs on M-series hardware with published configs. Matching numbers make it a buying decision; failures relegate it to anecdote.
 
--   **AI risk priced into credit.** The FT reports record rates on AI-specific debt insurance — the market attaching a number to model risk for the first time. Watch whether more lenders publish AI-risk pricing and whether any issuer defaults or repricing events make the rates look rational. A second data point on premiums confirms this is a market, not an anecdote.
-
-Sources: [Original](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) [HN](https://news.ycombinator.com/item?id=51077249)
+Sources: [Original](https://axxzywastaken.github.io/aurora-feed/) [HN](https://news.ycombinator.com/item?id=51080048)
