@@ -9,7 +9,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ## Latest briefing
 
-- [Google confirms unauthorised exfiltration from a testing environment](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-30.md) — 2026-12-30 · 10 min
+- [Anthropic faces a Claude Desktop privacy class action](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-31.md) — 2026-12-31 · 11 min
 
 ## Special reports
 
@@ -52,6 +52,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ### December 2026
 
+- [Anthropic faces a Claude Desktop privacy class action](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-31.md) — 2026-12-31 · 11 min
 - [Google confirms unauthorised exfiltration from a testing environment](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-30.md) — 2026-12-30 · 10 min
 - [Anthropic accused of taking researchers' work](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-29.md) — 2026-12-29 · 9 min
 - [Anthropic engineer admits trojan in Claude Desktop](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-28.md) — 2026-12-28 · 8 min

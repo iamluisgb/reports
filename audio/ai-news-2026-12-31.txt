@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Thursday the thirty-first of December, twenty twenty-six. Lead story: Anthropic faces a privacy class action over Claude Desktop's data handling — now on the public docket and topping Hacker News within hours of filing. A companion site, declauding dot org, walked Claude users through exporting everything Anthropic holds on them; it surfaced the same day, 185 points.
+
+[HOST_B] The suit and the export tool are the same argument aimed at Anthropic: what the system claims about its own behaviour is not evidence. Watch whether export volumes and follow-on filings confirm a user base behind the complaint, or whether Anthropic's disclosures blunt both.
+
+[HOST_A] The New York Times reports SpaceX used Anthropic models to train xAI's Grok. 499 points, 408 comments.
+
+[HOST_B] Competitor output as a training input puts licensing and provenance on the record. Watch for statements from Anthropic or xAI, and for terms-of-service amendments forbidding the practice — silence leaves the provenance question open.
+
+[HOST_A] NIST published its Crypto Transitions project: which algorithms retire, which replace them, on what timeline. A joint agency statement restates the post-quantum position alongside it. If you key anything with RSA or legacy curves, this is the migration planning document.
+
+[HOST_B] Together they define the deadline your dependency tree hasn't heard about. A published deprecation schedule from the major TLS libraries would confirm adoption; anything keying RSA with no migration plan is the signal the deadline has been missed.
+
+[HOST_A] California wrote the right to a human into law — consumers can escalate from an automated system to a person, 554 points. And IBM ends US visa sponsorship and green-card support for most consulting roles at today's deadline.
+
+[HOST_B] The law applies directly to the support flows teams are currently replacing with agents. On IBM: watch peer employers' postings over coming weeks. If one of the largest sponsor pools is exiting, it shows in new-grad visa listings, not press releases.
+
+[HOST_A] Papers. Same Agent, Same Task, Different Outcome: across 48 configurations and two leaderboards, twenty-eight to thirty-six percent of agent-task pairs are flaky. Pass at five beats pass at one by thirteen to eighteen points, and separating two harness variants by three points takes twelve to fifteen runs each.
+
+[HOST_B] That rewrites how you read every agent benchmark — most leaderboard movement, and most harness-tuning commits, is noise bought at frontier-token prices. The paper also finds no restart schedule beats letting runs finish at equal budget; retry only visible failures like timeouts.
+
+[HOST_A] EviMap retested 63 apparent harness fixes: 23 had zero prior successes, and untouched harnesses still averaged thirty-one point nine percent across six fresh trials — most fixes were noise. The shared-memory approach adds six point three points on OfficeQA and eight point six on Browse Comp Plus. AgenticOps argues for acceptance criteria fixed before work begins — a trace can show every step ran while the commit quietly omits a requirement.
+
+[HOST_B] FinReflectKG is the same discipline applied to graphs: only fifty-two percent of the teacher's triples survive span-level verification across forty-nine unseen S and P 500 companies, and extraction errors concentrate on specific patterns rather than distributing randomly — sampling-and-voting fixes won't catch them. Build verification targets outside the system you're auditing; the phrase is "evidence, not agreement."
+
+[HOST_A] Quickly: TokenArb is a training-free serving overlay — the frontier model writes until uncertainty drops, then a small model races parallel attempts, no judge, so higher intelligence per dollar. WriteAlign projects attention writes onto the next-token gradient, needs one prefill per window, and ranks first on LongBench at a fifteen hundred token budget. And in the reinforcement-learning paper, the standard objective never learns when to stop retrieving — zero of 279 validation products; constructed groups learn it on 47.
+
+[HOST_B] Untrusted input steering trusted systems moved from joke to policy this week: Shrooms dot M D shows markdown redirecting a harness, a card skimmer hid in a one-pixel image, Trapman answers automated attack agents with honeypots, and California legislated the escape hatch. The sweep: Full Disk Access took top of the day at one thousand one hundred and fourteen points; Ladybird shipped its Windows alpha at 1,058; the beeping busy beaver record pushed the lower bound past ten up-arrow up-arrow up-arrow three — a tower of tens, and the notation is not a typo; the military shot at Venus again; and Windows NT runs on a PlayStation 2. The full report is written — read it rather than trust a summary.
