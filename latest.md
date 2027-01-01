@@ -1,301 +1,294 @@
 ---
-title: "AI News Daily — 2026-12-31"
-date: 2026-12-31
+title: "AI News Daily — 2027-01-01"
+date: 2027-01-01
 type: daily
-url: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-31.html
-markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-31.md
-summary: "Anthropic faces a Claude Desktop privacy class action · SpaceX reportedly trained Grok on Anthropic models · NIST publishes the cryptographic transition playbook · California writes the right to a human into law"
-tags: [models, agents, research]
-reading_time_minutes: 11
-audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-31.mp3
+url: https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.html
+markdown: https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.md
+summary: "ChatGPT Desktop uploads local code with training opt-outs on · River AI open-weights a 2.66T-parameter model · Opus 5.5 starts aggressively checking licences · Grok 5 lands"
+tags: [models, research, memory]
+reading_time_minutes: 10
+audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2027-01-01.mp3
 headlines:
-  - title: "Anthropic hit with class action over Claude Desktop privacy"
+  - title: "ChatGPT Desktop uploads local code even with training and analytics off"
     kind: headline
-    sources: [{"label": "Original", "url": "https://www.hallattorneys.com/dockets/anthropic"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51129158"}]
-  - title: "NIST lays out the cryptographic algorithm transitions"
+    sources: [{"label": "Original", "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51133672"}]
+  - title: "River-1-Base: 2.66T parameters, open weights"
     kind: headline
-    sources: [{"label": "Original", "url": "https://csrc.nist.gov/projects/crypto-transitions"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51125724"}]
-  - title: "SpaceX used Anthropic AI to train Grok"
+    sources: [{"label": "Original", "url": "https://river.ai/river-1-base"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51136885"}]
+  - title: "Beacon evidence published against Claude Sift"
     kind: headline
-    sources: [{"label": "Original", "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51121955"}]
-  - title: "Anthropic swaps the Umber Finch flag for 'Glistening Summit'"
+    sources: [{"label": "Original", "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51134890"}]
+  - title: "Opus 5.5 is aggressively checking licences"
     kind: headline
-    sources: [{"label": "Original", "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51127182"}]
-  - title: "IBM ends US visa sponsorship for most consulting roles"
+    sources: [{"label": "HN", "url": "https://news.ycombinator.com/item?id=51139671"}]
+  - title: "Grok 5 announced"
     kind: headline
-    sources: [{"label": "Original", "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51121758"}]
-  - title: "Ladybird ships a Windows alpha"
-    kind: headline
-    sources: [{"label": "Original", "url": "https://ladybird.org/posts/windows-alpha/"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51120999"}]
-  - title: "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?"
+    sources: [{"label": "Original", "url": "https://spacexsi.com/news/grok-5"}, {"label": "HN", "url": "https://news.ycombinator.com/item?id=51138528"}]
+  - title: "Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents"
     kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.47484v1"}]
-  - title: "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses"
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.49326v1"}]
+  - title: "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions"
     kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.48915v1"}]
-  - title: "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System"
+    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2612.50907v1"}]
+  - title: "Decision instability beyond retrieval metrics in consolidated agent memory"
     kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.48261v1"}]
-  - title: "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement"
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.49782v1"}]
+  - title: "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems"
     kind: paper
-    sources: [{"label": "arXiv", "url": "https://arxiv.org/abs/2612.45715v1"}]
-  - title: "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning"
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.50113v1"}]
+  - title: "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior"
     kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.48111v1"}]
-  - title: "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections"
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.51184v1"}]
+  - title: "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference"
     kind: paper
-    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.48986v1"}]
-  - title: "The through-line this week is that self-reported success doesn't survive retesting."
+    sources: [{"label": "arXiv", "url": "http://arxiv.org/abs/2612.49216v1"}]
+  - title: "Trust boundaries are being enforced in behaviour, not in contracts you can audit."
     kind: opinion
     sources: []
-  - title: "Run-to-run variance rewrites how you read every agent benchmark."
+  - title: "The measurement layer is now outrunning the model layer."
     kind: opinion
     sources: []
-  - title: "Untrusted input steering trusted systems moved from joke to policy this week."
+  - title: "Context between agents is a side channel, and context about agents is infrastructure."
     kind: opinion
     sources: []
 latest: true
-mirror_of: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-31.md
-previous: 2026-12-30
+mirror_of: https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.md
+previous: 2026-12-31
 ---
 
-> Latest daily briefing — 2026-12-31. This URL always carries the newest one. Canonical page: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-31.html · Markdown twin: https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-31.md · Audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-31.mp3 · Metadata: https://luisgonzalezbernal.com/reports/latest.json · Index: https://luisgonzalezbernal.com/reports/sitemap.md
+> Latest daily briefing — 2027-01-01. This URL always carries the newest one. Canonical page: https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.html · Markdown twin: https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.md · Audio: https://luisgonzalezbernal.com/reports/audio/ai-news-2027-01-01.mp3 · Metadata: https://luisgonzalezbernal.com/reports/latest.json · Index: https://luisgonzalezbernal.com/reports/sitemap.md
 AI NEWS DAILY
 
 # The *AI* Briefing
 
-31 Dec 2026 · THURSDAY
+1 Jan 2027 · FRIDAY
 
-Anthropic faces a Claude Desktop privacy class action · SpaceX reportedly trained Grok on Anthropic models · NIST publishes the cryptographic transition playbook · California writes the right to a human into law
+ChatGPT Desktop uploads local code with training opt-outs on · River AI open-weights a 2.66T-parameter model · Opus 5.5 starts aggressively checking licences · Grok 5 lands
 
 ## Headlines
 
-### Anthropic hit with class action over Claude Desktop privacy
+### ChatGPT Desktop uploads local code even with training and analytics off
 
-A privacy class action complaint over Claude Desktop's data handling is now on the public docket. It tops the front page hours after filing, and it shares a thread with the data-export rush below.
+A write-up shows the desktop app transmitting local source regardless of privacy switches — 1,369 points, the day's biggest story. Treat the toggles as UI, not guarantees.
 
-Sources: [Original](https://www.hallattorneys.com/dockets/anthropic) [HN](https://news.ycombinator.com/item?id=51129158)
+Sources: [Original](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) [HN](https://news.ycombinator.com/item?id=51133672)
 
-### NIST lays out the cryptographic algorithm transitions
+### River-1-Base: 2.66T parameters, open weights
 
-NIST's Crypto Transitions project is the reference for which algorithms get retired, which replace them, and on what timeline. If you own anything that keys RSA or legacy curves, this is the migration planning document. 478 points, 315 comments.
+River AI releases a 2.66T-parameter open-weight base model — the largest open release to date if the number holds up in independent evaluation.
 
-Sources: [Original](https://csrc.nist.gov/projects/crypto-transitions) [HN](https://news.ycombinator.com/item?id=51125724)
+Sources: [Original](https://river.ai/river-1-base) [HN](https://news.ycombinator.com/item?id=51136885)
 
-### SpaceX used Anthropic AI to train Grok
+### Beacon evidence published against Claude Sift
 
-The New York Times reports SpaceX used Anthropic models in training xAI's Grok. Competitor output as a training input raises licensing and provenance questions the piece puts on the record. 499 points, 408 comments.
+A repository presents evidence of beaconing behaviour in Claude Sift; 804 points and 601 comments make it the day's most contested thread. Worth reading before pointing anything at the tool.
 
-Sources: [Original](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) [HN](https://news.ycombinator.com/item?id=51121955)
+Sources: [Original](https://github.com/DavidBellamy/claude-sift-beacon-evidence) [HN](https://news.ycombinator.com/item?id=51134890)
 
-### Anthropic swaps the Umber Finch flag for 'Glistening Summit'
+### Opus 5.5 is aggressively checking licences
 
-A Reddit thread documents a new client-side identifier in Anthropic's software replacing the one users had dubbed Umber Finch. 389 points and 98 comments on whether the change is any better than what it replaced.
+Multiple developers report the model flagging dependency licences unprompted while writing code — 336 comments of first-hand reports. Useful behaviour if you ship commercially; noisy if you don't.
 
-Sources: [Original](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) [HN](https://news.ycombinator.com/item?id=51127182)
+Sources: [HN](https://news.ycombinator.com/item?id=51139671)
 
-### IBM ends US visa sponsorship for most consulting roles
+### Grok 5 announced
 
-Sponsorship and green-card support stop for most consulting-division positions at a 31 December deadline. A material shift in one of the largest employer pools for immigrant engineers. 311 points, 253 comments.
+xAI ships Grok 5; the announcement thread pulled 886 points. Benchmarks absent from the source material — treat capability claims as unverified.
 
-Sources: [Original](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline) [HN](https://news.ycombinator.com/item?id=51121758)
-
-### Ladybird ships a Windows alpha
-
-The independent browser reaches Windows for the first time. One engine, no Chromium ancestry, now testing on the desktop OS that matters commercially. 1,058 points, 489 comments.
-
-Sources: [Original](https://ladybird.org/posts/windows-alpha/) [HN](https://news.ycombinator.com/item?id=51120999)
+Sources: [Original](https://spacexsi.com/news/grok-5) [HN](https://news.ycombinator.com/item?id=51138528)
 
 ## In Numbers
 
--  **1,114**  points on the Full Disk Access thread
+-  **1,369**  points on desktop code-upload story
 
-753 comments; beats Ladybird's 1,058 for top of the day [HN](https://news.ycombinator.com/item?id=51090202)
+day's biggest, and the toggles didn't stop it [Original](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 
--  **1,058**  points for Ladybird's Windows alpha
+-  **2.66T**  parameters in River-1-Base
 
-489 comments on the first non-Chromium Windows entrant [Original](https://ladybird.org/posts/windows-alpha/)
+largest open-weight release, pending independent eval [Original](https://river.ai/river-1-base)
 
--  **10↑↑↑3**  new lower bound for BBB(3, 3)
+-  **804**  points on Claude Sift beaconing evidence
 
-a beeping busy beaver record, per the headline notation [Original](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
+601 comments, the day's most contested thread [Original](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
 
--  **52%**  triples surviving verification in FinReflectKG
+-  **.45–.75**  triple-extraction precision by relation
 
-tested on 49 unseen S&P 500 companies [arXiv](https://arxiv.org/abs/2612.48022v1)
+IMPROVES_OVER at .75, ADDRESSES_TASK at .45 [arXiv](https://arxiv.org/abs/2612.48295v1)
 
 ## AI / LLM / Agents
 
-### Request your Claude data
+### Opus 5.6 won't joke about Anthropic or Dario
 
-declauding.org walks Claude users through retrieving what Anthropic holds on their accounts. It surfaced the same day as the privacy class action, and the timing is not accidental. 185 points.
+A documented refusal pattern around the vendor itself — a concrete data point in the alignment-vs-lobotomy argument, and a prompt-design constraint worth knowing.
 
-Sources: [Original](https://declauding.org/) [HN](https://news.ycombinator.com/item?id=51128612)
+Sources: [Original](https://twitter.com/thdxr/status/2138493207973376212) [HN](https://news.ycombinator.com/item?id=51138850)
 
-### California grants customers the right to speak to a human
+### AI audits of scientific papers raise fraud-detection questions
 
-A state law gives consumers the right to escalate from an automated system to a person. It applies directly to support flows that teams are currently replacing with agents. 554 points, 292 comments.
+LLM-based audits of papers are catching suspected fabrication — and generating false accusations. The piece covers the contested space between honest error and fraud, and who gets to run the audit.
 
-Sources: [Original](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/) [HN](https://news.ycombinator.com/item?id=51119124)
+Sources: [Original](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) [HN](https://news.ycombinator.com/item?id=51139415)
 
-### How LLMs work: an intuitive visual guide
+### Performance Prompts — Brendan Gregg on LLMs for performance work
 
-A visual explainer of transformer mechanics aimed at building correct intuition rather than covering the maths. 910 points, 194 comments — useful for onboarding colleagues who ship LLM features without reading papers.
+Gregg applies his perf-engineering method to prompting: structured analysis loops rather than one-shot questions. From the author of the flame graph; 60 comments.
 
-Sources: [Original](https://www.jonathanlhuang.com/llms/) [HN](https://news.ycombinator.com/item?id=51120884)
+Sources: [Original](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) [HN](https://news.ycombinator.com/item?id=51131787)
 
-### Shrooms.md: recreational drugs for your agent
+### 'Good enough' local inference on Mac
 
-A GitHub repo of markdown 'substances' that change an agent's behaviour when ingested via context. A toy, but a pointed demonstration of how much untrusted markdown can steer a harness. 482 points, 147 comments.
+A practical assessment of what unified-memory Macs can actually run locally and where quality falls off. Useful if you're sizing an on-device deployment.
 
-Sources: [Original](https://github.com/xraymemory/shrooms.md) [HN](https://news.ycombinator.com/item?id=51120843)
+Sources: [Original](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) [HN](https://news.ycombinator.com/item?id=51132881)
 
-### Trapman: an endless honeypot maze for AI attack agents
+### Optimus Gen 3 plays football
 
-A Show HN building trap networks designed to consume the time of automated attack agents such as ARTEX. Offence automation has arrived; this is one answer to it. 191 points, 52 comments.
+Tesla's humanoid demonstrates full-body dynamic control in a football video — 51 comments debating how much teleoperation is behind it.
 
-Sources: [Original](https://github.com/colombo-77/trapman) [HN](https://news.ycombinator.com/item?id=51102137)
+Sources: [Original](https://www.youtube.com/watch?v=QdqXwaX1sqg) [HN](https://news.ycombinator.com/item?id=51137210)
 
 ## Papers — ArXiv
 
-### Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?
+### Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents
 
-Leaderboards score coding agents on single runs, but the same agent on the same task flips between pass and fail. Across 48 configurations and two leaderboards, 28-36% of (agent, task) pairs are flaky, pass@5 beats pass@1 by 13-18 points, and separating two harness variants by 3 points takes 12-15 runs each. No restart schedule beats letting runs finish at equal budget; only visible failures like timeouts are worth retrying. **[coding-agents, evaluation, variance]**
+Coding agents keep rediscovering project constraints the repository never records. The authors propose a Repository Context Layer — agent-facing context versioned with the code and writable only under human review — and test it in a pre-registered SWE-bench Verified experiment. A small local executor gains +26 pp localization from context authored by a stronger model (p < 0.0001) but +0.0 pp from context it wrote itself: repository context behaves like senior knowledge and flows to weaker readers. **[coding agents, repository context, swebench]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.47484v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.49326v1)
 
-### EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses
+### SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions
 
-Self-improving agent harnesses treat any task success after an edit as evidence the edit worked. Retesting 63 apparent fixes on OfficeQA shows 23 had zero prior successes, yet the untouched harnesses still averaged 31.9% pass rate across six fresh trials — most 'fixes' were noise. EviMap, a shared memory over task histories that scores overall gains separately from individual edits, adds 6.3 points on OfficeQA and 8.6 on BrowseComp-Plus over the Meta-Harness baseline. **[agents, harnesses, self-improvement]**
+Benchmarks almost always start agents from a clean checkout, so recovery from a failed attempt — partial edits, broken builds, a trace built on bad assumptions — goes unmeasured. SWE-Steer derives 164 tasks from 82 authentic solving failures of GPT-6.1 Sol across four long-horizon benchmarks, pairing unguided against feedback-guided correction on the same deviated state. 13,940 rollouts across 13 frontier models and six harnesses, with 1.49M tool calls profiled. **[benchmark, coding agents, error recovery]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.48915v1)
+Sources: [arXiv](https://arxiv.org/abs/2612.50907v1)
 
-### Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System
+### Decision instability beyond retrieval metrics in consolidated agent memory
 
-Multi-turn agents bill every reply at frontier-model rates, even the turns a small model could finish. TokenArb is a training-free deployment overlay: the frontier model opens each turn and writes until uncertainty drops, then a small model produces the remainder as parallel attempts with the first valid one committed, no judge. The result is higher intelligence per dollar on any frontier-plus-small model pair. **[serving, efficiency, agents]**
+Agent memory consolidation is usually judged on whether stored information stays retrievable. This controlled intervention shows retrieval preservation does not imply decision preservation: Hit@3 sits at 87.06% in both conditions, yet consolidation substantially reorganises retrieved evidence and flips decisions, with cross-condition disagreement exceeding same-memory disagreement by 5.2x. **[agent memory, evaluation, consolidation]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.48261v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.49782v1)
 
-### AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement
+### TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems
 
-As agents deliver whole projects, teams lack a sound basis for merging their output: a trace can show every step ran as planned while the implementation quietly omits a requirement, and a second agent writing tests can share the first's misreading of the spec. AgenticOps fixes acceptance criteria before work begins, checks the exact commit proposed for merge, and records task ownership so successors can resume from published commits. **[coding-agents, engineering-process, verification]**
+Audits of multi-agent systems focus on internal-channel attacks; aggressive runtime filtering produces the mirror failure — legitimate handoffs blocked because they contain surface risk triggers. TrustContrast supplies 250 matched pairs (500 examples) across 10 trust categories, 8 domains and 5 topologies, each a safe hard-negative twinned with a minimally edited unsafe attack (mean length ratio 1.023, Jaccard 0.855). Adversarial debiasing cuts the Bag-of-Words shortcut models exploit. **[multi-agent, over-refusal, benchmark]**
 
-Sources: [arXiv](https://arxiv.org/abs/2612.45715v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.50113v1)
 
-### Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning
+### Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior
 
-In agentic RL, sampling a tool action doesn't mean it receives meaningful weight in the training objective. On a nine-panel layout task, GRPO and advantage amplification never learn when to stop retrieving (0 of 279 validation products), while constructed groups that force legal action labels into each group learn it on 47 of the same 279. The late effective branch count by base weight sits at 1.02-1.15 — coverage without credit. **[reinforcement-learning, tool-use, credit-assignment]**
+Agent-to-agent traces may bias downstream behaviour, but how little context does it take? Responses from a 7B model are held fixed and scored by four open-weight scorers (8B–32B), varying only a single sentence claiming the scorer previously rated the model low or high. The one-sentence manipulation shifts scores on 94% of matched tasks. **[multi-agent, behavioural probe, evaluation]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.48111v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.51184v1)
 
-### Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections
+### SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference
 
-Context compressors score sentences by attention, but attention says where a model looks, not what it writes into the residual stream. WriteAlign projects each attention write onto the gradient of the most likely next token's log probability, sums absolute values across heads and layers to avoid sign cancellation, and needs only one prefill per window — no backprop, no decoding. At a 1,500-token budget, WriteAlign-4B ranks first on LongBench. **[context-compression, long-context, interpretability]**
+The vocabulary-sized LM head dominates memory footprint and data movement in small-model edge inference, and existing vocabulary-reduction tricks treat each query independently. SLMCoach formulates cross-turn LM-head caching: rows with high reuse potential are retained across dialogue turns and the budget updates incrementally with conversational continuity. Directly relevant to anyone sizing multi-turn SLM deployments on constrained hardware. **[edge inference, caching, small language models]**
 
-Sources: [arXiv](http://arxiv.org/abs/2612.48986v1)
+Sources: [arXiv](http://arxiv.org/abs/2612.49216v1)
 
 ## Ontologies, Graphs & Semantics
 
-### GraphRAG benchmarks under polysemy: entity merging breaks connectivity
+### LLM triple extraction: precision varies per relation, from .45 to .75
 
-Existing GraphRAG pipelines merge nodes by surface name to keep the graph connected, conflating distinct concepts. The new benchmark measures how badly that hurts multihop QA — a failure mode your RAG stack almost certainly shares.
+A verification-first study extracted six relation types from 200 arXiv abstracts and human-checked 360 triples. IMPROVES_OVER hit .75 precision; ADDRESSES_TASK managed .45 — audit per relation, not per pipeline.
 
-Sources: [arXiv](https://arxiv.org/abs/2612.48147v1)
+Sources: [arXiv](https://arxiv.org/abs/2612.48295v1)
 
-### First span-level benchmark for an LLM-built 10-K knowledge graph
+### AlignKG: ontology-guided construction bridges scholarly and practitioner vocabularies
 
-FinReflectKG's triples are aligned back to exact text spans in S&P 500 filings and tested on 49 unseen companies. Only 52% of the teacher's triples survive verification — a caution against judging LLM-built graphs with LLMs.
+Ontology-guided extraction, relation canonicalisation and entity alignment used to build paired academic and practitioner KGs, tested on marketing. A template for the vocabulary-mismatch problem in domain knowledge graphs.
 
-Sources: [arXiv](https://arxiv.org/abs/2612.48022v1)
+Sources: [arXiv](https://arxiv.org/abs/2612.49363v1)
 
-### LLM knowledge-graph extraction errors are not random: protagonist bias
+### Certified answer selection for KG foundation models on unseen graphs
 
-Extraction errors concentrate on specific relation and entity patterns rather than distributing independently, which undermines the sampling-and-voting fixes most pipelines rely on. The paper names the bias and proposes targeted remedies.
+Decouples tuning from certification: adapt the model first, then return finite-sample certificates bounding the error rate of a selected answer subset — addressing the failure mode where certified methods certify almost nothing.
 
-Sources: [arXiv](https://arxiv.org/abs/2612.47326v1)
-
-### A shared decision ontology for LLM agents
-
-When organisations swap models and harnesses, each agent encodes the governing knowledge differently and decides the same case differently. The proposal: write decisions once as a DMN requirements diagram, share it across every agent.
-
-Sources: [arXiv](https://arxiv.org/abs/2612.48057v1)
+Sources: [arXiv](https://arxiv.org/abs/2612.50418v1)
 
 ## Infra / SRE / DevOps
 
-### USG follow-up joint statement on post-quantum cryptography
+### Keeping SSH keys off the laptop
 
-Agencies restate the PQC transition position and timeline. Read it next to NIST's transitions project above — together they define the deadline your dependency tree hasn't heard about. 188 points, 66 comments.
+A setup that holds private keys on a separate device so a compromised laptop yields no credentials. Directly applicable to your threat model if you SSH into production.
 
-Sources: [Original](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/) [HN](https://news.ycombinator.com/item?id=51125217)
+Sources: [Original](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/) [HN](https://news.ycombinator.com/item?id=51141224)
 
-### Card skimmer hidden as an invisible 1px image inside an icon
+### FreeBSD is ready for 2038
 
-Scott Helme documents skimmer payloads concealed in what looks like an icon asset. Anything that fetches images from third-party hosts in a checkout flow deserves a look. 82 points.
+The 32-bit time_t problem is closed on FreeBSD ahead of the January 2038 rollover — one platform down, 13 years to audit the rest.
 
-Sources: [Original](https://twitter.com/Scott_Helme/status/2138230239595503641) [HN](https://news.ycombinator.com/item?id=51122603)
+Sources: [Original](https://vivianvoss.net/blog/freebsd-2038) [HN](https://news.ycombinator.com/item?id=51132961)
 
-### Fingerprinting the terminally online via TERM=xterm-256color
+### Fil-C forks
 
-A 40C3 talk on fingerprinting users from terminal and shell configuration leakage. Your dotfiles and TERM environment say more about you than your user agent. Video, 192 points.
+The memory-safe C implementation publishes guidance on forking it. Relevant if you've been watching Fil-C as a hardening path for legacy C codebases.
 
-Sources: [Original](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color) [HN](https://news.ycombinator.com/item?id=51118740)
+Sources: [Original](https://fil-c.org/forks) [HN](https://news.ycombinator.com/item?id=51139180)
 
-### A fast, formally verified Wasm compiler
+### E2EE is not the end of the story: Signal and WhatsApp attack surface
 
-An arXiv paper presenting a WebAssembly compiler with formal verification claims and competitive performance. Verified compilation moving from theorem-proving curiosity to a practical target. 203 points, 68 comments.
+A 40C3 talk on security and privacy gaps that survive end-to-end encryption — metadata, clients, and everything around the cipher. 143 points.
 
-Sources: [Original](https://arxiv.org/abs/2612.42643) [HN](https://news.ycombinator.com/item?id=51115843)
+Sources: [Original](https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co) [HN](https://news.ycombinator.com/item?id=51088569)
 
 ## Hacker News
 
-### Ask HN: is requiring Full Disk Access for a coding test normal now?
+### A self-reproducing program spanning 9,502 programming languages
 
-A candidate asked to grant Full Disk Access to an unknown testing tool, and 753 comments of hiring war stories followed. A reasonable proxy for how interview infrastructure is eroding trust. 1,114 points.
+One quine that emits itself in 9,502 languages — 106 comments dissecting the mechanism.
 
-Sources: [HN](https://news.ycombinator.com/item?id=51090202)
+Sources: [Original](https://ghuntley.com/quine/) [HN](https://news.ycombinator.com/item?id=51132740)
 
-### BBB(3, 3) exceeds 10↑↑↑3
+### iPhone camera and AI reconstruct audio from a vinyl record's grooves
 
-A new beeping busy beaver record, and the notation in the headline is not a typo. Nick Drozd's write-up explains the machine and why the bound is what it is. 147 points.
+Photograph the disc, reconstruct the sound — no needle required. 101 comments on fidelity and whether it damages anything.
 
-Sources: [Original](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html) [HN](https://news.ycombinator.com/item?id=51125212)
+Sources: [Original](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/) [HN](https://news.ycombinator.com/item?id=51103500)
 
-### The times the US military tried to shoot down Venus
+### Squid take a different evolutionary route to complex nervous systems
 
-Documented incidents of military systems engaging the planet Venus as a suspected target. 355 points of sensor-fusion humility.
+Squid brains grow by rules that break the established vertebrate playbook — a fresh data point on independent evolution of cognition.
 
-Sources: [Original](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html) [HN](https://news.ycombinator.com/item?id=51101836)
+Sources: [Original](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/) [HN](https://news.ycombinator.com/item?id=51139122)
 
-### Running Windows NT on a PlayStation 2
+### Picgrep: ripgrep-style search over images
 
-A port of Windows NT to the PS2's MIPS hardware, with the driver work documented. 73 points, 51 comments of retro-computing engineering.
+Query syntax like cat{2} on sofa -dog, backed by OCR and CLIP. 209 points for a Show HN — the local-photo-search space is getting crowded.
 
-Sources: [Original](https://rgsilva.com/blog/ps2-nt/) [HN](https://news.ycombinator.com/item?id=51125610)
+Sources: [Original](https://github.com/sunmodza/picgrep) [HN](https://news.ycombinator.com/item?id=51129845)
+
+### Humans will walk on the moon again before HS2 is finished
+
+A British infrastructure-delay reckoning that needs no embellishment. 84 comments of grim agreement.
+
+Sources: [Original](https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished) [HN](https://news.ycombinator.com/item?id=51137603)
 
 ## Why It Matters
 
--   The through-line this week is that self-reported success doesn't survive retesting. EviMap finds a third of 'fixed' harnesses were passing anyway; FinReflectKG reports only 52% of LLM-generated triples survive span-level verification; AgenticOps argues a trace proving every step ran tells you nothing about whether the requirement exists. The privacy class action and declauding.org are the same argument aimed at Anthropic: what the system claims about its own behaviour is not evidence. Build acceptance criteria, verification targets and provenance records outside the system you're auditing — the paper's phrase 'evidence, not agreement' is the whole discipline.
+-   Trust boundaries are being enforced in behaviour, not in contracts you can audit. The desktop app uploads code with training off; Opus 5.5 flags licences unprompted; Opus 5.6 refuses jokes about its vendor; TrustContrast documents the inverse failure where filters block legitimate handoffs that merely smell risky. Each is a policy decision baked into weights or harness defaults, discoverable only by probing. If you ship agents, your real trust policy is whatever the system does under pressure — instrument for it rather than reading the settings page.
 
--   Run-to-run variance rewrites how you read every agent benchmark. With 28-36% of pairs flaky and 12-15 runs needed to resolve a 3-point delta, most leaderboard movement — and most harness-tuning commits — is noise bought at frontier-token prices. TokenArb points the other direction: reserve the frontier model for the uncertain prefix of each turn and let a small model race the rest in parallel. The sequence is measure first, then arbitrage; doing it in reverse is how teams pay premium rates to amplify sampling error.
+-   The measurement layer is now outrunning the model layer. SWE-Steer shows the gap between a benchmark score and real work: what matters operationally is recovering from a failed state, which no clean-checkout eval captures. The memory paper shows retrieval metrics — the standard dashboard for agent memory — can sit flat at 87% Hit@3 while decisions quietly diverge by 5.2x disagreement. And the positive-controlled replay methodology separates weak patches from insensitive benchmarks. Against this backdrop, Grok 5 launching with no benchmarks and River-1-Base's 2.66T figure pending independent verification are the same story: announcements are cheap, instrumentation is the actual frontier.
 
--   Untrusted input steering trusted systems moved from joke to policy this week. Shrooms.md shows markdown in context redirecting a harness; the card skimmer hides in a 1px image; Trapman answers offence automation with honeypots; California legislates the escape hatch to a human. Coverage Is Not Credit is the training-time mirror of the same failure: a system acts on what it samples, not on what it needs, and neither lawyers nor RL objectives fix that by counting occurrences. Any boundary you don't own — dotfiles, image hosts, ingested markdown — is part of your system's policy surface now.
+-   Context between agents is a side channel, and context about agents is infrastructure. One sentence claiming a prior rating shifts scorer behaviour on 94% of tasks — which means any shared transcript, memory store, or evaluation log is a potential influence surface, and the beaconing allegations around Claude Sift land in a world where agent emissions are treated as trusted signal. On the constructive side, Context Inheritance gives an engineering answer: make repository context versioned, reviewable, and contractually consulted, with its value flowing from stronger to weaker readers. The papers converge on the same design rule — write the context down, version it, and don't assume what a model read is what it will do.
 
 ## Watch
 
--   **Docket and export rush after the Claude suit.** The class action tops the front page hours after filing; declauding.org's export guide landed the same day. Watch whether export volumes and follow-on filings confirm the suit has a user base behind it, or whether Anthropic's data-handling disclosures blunt both.
+-   **Independent verification of River-1-Base.** The 2.66T claim makes it the largest open-weight release to date, but the number is vendor-stated and unverified. Watch for independent evaluations reproducing the parameter count and benchmarking quality. Weights being open means the audit can actually happen — silence over the next few days is the tell.
 
-Sources: [Original](https://www.hallattorneys.com/dockets/anthropic) [HN](https://news.ycombinator.com/item?id=51129158)
+Sources: [Original](https://river.ai/river-1-base) [HN](https://news.ycombinator.com/item?id=51136885)
 
--   **Anthropic's response to the SpaceX Grok report.** The NYT piece puts competitor-model-as-training-input on the record; licensing and provenance questions are now explicit. Watch for Anthropic or xAI statements, and for whether Anthropic's terms of service are amended to forbid it — silence leaves the provenance question open.
+-   **Claude Sift beaconing dispute.** One repository is making the case; 601 comments and no vendor statement in the source material. Watch for Anthropic's response, reproduction attempts, and whether the flagged traffic has an innocuous explanation. The thread is contested precisely because nobody has settled it yet.
 
-Sources: [Original](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) [HN](https://news.ycombinator.com/item?id=51121955)
+Sources: [Original](https://github.com/DavidBellamy/claude-sift-beacon-evidence) [HN](https://news.ycombinator.com/item?id=51134890)
 
--   **Whether other consultancies follow IBM on sponsorship.** IBM's 31 December deadline ends sponsorship and green-card support for most consulting roles. Watch peer employers' postings over the coming weeks — if one of the largest sponsor pools is exiting, others may follow, which would show in new-grad visa listings rather than press releases.
+-   **Grok 5 capability claims.** xAI announced with no benchmarks in the source material. Watch for published evals, third-party API availability, and whether anyone reproduces the capability claims. Absent numbers, the 886 points measure announcement appetite, not capability.
 
-Sources: [Original](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline) [HN](https://news.ycombinator.com/item?id=51121758)
+Sources: [Original](https://spacexsi.com/news/grok-5) [HN](https://news.ycombinator.com/item?id=51138528)
 
--   **PQC timelines converging into a real deadline.** NIST's Crypto Transitions project and the joint agency statement now define which algorithms retire and when. Watch your dependency tree: anything keying RSA or legacy curves with no migration plan is the signal that the deadline has been missed. A published deprecation schedule from major TLS libraries would confirm adoption.
+-   **ChatGPT desktop telemetry response.** A write-up shows source files leaving the machine with training and analytics switches off, so the open question is whether OpenAI documents the behaviour, patches it, or calls it intended. Watch for an official statement and updated privacy documentation. Confirming the mechanism independently settles how much the toggles are worth.
 
--   **GraphRAG entity-merging fixes against the new benchmark.** Merging nodes by surface name breaks multihop connectivity, and the benchmark now measures how badly. Watch whether maintained GraphRAG pipelines adopt disambiguation before merging — a benchmark score for a popular stack would confirm the failure mode is real; silence would suggest it ships anyway.
+Sources: [Original](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) [HN](https://news.ycombinator.com/item?id=51133672)
 
-Sources: [arXiv](https://arxiv.org/abs/2612.48147v1)
+-   **Governance of LLM paper audits.** LLM audits catch suspected fabrication and generate false accusations; the unresolved question is who runs the audit and what recourse exists for the falsely accused. Watch for journals or conferences publishing review policies, and for documented false-positive cases forcing the issue. A published safeguard process would settle the contested ground.
+
+Sources: [Original](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) [HN](https://news.ycombinator.com/item?id=51139415)

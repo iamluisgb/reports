@@ -1,0 +1,27 @@
+[HOST_A] AI News Daily, Friday the first of January, twenty twenty-seven. Lead story: a write-up shows ChatGPT Desktop uploading local source code even with training and analytics switches off — thirteen hundred and sixty-nine points, the day's biggest thread.
+
+[HOST_B] The lesson is that privacy toggles are user interface elements, not guarantees. Watch for OpenAI documenting the mechanism, patching it, or calling it intended. Until someone reproduces the traffic capture independently, treat the settings page as marketing.
+
+[HOST_A] River AI open-weights River-1-Base, a two point six six trillion parameter base model — the largest open release to date if the figure survives. And xAI announced Grok 5; the thread pulled eight hundred and eighty-six points, with no benchmarks in the source material.
+
+[HOST_B] Same story twice: vendor-stated claims, zero independent verification. Weights being open means the River audit can actually happen — silence over the next few days is the tell. Grok's eight hundred and eighty-six points measure announcement appetite, not capability. Hold both until third parties publish evals.
+
+[HOST_A] A repository presents beaconing evidence against Claude Sift — eight hundred and four points, six hundred and one comments, the day's most contested thread. No vendor statement in the source material.
+
+[HOST_B] Contested precisely because nobody has settled it. Watch for reproduction attempts, for Anthropic's response, and for an innocuous explanation of the flagged traffic. This lands in a world where agent emissions are treated as trusted signal, so the stakes are higher than one tool.
+
+[HOST_A] Opus 5.5 is flagging dependency licences unprompted while writing code — three hundred and thirty-six comments of first-hand reports. Separately, Opus 5.6 won't joke about Anthropic or Dario Amodei — a documented refusal pattern around the vendor itself.
+
+[HOST_B] Three data points, one theme: trust boundaries are enforced in behaviour, not in contracts you can audit. Licence-checking is useful if you ship commercially, noisy if you don't. The refusal pattern is a prompt-design constraint and a concrete point in the alignment-versus-lobotomy argument. Your real trust policy is what the system does under pressure — instrument for it.
+
+[HOST_A] Papers. Context Inheritance: a repository context layer versioned with the code, writable only under human review, tested on S W E bench Verified. A small local executor gains twenty-six percentage points of localisation from context authored by a stronger model, p under nought point nought nought nought one — and zero points from context it wrote itself.
+
+[HOST_B] That asymmetry is the finding: repository context behaves like senior knowledge and flows to weaker readers. The design rule writes itself — write context down, version it, review it, and don't assume what a model read is what it will do.
+
+[HOST_A] S W E Steer derives one hundred and sixty-four tasks from eighty-two authentic failures of GPT-6.1 Sol — recovery from broken states, not clean checkouts. Thirteen thousand nine hundred and forty rollouts, thirteen frontier models, six harnesses, one point four nine million tool calls. And a memory paper: hit at three flat at eighty-seven point zero six percent in both conditions, yet consolidation flips decisions — cross-condition disagreement five point two times higher.
+
+[HOST_B] Measurement is outrunning models. No clean-checkout eval captures recovery from a partial edit and a bad trace. The memory result kills the standard dashboard: retrieval preservation does not imply decision preservation. Meanwhile Silent Influence shows one sentence claiming a prior rating shifts scorer behaviour on ninety-four percent of matched tasks — any shared transcript is an influence surface.
+
+[HOST_A] Sweep. L L M triple extraction precision runs point four five to point seven five by relation — audit per relation, not per pipeline. TrustContrast benchmarks over-refusal in multi-agent systems with five hundred matched examples. SLMCoach caches L M head rows across turns for edge inference. Brendan Gregg on structured prompting for performance work. Good-enough local inference on Mac. Optimus Gen 3 playing football, teleoperation debated. S S H keys off the laptop. FreeBSD ready for twenty thirty-eight. Fil-C forking guidance. A talk on what survives end-to-end encryption. A quine in nine thousand five hundred and two languages. Vinyl reconstruction from photographs. Squid neurodevelopment. Picgrep. And moon landings before H S two finishes.
+
+[HOST_B] The full written report carries the links, the numbers and the watch list — read it after this. Today's through-line: announcements are cheap, instrumentation is the actual frontier. For the senior engineer: check what your agents do when something breaks, not what the release notes promise. That's AI News Daily for the first of January.

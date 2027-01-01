@@ -1,230 +1,208 @@
 {
   "$description": "Newest AI News Daily briefing. Fixed URL; full markdown text at https://luisgonzalezbernal.com/reports/latest.md. One day: https://luisgonzalezbernal.com/reports/reports/ai-news-YYYY-MM-DD.md",
-  "date": "2026-12-31",
-  "title": "AI News Daily — 2026-12-31",
-  "summary": "Anthropic faces a Claude Desktop privacy class action · SpaceX reportedly trained Grok on Anthropic models · NIST publishes the cryptographic transition playbook · California writes the right to a human into law",
+  "date": "2027-01-01",
+  "title": "AI News Daily — 2027-01-01",
+  "summary": "ChatGPT Desktop uploads local code with training opt-outs on · River AI open-weights a 2.66T-parameter model · Opus 5.5 starts aggressively checking licences · Grok 5 lands",
   "tags": [
     "models",
-    "agents",
-    "research"
+    "research",
+    "memory"
   ],
-  "reading_time_minutes": 11,
+  "reading_time_minutes": 10,
   "urls": {
-    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-31.html",
-    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-31.md",
+    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.html",
+    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.md",
     "latest_markdown": "https://luisgonzalezbernal.com/reports/latest.md",
-    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2026-12-31.mp3"
+    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2027-01-01.mp3"
   },
   "headlines": [
     {
       "rank": 1,
-      "title": "Anthropic hit with class action over Claude Desktop privacy",
+      "title": "ChatGPT Desktop uploads local code even with training and analytics off",
       "kind": "headline",
-      "description": "A privacy class action complaint over Claude Desktop's data handling is now on the public docket. It tops the front page hours after filing, and it shares a thread with the data-export rush below.",
+      "description": "A write-up shows the desktop app transmitting local source regardless of privacy switches — 1,369 points, the day's biggest story. Treat the toggles as UI, not guarantees.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://www.hallattorneys.com/dockets/anthropic"
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51129158"
+          "url": "https://news.ycombinator.com/item?id=51133672"
         }
       ],
-      "source": "https://www.hallattorneys.com/dockets/anthropic",
-      "hn": "https://news.ycombinator.com/item?id=51129158"
+      "source": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "hn": "https://news.ycombinator.com/item?id=51133672"
     },
     {
       "rank": 2,
-      "title": "NIST lays out the cryptographic algorithm transitions",
+      "title": "River-1-Base: 2.66T parameters, open weights",
       "kind": "headline",
-      "description": "NIST's Crypto Transitions project is the reference for which algorithms get retired, which replace them, and on what timeline. If you own anything that keys RSA or legacy curves, this is the migration planning document. 478 points, 315 comments.",
+      "description": "River AI releases a 2.66T-parameter open-weight base model — the largest open release to date if the number holds up in independent evaluation.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://csrc.nist.gov/projects/crypto-transitions"
+          "url": "https://river.ai/river-1-base"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51125724"
+          "url": "https://news.ycombinator.com/item?id=51136885"
         }
       ],
-      "source": "https://csrc.nist.gov/projects/crypto-transitions",
-      "hn": "https://news.ycombinator.com/item?id=51125724"
+      "source": "https://river.ai/river-1-base",
+      "hn": "https://news.ycombinator.com/item?id=51136885"
     },
     {
       "rank": 3,
-      "title": "SpaceX used Anthropic AI to train Grok",
+      "title": "Beacon evidence published against Claude Sift",
       "kind": "headline",
-      "description": "The New York Times reports SpaceX used Anthropic models in training xAI's Grok. Competitor output as a training input raises licensing and provenance questions the piece puts on the record. 499 points, 408 comments.",
+      "description": "A repository presents evidence of beaconing behaviour in Claude Sift; 804 points and 601 comments make it the day's most contested thread. Worth reading before pointing anything at the tool.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51121955"
+          "url": "https://news.ycombinator.com/item?id=51134890"
         }
       ],
-      "source": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "hn": "https://news.ycombinator.com/item?id=51121955"
+      "source": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "hn": "https://news.ycombinator.com/item?id=51134890"
     },
     {
       "rank": 4,
-      "title": "Anthropic swaps the Umber Finch flag for 'Glistening Summit'",
+      "title": "Opus 5.5 is aggressively checking licences",
       "kind": "headline",
-      "description": "A Reddit thread documents a new client-side identifier in Anthropic's software replacing the one users had dubbed Umber Finch. 389 points and 98 comments on whether the change is any better than what it replaced.",
+      "description": "Multiple developers report the model flagging dependency licences unprompted while writing code — 336 comments of first-hand reports. Useful behaviour if you ship commercially; noisy if you don't.",
       "sources": [
         {
-          "label": "Original",
-          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
-        },
-        {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51127182"
+          "url": "https://news.ycombinator.com/item?id=51139671"
         }
       ],
-      "source": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "hn": "https://news.ycombinator.com/item?id=51127182"
+      "hn": "https://news.ycombinator.com/item?id=51139671",
+      "source": "https://news.ycombinator.com/item?id=51139671"
     },
     {
       "rank": 5,
-      "title": "IBM ends US visa sponsorship for most consulting roles",
+      "title": "Grok 5 announced",
       "kind": "headline",
-      "description": "Sponsorship and green-card support stop for most consulting-division positions at a 31 December deadline. A material shift in one of the largest employer pools for immigrant engineers. 311 points, 253 comments.",
+      "description": "xAI ships Grok 5; the announcement thread pulled 886 points. Benchmarks absent from the source material — treat capability claims as unverified.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
+          "url": "https://spacexsi.com/news/grok-5"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51121758"
+          "url": "https://news.ycombinator.com/item?id=51138528"
         }
       ],
-      "source": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "hn": "https://news.ycombinator.com/item?id=51121758"
-    },
-    {
-      "rank": 6,
-      "title": "Ladybird ships a Windows alpha",
-      "kind": "headline",
-      "description": "The independent browser reaches Windows for the first time. One engine, no Chromium ancestry, now testing on the desktop OS that matters commercially. 1,058 points, 489 comments.",
-      "sources": [
-        {
-          "label": "Original",
-          "url": "https://ladybird.org/posts/windows-alpha/"
-        },
-        {
-          "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51120999"
-        }
-      ],
-      "source": "https://ladybird.org/posts/windows-alpha/",
-      "hn": "https://news.ycombinator.com/item?id=51120999"
+      "source": "https://spacexsi.com/news/grok-5",
+      "hn": "https://news.ycombinator.com/item?id=51138528"
     },
     {
       "rank": 1,
-      "title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
+      "title": "Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents",
       "kind": "paper",
-      "description": "Leaderboards score coding agents on single runs, but the same agent on the same task flips between pass and fail. Across 48 configurations and two leaderboards, 28-36% of (agent, task) pairs are flaky, pass@5 beats pass@1 by 13-18 points, and separating two harness variants by 3 points takes 12-15 runs each. No restart schedule beats letting runs finish at equal budget; only visible failures like timeouts are worth retrying. [coding-agents, evaluation, variance]",
+      "description": "Coding agents keep rediscovering project constraints the repository never records. The authors propose a Repository Context Layer — agent-facing context versioned with the code and writable only under human review — and test it in a pre-registered SWE-bench Verified experiment. A small local executor gains +26 pp localization from context authored by a stronger model (p < 0.0001) but +0.0 pp from context it wrote itself: repository context behaves like senior knowledge and flows to weaker readers. [coding agents, repository context, swebench]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.47484v1"
+          "url": "http://arxiv.org/abs/2612.49326v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.47484v1"
+      "source": "http://arxiv.org/abs/2612.49326v1"
     },
     {
       "rank": 2,
-      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
       "kind": "paper",
-      "description": "Self-improving agent harnesses treat any task success after an edit as evidence the edit worked. Retesting 63 apparent fixes on OfficeQA shows 23 had zero prior successes, yet the untouched harnesses still averaged 31.9% pass rate across six fresh trials — most 'fixes' were noise. EviMap, a shared memory over task histories that scores overall gains separately from individual edits, adds 6.3 points on OfficeQA and 8.6 on BrowseComp-Plus over the Meta-Harness baseline. [agents, harnesses, self-improvement]",
+      "description": "Benchmarks almost always start agents from a clean checkout, so recovery from a failed attempt — partial edits, broken builds, a trace built on bad assumptions — goes unmeasured. SWE-Steer derives 164 tasks from 82 authentic solving failures of GPT-6.1 Sol across four long-horizon benchmarks, pairing unguided against feedback-guided correction on the same deviated state. 13,940 rollouts across 13 frontier models and six harnesses, with 1.49M tool calls profiled. [benchmark, coding agents, error recovery]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.48915v1"
+          "url": "https://arxiv.org/abs/2612.50907v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.48915v1"
+      "source": "https://arxiv.org/abs/2612.50907v1"
     },
     {
       "rank": 3,
-      "title": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
+      "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
       "kind": "paper",
-      "description": "Multi-turn agents bill every reply at frontier-model rates, even the turns a small model could finish. TokenArb is a training-free deployment overlay: the frontier model opens each turn and writes until uncertainty drops, then a small model produces the remainder as parallel attempts with the first valid one committed, no judge. The result is higher intelligence per dollar on any frontier-plus-small model pair. [serving, efficiency, agents]",
+      "description": "Agent memory consolidation is usually judged on whether stored information stays retrievable. This controlled intervention shows retrieval preservation does not imply decision preservation: Hit@3 sits at 87.06% in both conditions, yet consolidation substantially reorganises retrieved evidence and flips decisions, with cross-condition disagreement exceeding same-memory disagreement by 5.2x. [agent memory, evaluation, consolidation]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.48261v1"
+          "url": "http://arxiv.org/abs/2612.49782v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.48261v1"
+      "source": "http://arxiv.org/abs/2612.49782v1"
     },
     {
       "rank": 4,
-      "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+      "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
       "kind": "paper",
-      "description": "As agents deliver whole projects, teams lack a sound basis for merging their output: a trace can show every step ran as planned while the implementation quietly omits a requirement, and a second agent writing tests can share the first's misreading of the spec. AgenticOps fixes acceptance criteria before work begins, checks the exact commit proposed for merge, and records task ownership so successors can resume from published commits. [coding-agents, engineering-process, verification]",
+      "description": "Audits of multi-agent systems focus on internal-channel attacks; aggressive runtime filtering produces the mirror failure — legitimate handoffs blocked because they contain surface risk triggers. TrustContrast supplies 250 matched pairs (500 examples) across 10 trust categories, 8 domains and 5 topologies, each a safe hard-negative twinned with a minimally edited unsafe attack (mean length ratio 1.023, Jaccard 0.855). Adversarial debiasing cuts the Bag-of-Words shortcut models exploit. [multi-agent, over-refusal, benchmark]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "https://arxiv.org/abs/2612.45715v1"
+          "url": "http://arxiv.org/abs/2612.50113v1"
         }
       ],
-      "source": "https://arxiv.org/abs/2612.45715v1"
+      "source": "http://arxiv.org/abs/2612.50113v1"
     },
     {
       "rank": 5,
-      "title": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
       "kind": "paper",
-      "description": "In agentic RL, sampling a tool action doesn't mean it receives meaningful weight in the training objective. On a nine-panel layout task, GRPO and advantage amplification never learn when to stop retrieving (0 of 279 validation products), while constructed groups that force legal action labels into each group learn it on 47 of the same 279. The late effective branch count by base weight sits at 1.02-1.15 — coverage without credit. [reinforcement-learning, tool-use, credit-assignment]",
+      "description": "Agent-to-agent traces may bias downstream behaviour, but how little context does it take? Responses from a 7B model are held fixed and scored by four open-weight scorers (8B–32B), varying only a single sentence claiming the scorer previously rated the model low or high. The one-sentence manipulation shifts scores on 94% of matched tasks. [multi-agent, behavioural probe, evaluation]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.48111v1"
+          "url": "http://arxiv.org/abs/2612.51184v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.48111v1"
+      "source": "http://arxiv.org/abs/2612.51184v1"
     },
     {
       "rank": 6,
-      "title": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
       "kind": "paper",
-      "description": "Context compressors score sentences by attention, but attention says where a model looks, not what it writes into the residual stream. WriteAlign projects each attention write onto the gradient of the most likely next token's log probability, sums absolute values across heads and layers to avoid sign cancellation, and needs only one prefill per window — no backprop, no decoding. At a 1,500-token budget, WriteAlign-4B ranks first on LongBench. [context-compression, long-context, interpretability]",
+      "description": "The vocabulary-sized LM head dominates memory footprint and data movement in small-model edge inference, and existing vocabulary-reduction tricks treat each query independently. SLMCoach formulates cross-turn LM-head caching: rows with high reuse potential are retained across dialogue turns and the budget updates incrementally with conversational continuity. Directly relevant to anyone sizing multi-turn SLM deployments on constrained hardware. [edge inference, caching, small language models]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.48986v1"
+          "url": "http://arxiv.org/abs/2612.49216v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.48986v1"
+      "source": "http://arxiv.org/abs/2612.49216v1"
     },
     {
       "rank": 1,
-      "title": "The through-line this week is that self-reported success doesn't survive retesting.",
+      "title": "Trust boundaries are being enforced in behaviour, not in contracts you can audit.",
       "kind": "opinion",
-      "description": "The through-line this week is that self-reported success doesn't survive retesting. EviMap finds a third of 'fixed' harnesses were passing anyway; FinReflectKG reports only 52% of LLM-generated triples survive span-level verification; AgenticOps argues a trace proving every step ran tells you nothing about whether the requirement exists. The privacy class action and declauding.org are the same argument aimed at Anthropic: what the system claims about its own behaviour is not evidence. Build acceptance criteria, verification targets and provenance records outside the system you're auditing — the paper's phrase 'evidence, not agreement' is the whole discipline.",
+      "description": "Trust boundaries are being enforced in behaviour, not in contracts you can audit. The desktop app uploads code with training off; Opus 5.5 flags licences unprompted; Opus 5.6 refuses jokes about its vendor; TrustContrast documents the inverse failure where filters block legitimate handoffs that merely smell risky. Each is a policy decision baked into weights or harness defaults, discoverable only by probing. If you ship agents, your real trust policy is whatever the system does under pressure — instrument for it rather than reading the settings page.",
       "sources": []
     },
     {
       "rank": 2,
-      "title": "Run-to-run variance rewrites how you read every agent benchmark.",
+      "title": "The measurement layer is now outrunning the model layer.",
       "kind": "opinion",
-      "description": "Run-to-run variance rewrites how you read every agent benchmark. With 28-36% of pairs flaky and 12-15 runs needed to resolve a 3-point delta, most leaderboard movement — and most harness-tuning commits — is noise bought at frontier-token prices. TokenArb points the other direction: reserve the frontier model for the uncertain prefix of each turn and let a small model race the rest in parallel. The sequence is measure first, then arbitrage; doing it in reverse is how teams pay premium rates to amplify sampling error.",
+      "description": "The measurement layer is now outrunning the model layer. SWE-Steer shows the gap between a benchmark score and real work: what matters operationally is recovering from a failed state, which no clean-checkout eval captures. The memory paper shows retrieval metrics — the standard dashboard for agent memory — can sit flat at 87% Hit@3 while decisions quietly diverge by 5.2x disagreement. And the positive-controlled replay methodology separates weak patches from insensitive benchmarks. Against this backdrop, Grok 5 launching with no benchmarks and River-1-Base's 2.66T figure pending independent verification are the same story: announcements are cheap, instrumentation is the actual frontier.",
       "sources": []
     },
     {
       "rank": 3,
-      "title": "Untrusted input steering trusted systems moved from joke to policy this week.",
+      "title": "Context between agents is a side channel, and context about agents is infrastructure.",
       "kind": "opinion",
-      "description": "Untrusted input steering trusted systems moved from joke to policy this week. Shrooms.md shows markdown in context redirecting a harness; the card skimmer hides in a 1px image; Trapman answers offence automation with honeypots; California legislates the escape hatch to a human. Coverage Is Not Credit is the training-time mirror of the same failure: a system acts on what it samples, not on what it needs, and neither lawyers nor RL objectives fix that by counting occurrences. Any boundary you don't own — dotfiles, image hosts, ingested markdown — is part of your system's policy surface now.",
+      "description": "Context between agents is a side channel, and context about agents is infrastructure. One sentence claiming a prior rating shifts scorer behaviour on 94% of tasks — which means any shared transcript, memory store, or evaluation log is a potential influence surface, and the beaconing allegations around Claude Sift land in a world where agent emissions are treated as trusted signal. On the constructive side, Context Inheritance gives an engineering answer: make repository context versioned, reviewable, and contractually consulted, with its value flowing from stronger to weaker readers. The papers converge on the same design rule — write the context down, version it, and don't assume what a model read is what it will do.",
       "sources": []
     }
   ],
-  "previous": "2026-12-30",
+  "previous": "2026-12-31",
   "index": {
     "all_reports": "https://luisgonzalezbernal.com/reports/sitemap.md",
     "manifest": "https://luisgonzalezbernal.com/reports/reports.json",

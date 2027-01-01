@@ -9,7 +9,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ## Latest briefing
 
-- [Anthropic faces a Claude Desktop privacy class action](https://luisgonzalezbernal.com/reports/reports/ai-news-2026-12-31.md) — 2026-12-31 · 11 min
+- [ChatGPT Desktop uploads local code with training opt-outs on](https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.md) — 2027-01-01 · 10 min
 
 ## Special reports
 
@@ -49,6 +49,10 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 - [Enterprise AI Agent Security — Deep Research Report](https://luisgonzalezbernal.com/reports/reports/enterprise-ai-agent-security-2026-06-02.md) — 2026-06-02 · 13 min
 
 ## Daily briefings
+
+### January 2027
+
+- [ChatGPT Desktop uploads local code with training opt-outs on](https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.md) — 2027-01-01 · 10 min
 
 ### December 2026
 
