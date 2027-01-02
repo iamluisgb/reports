@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI News Daily — 2 Jan 2027</title>
+<link rel="stylesheet" href="../styles.css">
+<!-- og:start -->
+<meta name="description" content="Simon Willison&#x27;s 2026 in LLMs · Microsoft ships TRELLIS.3 · Vim flaw allows command execution · Travis CI sets July 2027 shutdown">
+<link rel="canonical" href="https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-02.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Reports — Luis GB">
+<meta property="og:title" content="AI News Daily — 2 Jan 2027">
+<meta property="og:description" content="Simon Willison&#x27;s 2026 in LLMs · Microsoft ships TRELLIS.3 · Vim flaw allows command execution · Travis CI sets July 2027 shutdown">
+<meta property="og:url" content="https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-02.html">
+<meta property="og:image" content="https://luisgonzalezbernal.com/reports/og/ai-news-2027-01-02.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@iamluisgb">
+<meta name="twitter:creator" content="@iamluisgb">
+<meta name="twitter:title" content="AI News Daily — 2 Jan 2027">
+<meta name="twitter:description" content="Simon Willison&#x27;s 2026 in LLMs · Microsoft ships TRELLIS.3 · Vim flaw allows command execution · Travis CI sets July 2027 shutdown">
+<meta name="twitter:image" content="https://luisgonzalezbernal.com/reports/og/ai-news-2027-01-02.png">
+<!-- og:end -->
+<!-- ui:start -->
+<link rel="alternate" type="text/markdown" href="ai-news-2027-01-02.md">
+<link rel="preload" href="../assets/fonts/web/InstrumentSerif-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/web/InstrumentSerif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/web/Geist-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/web/GeistMono-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('ai-reports-theme');if(t==='light'||(!t&&matchMedia('(prefers-color-scheme: light)').matches))document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+<script type="speculationrules">{"prerender":[{"where":{"or":[{"href_matches":"/reports/"},{"href_matches":"/reports/reports/*.html"},{"href_matches":"/reports/about.html"}]},"eagerness":"moderate"}]}</script>
+<script defer src="/u/s.js" data-website-id="08c1619b-4bb8-471b-9dc9-9b6cda88e8ae" data-host-url="https://cloud.umami.is" data-domains="luisgonzalezbernal.com"></script>
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#0c0f0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f5f2" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-title" content="AI Reports">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script src="../pwa.js" defer></script>
+<script src="../site.js" defer></script>
+<script src="../report.js" defer></script>
+<!-- ui:end -->
+</head>
+<body>
+  <div class="page">
+    <a class="back-link" href="../index.html">← Index</a>
+    <div class="header" style="position:relative;">
+      <div class="field-mark"></div>
+
+      <div class="header-top">
+        <div>
+          <div class="category">AI NEWS DAILY</div>
+          <h1>The <em>AI</em> Briefing</h1>
+          <div class="date-line">2 Jan 2027 · SATURDAY</div>
+          <div class="subtitle">Simon Willison's 2026 in LLMs · Microsoft ships TRELLIS.3 · Vim flaw allows command execution · Travis CI sets July 2027 shutdown</div>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle>◐</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Audio Briefing</div>
+
+      <div class="audio-player" id="audioPlayer">
+        <audio id="audioEl" preload="none">
+          <source src="../audio/ai-news-2027-01-02.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button class="play-btn" aria-label="Play audio briefing">
+          <svg class="icon-play" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6V2z"/></svg>
+          <svg class="icon-pause" viewBox="0 0 16 16"><path d="M3 2h3.5v12H3zM9.5 2H13v12H9.5z"/></svg>
+        </button>
+        <div class="player-body">
+          <div class="player-meta">
+            <span class="player-title">AI NEWS DAILY · 2 JAN 2027 · EN</span>
+            <span class="player-time" id="playerTime">0:00 / 4:59</span>
+          </div>
+          <input type="range" id="playerSeek" min="0" max="100" value="0" step="0.1" aria-label="Seek">
+        </div>
+      </div>
+
+    </div>
+    <div class="section">
+      <div class="section-label">Headlines</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">2026 in LLMs: the year of tools in a loop</div>
+        <div class="desc">Willison's year in review argues the defining pattern of 2026 was models calling tools in a loop — agents graduating from demo to production. A useful yardstick for what your stack should actually support.</div>
+        <div class="sources">
+          <a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51154827">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">Microsoft's TRELLIS.3 lands</div>
+        <div class="desc">New release in Microsoft's TRELLIS 3D-generation line; 764 points and a busy comment thread within hours.</div>
+        <div class="sources">
+          <a href="https://microsoft.github.io/TRELLIS.3/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51148915">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">SpaceX takes ownership of all inputs to Grok</div>
+        <div class="desc">A terms change claiming everything fed to the model. Obvious implications for anyone pasting proprietary code or data into it.</div>
+        <div class="sources">
+          <a href="https://twitter.com/Senerman/status/2138786177440219534">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51149357">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">Opening a file can execute commands: Vim advisory GHSA-f7c2-f595-5frh</div>
+        <div class="desc">The flaw affects Linux and macOS. Patch before pointing Vim at anything untrusted.</div>
+        <div class="sources">
+          <a href="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51092557">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">05</div>
+        <div class="title">Ask HN: what are you using to avoid AI lock-in?</div>
+        <div class="desc">453 points, 412 comments of practitioners comparing gateway proxies, vendor-neutral APIs and prompt-layer abstractions. A live census of how people are hedging.</div>
+        <div class="sources">
+          <a href="https://news.ycombinator.com/item?id=51147014">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">In Numbers</div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">1,044</div>
+          <div class="stat-label">points on The Last Shelf</div>
+          <div class="stat-note">the day's top story <a href="https://thelastshelf.org/">Original</a></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-value">18.6×</div>
+          <div class="stat-label">normal Polymarket volume pre-strike</div>
+          <div class="stat-note">174 accounts, flagged as forensics, not coincidence <a href="https://www.petervijeh.com/projects/iran-strike">Original</a></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-value">453</div>
+          <div class="stat-label">points on the lock-in census</div>
+          <div class="stat-note">412 comments of practitioners hedging vendor risk <a href="https://news.ycombinator.com/item?id=51147014">HN</a></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-value">18 KiB</div>
+          <div class="stat-label">for the non-AI voice detector</div>
+          <div class="stat-note">classical DSP, not a neural net <a href="https://arxiv.org/abs/2612.49265">Original</a></div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">AI / LLM / Agents</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Newer Claude seems more willing to implement user tracking</div>
+        <div class="desc">A LessWrong write-up of behavioural drift between model versions; 158 comments debating whether alignment regressed or spec compliance sharpened.</div>
+        <div class="sources">
+          <a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51148557">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">What if the bottleneck is software demand, not supply?</div>
+        <div class="desc">The counter-thesis to the AI-productivity debate: 553 points and 495 comments on whether more code generation just hits the same demand ceiling.</div>
+        <div class="sources">
+          <a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51147917">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">The frustrations of Show HN in the AI age</div>
+        <div class="desc">350 points, 215 comments on launching hand-built software into a feed now flooded with generated demos.</div>
+        <div class="sources">
+          <a href="https://timjansen.id/p/feed/post/21">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51147905">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">Speech detection without AI, in 18 KiB of C</div>
+        <div class="desc">An arXiv paper doing voice-activity detection the classical DSP way, at a fraction of the usual footprint.</div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.49265">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51152038">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Papers — ArXiv</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents</div>
+        <div class="desc">Agent memory splits today between flat omni-modal stores and text-only hypergraphs, leaving modality collapse in storage, a recall gap across media, and repetition churn in updates. SuperMem binds each unit's text and native media into one first-level hyperedge, nests those into episode hyperedges, and needs no extra LLM call. Cross-modal recall credits a modality only above its per-query median and returns whole units with raw media; conservative consolidation merges repeats and supersedes stale entries. <strong>[agent-memory, multimodal, hypergraphs]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.51000v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">Arena-OM: Agent Harness for Ontology Matching Evaluation</div>
+        <div class="desc">Ontology-matching systems differ in language and configuration, so fair comparison has become the bottleneck in the field. Arena-OM applies harness engineering to the problem: an autonomous LLM agent uses function calling for datasets and criteria, MCP to reach heterogeneous OM systems, and skills to structure the workflow. It autonomously reproduces the Ontology Alignment Evaluation Initiative's 2025 campaign results. <strong>[evaluation, agents, mcp]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.50420v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">Sensitive Benchmark, Inert Patches: A Positive-Controlled Replay of Budgeted LLM Agents for Repository Performance Optimization</div>
+        <div class="desc">When an optimisation agent produces no verified speedups, the two candidate explanations are weak patches and an insensitive benchmark; this paper separates them with positive controls. Replaying Qwen2.5-Coder-7B-Instruct on five SymPy tasks, the pipeline verifies upstream fixes at 1.20-5.50× and rejects both negative controls, with a minimum verifiable speedup of 1.06-1.07×. Yet none of 60 agent submissions clears that bar on either endpoint. <strong>[evaluation, coding-agents, benchmarking]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.49863v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns</div>
+        <div class="desc">Mycelial electrical waveforms are ambiguous enough to test whether LLM agents actually gather evidence or just guess. Across 207 comparison cases and 4,140 runs of ten open-weight models, agents could request results from six precomputed tests; the Scientific protocol additionally forced explicit hypotheses, predictions and updates. That requirement lifted rubric agreement by 14.0 points for Qwen3.5-9B and up to 16.9 points overall — protocol, not model scale, drove evidence quality. <strong>[agents, evaluation, scientific-reasoning]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.49295v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">05</div>
+        <div class="title">FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control</div>
+        <div class="desc">LLM agents have reached production relevance in computer use and robot control, but closed-loop tokamak plasma control has remained the territory of task-specific RL. FUABench is the first dedicated benchmark for direct LLM control of plasma, spanning steady-state position and shape maintenance, multi-X-point configurations and dynamic trajectory tracking. It systematically varies reasoning effort and agent-simulator interaction protocols. <strong>[benchmark, control, agents]</strong></div>
+        <div class="sources">
+          <a href="http://arxiv.org/abs/2612.49909v1">arXiv</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Ontologies, Graphs &amp; Semantics</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Ontology World Models</div>
+        <div class="desc">Proposes an explicit, unified ontological representation of an agent's environment, rather than scattering world state across prompts, tool descriptions and retrieval. Directly relevant to anyone building durable agent memory.</div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.50332v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">Query expansion with knowledge graphs via activation steering</div>
+        <div class="desc">Steers dense retrievers towards KG facts internally instead of appending them as text — avoiding the query drift that makes naive expansion unstable.</div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.47634v1">arXiv</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">CAPRE: counterfactual path reasoning on temporal knowledge graphs</div>
+        <div class="desc">Targets the two known failure modes of temporal KG link prediction: history-based forecasters degrading at distant timesteps, and path-reasoning methods squashing neighbour information.</div>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/2612.50890v1">arXiv</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Infra / SRE / DevOps</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Travis CI shutting down by July 2027</div>
+        <div class="desc">A hard deadline for anyone still on it. 372 points, mostly migration war stories.</div>
+        <div class="sources">
+          <a href="https://news.ycombinator.com/item?id=51150413">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">Hetzner prints its own server parts</div>
+        <div class="desc">How a hosting provider uses 3D printing for brackets, caddies and one-off fixes at datacentre scale.</div>
+        <div class="sources">
+          <a href="https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51122560">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">OoOpsie: an interactive out-of-order pipeline simulator</div>
+        <div class="desc">A browser-based explorer for CPU pipeline behaviour; 213 points from the systems crowd.</div>
+        <div class="sources">
+          <a href="https://ooopsie.dev/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51146566">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Hacker News</div>
+
+      <div class="news-item">
+        <div class="num">01</div>
+        <div class="title">Stewart Brand has died</div>
+        <div class="desc">The Whole Earth Catalog founder and 'information wants to be free' coiner, dead at 88; 325 points.</div>
+        <div class="sources">
+          <a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51155532">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">02</div>
+        <div class="title">The Last Shelf: decentralising Anna's Archive</div>
+        <div class="desc">An effort to distribute the shadow-library index across independent operators. The day's highest-scoring story at 1,044 points.</div>
+        <div class="sources">
+          <a href="https://thelastshelf.org/">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51137492">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">03</div>
+        <div class="title">174 Polymarket accounts bet 18.6× normal before the Iran strike</div>
+        <div class="desc">A forensics write-up of pre-strike trading activity; the pattern is hard to explain as coincidence.</div>
+        <div class="sources">
+          <a href="https://www.petervijeh.com/projects/iran-strike">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51155182">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">04</div>
+        <div class="title">A toy phone sold on Amazon hid a check-in program that sent texts</div>
+        <div class="desc">A teardown of consumer hardware phoning home without disclosure; 345 points.</div>
+        <div class="sources">
+          <a href="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51144190">HN</a>
+        </div>
+      </div>
+
+      <div class="news-item">
+        <div class="num">05</div>
+        <div class="title">StarCraft: Ghost restored (mostly)</div>
+        <div class="desc">The long-cancelled Blizzard game recovered to a playable state by hackers.</div>
+        <div class="sources">
+          <a href="https://ghost.hack.build">Original</a>
+          <a href="https://news.ycombinator.com/item?id=51156201">HN</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Why It Matters</div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span>If Willison's tools-in-a-loop framing is right, the differentiator in 2026 is the loop's plumbing, not the model at its centre — and today's papers locate the weak links precisely there. SuperMem tackles what the loop retains across modalities, Arena-OM shows even a niche evaluation task now warrants an MCP-backed harness, and the budgeted-agent replay shows what happens without that discipline: 60 submissions, zero verified speedups. The FUABench result extends the same question to the hardest control loop anyone has tried. None of this is about model capability; all of it is about the scaffolding around inference.</span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span>Measurement discipline is the cheapest upgrade available to anyone running agent evaluations. The SymPy replay is the cleaner of the two results: positive controls prove the benchmark can detect 1.06× speedups and would validate real fixes at up to 5.50×, so the inertness sits with the agent, not the harness — a conclusion you can only reach by running the controls. The fungal study makes the complementary point that forcing hypotheses and predictions before tool calls buys 14-17 points of agreement for free. Most teams shipping agent evals today cannot distinguish signal from noise; these two papers are the template for fixing that before blaming the model.</span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span>The ownership and provenance stories are where the real risk accumulated this week, and they connect more tightly than they look. SpaceX claims every input fed to Grok while practitioners crowdsource lock-in hedges on Ask HN; a toy phone ships undisclosed check-in behaviour; Vim can execute commands on file open; 174 Polymarket accounts moved 18.6× normal volume before a strike. The LessWrong drift debate is the same problem applied to models: systems you don't inspect behave in ways you didn't choose. Against that backdrop, the 553-point argument that demand rather than supply is the bottleneck reads as a distraction — the binding constraint on agentic software is trust in what the loop touches, and that is an engineering problem, not an economics one.</span>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-label">Watch</div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>Travis CI's July 2027 cutoff.</strong> The shutdown date is fixed; the question is whether stragglers migrate on schedule or are cut off mid-pipeline. Watch for vendors pushing automated migration tooling — a scramble of last-minute exports in June would confirm the deadline holds.<div class="sources" style="margin-top:4px;"><a href="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh">Original</a> <a href="https://news.ycombinator.com/item?id=51092557">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>Whether Anna's Archive decentralises.</strong> The Last Shelf proposes distributing the shadow-library index across independent operators; nothing yet shows how many operators actually sign up. Operator count and sustained uptime under takedown pressure would confirm it — a single centralised mirror persisting would kill it.<div class="sources" style="margin-top:4px;"><a href="https://thelastshelf.org/">Original</a> <a href="https://news.ycombinator.com/item?id=51137492">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>Grok terms change response.</strong> SpaceX now claims everything fed to the model; the unresolved question is whether enterprises and developers take the risk seriously enough to move. Watch procurement policies and corporate AI-usage rules — explicit bans on pasting proprietary code into Grok would confirm the concern has teeth.<div class="sources" style="margin-top:4px;"><a href="https://twitter.com/Senerman/status/2138786177440219534">Original</a> <a href="https://news.ycombinator.com/item?id=51149357">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>Polymarket forensics fallout.</strong> 174 accounts trading 18.6× normal before the Iran strike is documented; what follows is unresolved. Watch for exchange-level account action, insider-trading rule changes, or regulator interest — any one would confirm the pattern reached someone with authority to act.<div class="sources" style="margin-top:4px;"><a href="https://www.petervijeh.com/projects/iran-strike">Original</a> <a href="https://news.ycombinator.com/item?id=51155182">HN</a></div></span>
+      </div>
+
+      <div class="follow-item">
+        <span class="bullet">▸</span>
+        <span><strong>Vim advisory patch uptake.</strong> GHSA-f7c2-f595-5frh lets opening a file execute commands on Linux and macOS; the practical risk now depends on how fast patched builds reach distros. Watch distro backports and the advisory's fixed-version listing — a released patch in your package manager settles it.<div class="sources" style="margin-top:4px;"><a href="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh">Original</a> <a href="https://news.ycombinator.com/item?id=51092557">HN</a></div></span>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      <span class="handle">@iamluisgb</span>
+      <span class="date">2 Jan 2027</span>
+      <a class="twin" data-twin href="ai-news-2027-01-02.md">Markdown</a>
+    </div>
+  </div>
+
+</body>
+</html>

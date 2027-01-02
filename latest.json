@@ -1,208 +1,194 @@
 {
   "$description": "Newest AI News Daily briefing. Fixed URL; full markdown text at https://luisgonzalezbernal.com/reports/latest.md. One day: https://luisgonzalezbernal.com/reports/reports/ai-news-YYYY-MM-DD.md",
-  "date": "2027-01-01",
-  "title": "AI News Daily — 2027-01-01",
-  "summary": "ChatGPT Desktop uploads local code with training opt-outs on · River AI open-weights a 2.66T-parameter model · Opus 5.5 starts aggressively checking licences · Grok 5 lands",
+  "date": "2027-01-02",
+  "title": "AI News Daily — 2027-01-02",
+  "summary": "Simon Willison's 2026 in LLMs · Microsoft ships TRELLIS.3 · Vim flaw allows command execution · Travis CI sets July 2027 shutdown",
   "tags": [
-    "models",
-    "research",
-    "memory"
+    "agents",
+    "research"
   ],
-  "reading_time_minutes": 10,
+  "reading_time_minutes": 8,
   "urls": {
-    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.html",
-    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.md",
+    "html": "https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-02.html",
+    "markdown": "https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-02.md",
     "latest_markdown": "https://luisgonzalezbernal.com/reports/latest.md",
-    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2027-01-01.mp3"
+    "audio": "https://luisgonzalezbernal.com/reports/audio/ai-news-2027-01-02.mp3"
   },
   "headlines": [
     {
       "rank": 1,
-      "title": "ChatGPT Desktop uploads local code even with training and analytics off",
+      "title": "2026 in LLMs: the year of tools in a loop",
       "kind": "headline",
-      "description": "A write-up shows the desktop app transmitting local source regardless of privacy switches — 1,369 points, the day's biggest story. Treat the toggles as UI, not guarantees.",
+      "description": "Willison's year in review argues the defining pattern of 2026 was models calling tools in a loop — agents graduating from demo to production. A useful yardstick for what your stack should actually support.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51133672"
+          "url": "https://news.ycombinator.com/item?id=51154827"
         }
       ],
-      "source": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "hn": "https://news.ycombinator.com/item?id=51133672"
+      "source": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "hn": "https://news.ycombinator.com/item?id=51154827"
     },
     {
       "rank": 2,
-      "title": "River-1-Base: 2.66T parameters, open weights",
+      "title": "Microsoft's TRELLIS.3 lands",
       "kind": "headline",
-      "description": "River AI releases a 2.66T-parameter open-weight base model — the largest open release to date if the number holds up in independent evaluation.",
+      "description": "New release in Microsoft's TRELLIS 3D-generation line; 764 points and a busy comment thread within hours.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://river.ai/river-1-base"
+          "url": "https://microsoft.github.io/TRELLIS.3/"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51136885"
+          "url": "https://news.ycombinator.com/item?id=51148915"
         }
       ],
-      "source": "https://river.ai/river-1-base",
-      "hn": "https://news.ycombinator.com/item?id=51136885"
+      "source": "https://microsoft.github.io/TRELLIS.3/",
+      "hn": "https://news.ycombinator.com/item?id=51148915"
     },
     {
       "rank": 3,
-      "title": "Beacon evidence published against Claude Sift",
+      "title": "SpaceX takes ownership of all inputs to Grok",
       "kind": "headline",
-      "description": "A repository presents evidence of beaconing behaviour in Claude Sift; 804 points and 601 comments make it the day's most contested thread. Worth reading before pointing anything at the tool.",
+      "description": "A terms change claiming everything fed to the model. Obvious implications for anyone pasting proprietary code or data into it.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+          "url": "https://twitter.com/Senerman/status/2138786177440219534"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51134890"
+          "url": "https://news.ycombinator.com/item?id=51149357"
         }
       ],
-      "source": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "hn": "https://news.ycombinator.com/item?id=51134890"
+      "source": "https://twitter.com/Senerman/status/2138786177440219534",
+      "hn": "https://news.ycombinator.com/item?id=51149357"
     },
     {
       "rank": 4,
-      "title": "Opus 5.5 is aggressively checking licences",
+      "title": "Opening a file can execute commands: Vim advisory GHSA-f7c2-f595-5frh",
       "kind": "headline",
-      "description": "Multiple developers report the model flagging dependency licences unprompted while writing code — 336 comments of first-hand reports. Useful behaviour if you ship commercially; noisy if you don't.",
-      "sources": [
-        {
-          "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51139671"
-        }
-      ],
-      "hn": "https://news.ycombinator.com/item?id=51139671",
-      "source": "https://news.ycombinator.com/item?id=51139671"
-    },
-    {
-      "rank": 5,
-      "title": "Grok 5 announced",
-      "kind": "headline",
-      "description": "xAI ships Grok 5; the announcement thread pulled 886 points. Benchmarks absent from the source material — treat capability claims as unverified.",
+      "description": "The flaw affects Linux and macOS. Patch before pointing Vim at anything untrusted.",
       "sources": [
         {
           "label": "Original",
-          "url": "https://spacexsi.com/news/grok-5"
+          "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
         },
         {
           "label": "HN",
-          "url": "https://news.ycombinator.com/item?id=51138528"
+          "url": "https://news.ycombinator.com/item?id=51092557"
         }
       ],
-      "source": "https://spacexsi.com/news/grok-5",
-      "hn": "https://news.ycombinator.com/item?id=51138528"
+      "source": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "hn": "https://news.ycombinator.com/item?id=51092557"
+    },
+    {
+      "rank": 5,
+      "title": "Ask HN: what are you using to avoid AI lock-in?",
+      "kind": "headline",
+      "description": "453 points, 412 comments of practitioners comparing gateway proxies, vendor-neutral APIs and prompt-layer abstractions. A live census of how people are hedging.",
+      "sources": [
+        {
+          "label": "HN",
+          "url": "https://news.ycombinator.com/item?id=51147014"
+        }
+      ],
+      "hn": "https://news.ycombinator.com/item?id=51147014",
+      "source": "https://news.ycombinator.com/item?id=51147014"
     },
     {
       "rank": 1,
-      "title": "Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents",
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
       "kind": "paper",
-      "description": "Coding agents keep rediscovering project constraints the repository never records. The authors propose a Repository Context Layer — agent-facing context versioned with the code and writable only under human review — and test it in a pre-registered SWE-bench Verified experiment. A small local executor gains +26 pp localization from context authored by a stronger model (p < 0.0001) but +0.0 pp from context it wrote itself: repository context behaves like senior knowledge and flows to weaker readers. [coding agents, repository context, swebench]",
+      "description": "Agent memory splits today between flat omni-modal stores and text-only hypergraphs, leaving modality collapse in storage, a recall gap across media, and repetition churn in updates. SuperMem binds each unit's text and native media into one first-level hyperedge, nests those into episode hyperedges, and needs no extra LLM call. Cross-modal recall credits a modality only above its per-query median and returns whole units with raw media; conservative consolidation merges repeats and supersedes stale entries. [agent-memory, multimodal, hypergraphs]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.49326v1"
+          "url": "http://arxiv.org/abs/2612.51000v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.49326v1"
+      "source": "http://arxiv.org/abs/2612.51000v1"
     },
     {
       "rank": 2,
-      "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
+      "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
       "kind": "paper",
-      "description": "Benchmarks almost always start agents from a clean checkout, so recovery from a failed attempt — partial edits, broken builds, a trace built on bad assumptions — goes unmeasured. SWE-Steer derives 164 tasks from 82 authentic solving failures of GPT-6.1 Sol across four long-horizon benchmarks, pairing unguided against feedback-guided correction on the same deviated state. 13,940 rollouts across 13 frontier models and six harnesses, with 1.49M tool calls profiled. [benchmark, coding agents, error recovery]",
+      "description": "Ontology-matching systems differ in language and configuration, so fair comparison has become the bottleneck in the field. Arena-OM applies harness engineering to the problem: an autonomous LLM agent uses function calling for datasets and criteria, MCP to reach heterogeneous OM systems, and skills to structure the workflow. It autonomously reproduces the Ontology Alignment Evaluation Initiative's 2025 campaign results. [evaluation, agents, mcp]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "https://arxiv.org/abs/2612.50907v1"
+          "url": "http://arxiv.org/abs/2612.50420v1"
         }
       ],
-      "source": "https://arxiv.org/abs/2612.50907v1"
+      "source": "http://arxiv.org/abs/2612.50420v1"
     },
     {
       "rank": 3,
-      "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+      "title": "Sensitive Benchmark, Inert Patches: A Positive-Controlled Replay of Budgeted LLM Agents for Repository Performance Optimization",
       "kind": "paper",
-      "description": "Agent memory consolidation is usually judged on whether stored information stays retrievable. This controlled intervention shows retrieval preservation does not imply decision preservation: Hit@3 sits at 87.06% in both conditions, yet consolidation substantially reorganises retrieved evidence and flips decisions, with cross-condition disagreement exceeding same-memory disagreement by 5.2x. [agent memory, evaluation, consolidation]",
+      "description": "When an optimisation agent produces no verified speedups, the two candidate explanations are weak patches and an insensitive benchmark; this paper separates them with positive controls. Replaying Qwen2.5-Coder-7B-Instruct on five SymPy tasks, the pipeline verifies upstream fixes at 1.20-5.50× and rejects both negative controls, with a minimum verifiable speedup of 1.06-1.07×. Yet none of 60 agent submissions clears that bar on either endpoint. [evaluation, coding-agents, benchmarking]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.49782v1"
+          "url": "http://arxiv.org/abs/2612.49863v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.49782v1"
+      "source": "http://arxiv.org/abs/2612.49863v1"
     },
     {
       "rank": 4,
-      "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
       "kind": "paper",
-      "description": "Audits of multi-agent systems focus on internal-channel attacks; aggressive runtime filtering produces the mirror failure — legitimate handoffs blocked because they contain surface risk triggers. TrustContrast supplies 250 matched pairs (500 examples) across 10 trust categories, 8 domains and 5 topologies, each a safe hard-negative twinned with a minimally edited unsafe attack (mean length ratio 1.023, Jaccard 0.855). Adversarial debiasing cuts the Bag-of-Words shortcut models exploit. [multi-agent, over-refusal, benchmark]",
+      "description": "Mycelial electrical waveforms are ambiguous enough to test whether LLM agents actually gather evidence or just guess. Across 207 comparison cases and 4,140 runs of ten open-weight models, agents could request results from six precomputed tests; the Scientific protocol additionally forced explicit hypotheses, predictions and updates. That requirement lifted rubric agreement by 14.0 points for Qwen3.5-9B and up to 16.9 points overall — protocol, not model scale, drove evidence quality. [agents, evaluation, scientific-reasoning]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.50113v1"
+          "url": "http://arxiv.org/abs/2612.49295v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.50113v1"
+      "source": "http://arxiv.org/abs/2612.49295v1"
     },
     {
       "rank": 5,
-      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
       "kind": "paper",
-      "description": "Agent-to-agent traces may bias downstream behaviour, but how little context does it take? Responses from a 7B model are held fixed and scored by four open-weight scorers (8B–32B), varying only a single sentence claiming the scorer previously rated the model low or high. The one-sentence manipulation shifts scores on 94% of matched tasks. [multi-agent, behavioural probe, evaluation]",
+      "description": "LLM agents have reached production relevance in computer use and robot control, but closed-loop tokamak plasma control has remained the territory of task-specific RL. FUABench is the first dedicated benchmark for direct LLM control of plasma, spanning steady-state position and shape maintenance, multi-X-point configurations and dynamic trajectory tracking. It systematically varies reasoning effort and agent-simulator interaction protocols. [benchmark, control, agents]",
       "sources": [
         {
           "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.51184v1"
+          "url": "http://arxiv.org/abs/2612.49909v1"
         }
       ],
-      "source": "http://arxiv.org/abs/2612.51184v1"
-    },
-    {
-      "rank": 6,
-      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
-      "kind": "paper",
-      "description": "The vocabulary-sized LM head dominates memory footprint and data movement in small-model edge inference, and existing vocabulary-reduction tricks treat each query independently. SLMCoach formulates cross-turn LM-head caching: rows with high reuse potential are retained across dialogue turns and the budget updates incrementally with conversational continuity. Directly relevant to anyone sizing multi-turn SLM deployments on constrained hardware. [edge inference, caching, small language models]",
-      "sources": [
-        {
-          "label": "arXiv",
-          "url": "http://arxiv.org/abs/2612.49216v1"
-        }
-      ],
-      "source": "http://arxiv.org/abs/2612.49216v1"
+      "source": "http://arxiv.org/abs/2612.49909v1"
     },
     {
       "rank": 1,
-      "title": "Trust boundaries are being enforced in behaviour, not in contracts you can audit.",
+      "title": "If Willison's tools-in-a-loop framing is right, the differentiator in 2026 is the loop's plumbing, not the model at its centre — and today's papers locate the weak links precisely there.",
       "kind": "opinion",
-      "description": "Trust boundaries are being enforced in behaviour, not in contracts you can audit. The desktop app uploads code with training off; Opus 5.5 flags licences unprompted; Opus 5.6 refuses jokes about its vendor; TrustContrast documents the inverse failure where filters block legitimate handoffs that merely smell risky. Each is a policy decision baked into weights or harness defaults, discoverable only by probing. If you ship agents, your real trust policy is whatever the system does under pressure — instrument for it rather than reading the settings page.",
+      "description": "If Willison's tools-in-a-loop framing is right, the differentiator in 2026 is the loop's plumbing, not the model at its centre — and today's papers locate the weak links precisely there. SuperMem tackles what the loop retains across modalities, Arena-OM shows even a niche evaluation task now warrants an MCP-backed harness, and the budgeted-agent replay shows what happens without that discipline: 60 submissions, zero verified speedups. The FUABench result extends the same question to the hardest control loop anyone has tried. None of this is about model capability; all of it is about the scaffolding around inference.",
       "sources": []
     },
     {
       "rank": 2,
-      "title": "The measurement layer is now outrunning the model layer.",
+      "title": "Measurement discipline is the cheapest upgrade available to anyone running agent evaluations.",
       "kind": "opinion",
-      "description": "The measurement layer is now outrunning the model layer. SWE-Steer shows the gap between a benchmark score and real work: what matters operationally is recovering from a failed state, which no clean-checkout eval captures. The memory paper shows retrieval metrics — the standard dashboard for agent memory — can sit flat at 87% Hit@3 while decisions quietly diverge by 5.2x disagreement. And the positive-controlled replay methodology separates weak patches from insensitive benchmarks. Against this backdrop, Grok 5 launching with no benchmarks and River-1-Base's 2.66T figure pending independent verification are the same story: announcements are cheap, instrumentation is the actual frontier.",
+      "description": "Measurement discipline is the cheapest upgrade available to anyone running agent evaluations. The SymPy replay is the cleaner of the two results: positive controls prove the benchmark can detect 1.06× speedups and would validate real fixes at up to 5.50×, so the inertness sits with the agent, not the harness — a conclusion you can only reach by running the controls. The fungal study makes the complementary point that forcing hypotheses and predictions before tool calls buys 14-17 points of agreement for free. Most teams shipping agent evals today cannot distinguish signal from noise; these two papers are the template for fixing that before blaming the model.",
       "sources": []
     },
     {
       "rank": 3,
-      "title": "Context between agents is a side channel, and context about agents is infrastructure.",
+      "title": "The ownership and provenance stories are where the real risk accumulated this week, and they connect more tightly than they look.",
       "kind": "opinion",
-      "description": "Context between agents is a side channel, and context about agents is infrastructure. One sentence claiming a prior rating shifts scorer behaviour on 94% of tasks — which means any shared transcript, memory store, or evaluation log is a potential influence surface, and the beaconing allegations around Claude Sift land in a world where agent emissions are treated as trusted signal. On the constructive side, Context Inheritance gives an engineering answer: make repository context versioned, reviewable, and contractually consulted, with its value flowing from stronger to weaker readers. The papers converge on the same design rule — write the context down, version it, and don't assume what a model read is what it will do.",
+      "description": "The ownership and provenance stories are where the real risk accumulated this week, and they connect more tightly than they look. SpaceX claims every input fed to Grok while practitioners crowdsource lock-in hedges on Ask HN; a toy phone ships undisclosed check-in behaviour; Vim can execute commands on file open; 174 Polymarket accounts moved 18.6× normal volume before a strike. The LessWrong drift debate is the same problem applied to models: systems you don't inspect behave in ways you didn't choose. Against that backdrop, the 553-point argument that demand rather than supply is the bottleneck reads as a distraction — the binding constraint on agentic software is trust in what the loop touches, and that is an engineering problem, not an economics one.",
       "sources": []
     }
   ],
-  "previous": "2026-12-31",
+  "previous": "2027-01-01",
   "index": {
     "all_reports": "https://luisgonzalezbernal.com/reports/sitemap.md",
     "manifest": "https://luisgonzalezbernal.com/reports/reports.json",

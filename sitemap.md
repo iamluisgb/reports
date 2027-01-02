@@ -9,7 +9,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ## Latest briefing
 
-- [ChatGPT Desktop uploads local code with training opt-outs on](https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.md) — 2027-01-01 · 10 min
+- [Simon Willison's 2026 in LLMs](https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-02.md) — 2027-01-02 · 8 min
 
 ## Special reports
 
@@ -52,6 +52,7 @@ Every report in one JSON: https://luisgonzalezbernal.com/reports/index.json (id,
 
 ### January 2027
 
+- [Simon Willison's 2026 in LLMs](https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-02.md) — 2027-01-02 · 8 min
 - [ChatGPT Desktop uploads local code with training opt-outs on](https://luisgonzalezbernal.com/reports/reports/ai-news-2027-01-01.md) — 2027-01-01 · 10 min
 
 ### December 2026
